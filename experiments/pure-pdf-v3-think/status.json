@@ -1,0 +1,9 @@
+{
+  "stage": "complete",
+  "trials": 16,
+  "encoding_job": 8178,
+  "training_job": 8179,
+  "serving_job": 8180,
+  "active_experiment_jobs": [],
+  "tunnel_closed": true
+}

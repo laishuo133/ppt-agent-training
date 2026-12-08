@@ -1,0 +1,17 @@
+{
+  "examples": 305,
+  "longest": 16945,
+  "limit": 20480,
+  "oversized": 0,
+  "supervised_turns": 2976,
+  "masked_turns": 115,
+  "false_label_count": 0,
+  "true_full_span": 2976,
+  "total_supervised_tokens": 540390,
+  "template_sample": {
+    "history_turns": 13,
+    "default_retained": 13,
+    "explicit_false_retained": 1,
+    "live_probe_count": 6
+  }
+}

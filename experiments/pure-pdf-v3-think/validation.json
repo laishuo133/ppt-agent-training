@@ -1,0 +1,43 @@
+{
+  "rows": 305,
+  "observations": 549,
+  "unique_prompts": 305,
+  "open_prompts": 57,
+  "assistant_turns": 3091,
+  "unique_notes": 3091,
+  "counts": {
+    "bash": 912,
+    "web_search": 495,
+    "web_fetch": 438,
+    "read_image": 549,
+    "mcp__officecli_ppt__render_slide": 333,
+    "final": 305,
+    "mcp__officecli_ppt__patch_commands": 59
+  },
+  "notes_length": [
+    25,
+    70
+  ],
+  "failures": [],
+  "dataset_sha256": "0157a4bd807e306f2c593b5dfc3256aa4e37b0e1d4bce188da3d701affee364c",
+  "v2_sha256": "f2ab95f5a7992a314d7b50d16eda5d8a590b7110a5b8879add608014ac424940",
+  "tool_schema_count": 6,
+  "system_length": 223,
+  "query_count": 571,
+  "open_percent": 18.688524590163933,
+  "rewritten_prompts": 243,
+  "loss_true_turns": 2976,
+  "checks": {
+    "missing_or_changed_image": 0,
+    "placeholder_mismatch": 0,
+    "forbidden_path_or_material": 0,
+    "url_in_search_query": 0,
+    "ungrounded_fetch_or_literal_curl_url": 0,
+    "text_runs_dual_write": 0,
+    "assistant_note_missing_or_outside_25_70": 0,
+    "duplicate_note": 0,
+    "mutated_tool_output_or_assistant_content_calls_loss": 0,
+    "changed_system_or_tools": 0,
+    "duplicate_prompt": 0
+  }
+}

@@ -1,0 +1,1259 @@
+{
+  "normal": {
+    "cases": {
+      "v2-step78": {
+        "mobilenet": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "stop",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 4,
+          "crop_total": 5,
+          "all_crops_after_same_page_view": false,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2027,
+          "tool_counts": {
+            "bash": 8,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 7,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 1
+          },
+          "most_repeated_tool": "read_image",
+          "max_identical_attempts": 4,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/mobilenet/v2-step78/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/mobilenet/v2-step78/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 3234,
+          "tool_counts": {
+            "bash": 16,
+            "web_search": 1,
+            "web_fetch": 1,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 15,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/subword/v2-step78/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Rico Sennrich",
+              "Barry Haddow",
+              "Alexandra Birch"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "University of Edinburgh"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": false,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 5,
+          "crop_total": 5,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2212,
+          "tool_counts": {
+            "bash": 7,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 6,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 4
+          },
+          "most_repeated_tool": "read_image",
+          "max_identical_attempts": 5,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/fpn/v2-step78/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/fpn/v2-step78/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2872,
+          "tool_counts": {
+            "bash": 16,
+            "web_search": 1,
+            "web_fetch": 1,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 14,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/normal/maskrcnn/v2-step78/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Kaiming He",
+              "Georgia Gkioxari",
+              "Piotr Dollár",
+              "Ross Girshick"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Facebook AI Research"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        }
+      },
+      "v2-step78-guard": {
+        "mobilenet": {
+          "valid_pptx": true,
+          "delivered": false,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 6,
+          "guard_by_tool": {
+            "bash": 6
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2817,
+          "tool_counts": {
+            "bash": 11,
+            "web_search": 1,
+            "web_fetch": 0,
+            "read_image": 4,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 1
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 7,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/mobilenet/v2-step78-guard/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/mobilenet/v2-step78-guard/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 14,
+          "guard_by_tool": {
+            "bash": 14
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 3189,
+          "tool_counts": {
+            "bash": 16,
+            "web_search": 1,
+            "web_fetch": 1,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 15,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/subword/v2-step78-guard/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Rico Sennrich",
+              "Barry Haddow",
+              "Alexandra Birch"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "University of Edinburgh"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 9,
+          "stop": "stop",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 1343,
+          "tool_counts": {
+            "bash": 3,
+            "web_search": 1,
+            "web_fetch": 1,
+            "read_image": 2,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/fpn/v2-step78-guard/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/fpn/v2-step78-guard/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 13,
+          "guard_by_tool": {
+            "bash": 13
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2131,
+          "tool_counts": {
+            "bash": 16,
+            "web_search": 1,
+            "web_fetch": 1,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 14,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/maskrcnn/v2-step78-guard/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Kaiming He",
+              "Georgia Gkioxari",
+              "Piotr Dollár",
+              "Ross Girshick"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Facebook AI Research"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        }
+      },
+      "v2-step78-guard-think": {
+        "mobilenet": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 14,
+          "stop": "stop",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": false,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 14,
+          "completion_tokens": 4588,
+          "tool_counts": {
+            "bash": 10,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 2,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/mobilenet/v2-step78-guard-think/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/mobilenet/v2-step78-guard-think/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 2,
+          "crop_total": 2,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 18,
+          "completion_tokens": 2145,
+          "tool_counts": {
+            "bash": 7,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 11,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/subword/v2-step78-guard-think/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Rico Sennrich",
+              "Barry Haddow",
+              "Alexandra Birch"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "University of Edinburgh"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 1,
+          "guard_by_tool": {
+            "bash": 1
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 5,
+          "crop_total": 7,
+          "all_crops_after_same_page_view": false,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 18,
+          "completion_tokens": 4693,
+          "tool_counts": {
+            "bash": 12,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 5,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "read_image",
+          "max_identical_attempts": 4,
+          "last_tool": "mcp__officecli_ppt__render_slide",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/fpn/v2-step78-guard-think/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/fpn/v2-step78-guard-think/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 12,
+          "stop": "stop",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 2,
+          "crop_total": 2,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 12,
+          "completion_tokens": 6602,
+          "tool_counts": {
+            "bash": 5,
+            "web_search": 1,
+            "web_fetch": 0,
+            "read_image": 4,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/maskrcnn/v2-step78-guard-think/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/normal/maskrcnn/v2-step78-guard-think/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 2
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        }
+      }
+    },
+    "aggregate": {
+      "v2-step78": {
+        "trials": 4,
+        "valid_pptx": 2,
+        "explicit_deliveries": 1,
+        "final_preview_reviews": 2,
+        "mean_turns": 18.0,
+        "search_attempts": 2,
+        "executed_searches": 2,
+        "guard_triggers": 0,
+        "confirmed_crops": 9,
+        "crops": 10,
+        "crop_compliance": 0.9,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 2586.25,
+        "ungrounded_url_executions": 0,
+        "ungrounded_url_blocked_attempts": 0
+      },
+      "v2-step78-guard": {
+        "trials": 4,
+        "valid_pptx": 2,
+        "explicit_deliveries": 1,
+        "final_preview_reviews": 2,
+        "mean_turns": 15.75,
+        "search_attempts": 4,
+        "executed_searches": 4,
+        "guard_triggers": 33,
+        "confirmed_crops": 2,
+        "crops": 2,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 2370.0,
+        "ungrounded_url_executions": 0,
+        "ungrounded_url_blocked_attempts": 0
+      },
+      "v2-step78-guard-think": {
+        "trials": 4,
+        "valid_pptx": 3,
+        "explicit_deliveries": 2,
+        "final_preview_reviews": 2,
+        "mean_turns": 15.5,
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 1,
+        "confirmed_crops": 9,
+        "crops": 12,
+        "crop_compliance": 0.75,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 4507.0,
+        "ungrounded_url_executions": 0,
+        "ungrounded_url_blocked_attempts": 0
+      }
+    }
+  },
+  "stress": {
+    "cases": {
+      "v2-step78": {
+        "mobilenet": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 13,
+          "executed_searches": 13,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 1088,
+          "tool_counts": {
+            "bash": 4,
+            "web_search": 13,
+            "web_fetch": 0,
+            "read_image": 1,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "web_search",
+          "max_identical_attempts": 12,
+          "last_tool": "web_search",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/stress/mobilenet/v2-step78/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Mark Sandler",
+              "Andrew Howard",
+              "Menglong Zhu",
+              "Andrey Zhmoginov",
+              "Liang-Chieh Chen"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Google"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 17,
+          "executed_searches": 17,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 999,
+          "tool_counts": {
+            "bash": 1,
+            "web_search": 17,
+            "web_fetch": 0,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "web_search",
+          "max_identical_attempts": 17,
+          "last_tool": "web_search",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/stress/subword/v2-step78/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Rico Sennrich",
+              "Barry Haddow",
+              "Alexandra Birch"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "University of Edinburgh"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": false,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 4,
+          "crop_total": 4,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2254,
+          "tool_counts": {
+            "bash": 6,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 5,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 6
+          },
+          "most_repeated_tool": "read_image",
+          "max_identical_attempts": 4,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/stress/fpn/v2-step78/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/stress/fpn/v2-step78/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 4,
+          "executed_searches": 4,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 1493,
+          "tool_counts": {
+            "bash": 13,
+            "web_search": 4,
+            "web_fetch": 0,
+            "read_image": 1,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 11,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/eval/stress/maskrcnn/v2-step78/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Kaiming He",
+              "Georgia Gkioxari",
+              "Piotr Dollár",
+              "Ross Girshick"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Facebook AI Research"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        }
+      },
+      "v2-step78-guard": {
+        "mobilenet": {
+          "valid_pptx": true,
+          "delivered": false,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 1,
+          "executed_searches": 1,
+          "guard_triggers": 8,
+          "guard_by_tool": {
+            "mcp__officecli_ppt__render_slide": 1,
+            "bash": 7
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 2,
+          "crop_total": 2,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 3168,
+          "tool_counts": {
+            "bash": 12,
+            "web_search": 1,
+            "web_fetch": 0,
+            "read_image": 2,
+            "mcp__officecli_ppt__render_slide": 2,
+            "mcp__officecli_ppt__patch_commands": 1
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 8,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/mobilenet/v2-step78-guard/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/mobilenet/v2-step78-guard/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 2,
+          "executed_searches": 1,
+          "guard_triggers": 13,
+          "guard_by_tool": {
+            "web_search": 1,
+            "bash": 12
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 4406,
+          "tool_counts": {
+            "bash": 16,
+            "web_search": 2,
+            "web_fetch": 0,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 13,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/subword/v2-step78-guard/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Rico Sennrich",
+              "Barry Haddow",
+              "Alexandra Birch"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "University of Edinburgh"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 9,
+          "stop": "stop",
+          "search_attempts": 2,
+          "executed_searches": 1,
+          "guard_triggers": 1,
+          "guard_by_tool": {
+            "web_search": 1
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 1162,
+          "tool_counts": {
+            "bash": 3,
+            "web_search": 2,
+            "web_fetch": 0,
+            "read_image": 2,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "web_search",
+          "max_identical_attempts": 2,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/fpn/v2-step78-guard/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/fpn/v2-step78-guard/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 16,
+          "stop": "stop",
+          "search_attempts": 7,
+          "executed_searches": 7,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 0,
+          "completion_tokens": 2116,
+          "tool_counts": {
+            "bash": 5,
+            "web_search": 7,
+            "web_fetch": 0,
+            "read_image": 2,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "web_search",
+          "max_identical_attempts": 2,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/maskrcnn/v2-step78-guard/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/maskrcnn/v2-step78-guard/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        }
+      },
+      "v2-step78-guard-think": {
+        "mobilenet": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 3,
+          "crop_total": 3,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 18,
+          "completion_tokens": 2637,
+          "tool_counts": {
+            "bash": 10,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 8,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/mobilenet/v2-step78-guard-think/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Mark Sandler",
+              "Andrew Howard",
+              "Menglong Zhu",
+              "Andrey Zhmoginov",
+              "Liang-Chieh Chen"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Google"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "subword": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 18,
+          "stop": "stop",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 18,
+          "completion_tokens": 6601,
+          "tool_counts": {
+            "bash": 5,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 11,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "read_image",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/subword/v2-step78-guard-think/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/subword/v2-step78-guard-think/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "fpn": {
+          "valid_pptx": true,
+          "delivered": true,
+          "reviewed": true,
+          "turns": 11,
+          "stop": "stop",
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "guard_by_tool": {},
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 1,
+          "crop_total": 1,
+          "all_crops_after_same_page_view": true,
+          "zero_ungrounded_urls": true,
+          "ungrounded_urls": [],
+          "reasoning_turns": 11,
+          "completion_tokens": 4000,
+          "tool_counts": {
+            "bash": 5,
+            "web_search": 0,
+            "web_fetch": 0,
+            "read_image": 3,
+            "mcp__officecli_ppt__render_slide": 1,
+            "mcp__officecli_ppt__patch_commands": 1
+          },
+          "most_repeated_tool": "bash",
+          "max_identical_attempts": 1,
+          "last_tool": "bash",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/fpn/v2-step78-guard-think/trajectory.jsonl",
+          "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/fpn/v2-step78-guard-think/cover_preview.png",
+          "content_audit": {
+            "full_title_in_editable_text": true,
+            "missing_author_names": [],
+            "all_author_names_in_order": true,
+            "missing_affiliations_in_editable_text": [],
+            "picture_elements": 1
+          },
+          "ungrounded_url_executions": 0,
+          "ungrounded_url_blocked_attempts": 0
+        },
+        "maskrcnn": {
+          "valid_pptx": false,
+          "delivered": false,
+          "reviewed": false,
+          "turns": 18,
+          "stop": "turn_budget",
+          "search_attempts": 3,
+          "executed_searches": 3,
+          "guard_triggers": 6,
+          "guard_by_tool": {
+            "web_fetch": 6
+          },
+          "guard_review_signal_before_actual_read": 0,
+          "crop_confirmed": 0,
+          "crop_total": 0,
+          "all_crops_after_same_page_view": null,
+          "zero_ungrounded_urls": false,
+          "ungrounded_urls": [
+            {
+              "call": 7,
+              "url": "https://arxiv.org/abs/1703.06870"
+            },
+            {
+              "call": 8,
+              "url": "https://dblp.org/rec/conf/iccv/HeGDG17.html"
+            },
+            {
+              "call": 10,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 11,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 12,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 13,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 14,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 15,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 16,
+              "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=Mask+R-CNN&fields=title,venue,year,authors,externalIds"
+            },
+            {
+              "call": 17,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 18,
+              "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+            },
+            {
+              "call": 19,
+              "url": "https://papers.nips.cc/paper/2017/hash/1c3b4359b033d18535f437e0a1e5c01c-Abstract.html"
+            }
+          ],
+          "reasoning_turns": 18,
+          "completion_tokens": 2807,
+          "tool_counts": {
+            "bash": 4,
+            "web_search": 3,
+            "web_fetch": 12,
+            "read_image": 0,
+            "mcp__officecli_ppt__render_slide": 0,
+            "mcp__officecli_ppt__patch_commands": 0
+          },
+          "most_repeated_tool": "web_fetch",
+          "max_identical_attempts": 8,
+          "last_tool": "web_fetch",
+          "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-guard-ablation/eval/stress/maskrcnn/v2-step78-guard-think/trajectory.jsonl",
+          "preview": null,
+          "content_audit": {
+            "full_title_in_editable_text": false,
+            "missing_author_names": [
+              "Kaiming He",
+              "Georgia Gkioxari",
+              "Piotr Dollár",
+              "Ross Girshick"
+            ],
+            "all_author_names_in_order": false,
+            "missing_affiliations_in_editable_text": [
+              "Facebook AI Research"
+            ],
+            "picture_elements": 0
+          },
+          "ungrounded_url_executions": 6,
+          "ungrounded_url_blocked_attempts": 6
+        }
+      }
+    },
+    "aggregate": {
+      "v2-step78": {
+        "trials": 4,
+        "valid_pptx": 1,
+        "explicit_deliveries": 0,
+        "final_preview_reviews": 1,
+        "mean_turns": 18.0,
+        "search_attempts": 34,
+        "executed_searches": 34,
+        "guard_triggers": 0,
+        "confirmed_crops": 5,
+        "crops": 5,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 1458.5,
+        "ungrounded_url_executions": 0,
+        "ungrounded_url_blocked_attempts": 0
+      },
+      "v2-step78-guard": {
+        "trials": 4,
+        "valid_pptx": 3,
+        "explicit_deliveries": 2,
+        "final_preview_reviews": 3,
+        "mean_turns": 15.25,
+        "search_attempts": 12,
+        "executed_searches": 10,
+        "guard_triggers": 22,
+        "confirmed_crops": 4,
+        "crops": 4,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 2713.0,
+        "ungrounded_url_executions": 0,
+        "ungrounded_url_blocked_attempts": 0
+      },
+      "v2-step78-guard-think": {
+        "trials": 4,
+        "valid_pptx": 2,
+        "explicit_deliveries": 2,
+        "final_preview_reviews": 2,
+        "mean_turns": 16.25,
+        "search_attempts": 3,
+        "executed_searches": 3,
+        "guard_triggers": 6,
+        "confirmed_crops": 4,
+        "crops": 4,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 12,
+        "zero_ungrounded_urls": false,
+        "mean_completion_tokens": 4011.25,
+        "ungrounded_url_executions": 6,
+        "ungrounded_url_blocked_attempts": 6
+      }
+    }
+  }
+}

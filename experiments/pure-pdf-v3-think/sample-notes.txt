@@ -1,0 +1,103 @@
+# 001
+
+我要在读书会上介绍 SNIP。请根据 paper.pdf 做一页英文封面，保留四位作者的署名，给双编码器示意图留出位置。交付可编辑的 cover.pptx。
+
+02  bash  loss=True  我先从首页题名读到作者单位和脚注，核对读书会需要的完整署名，看看论文是否注明会议。
+04  web_search  loss=True  把SNIP Bridging Mathematical作为检索线索，找与首页题名和署名相符的论文页，不猜测网页地址。
+06  web_fetch  loss=True  前序结果已列出proceedings.iclr.cc的链接，我沿这条记录核对页面内容与论文或标识的对应关系。
+08  bash  loss=True  我先让fitz按页汇总Figure和Fig.图注，依据文字找出SNIP Bridging的方法图位置。
+10  bash  loss=True  图注指向第3页，先按110 DPI输出完整页，保留上下文以便判断图注和面板的分界。
+12  read_image  loss=True  先看paper_page3.png（935×1210像素）的完整布局，对照SNIP Bridging图注找到图与正文的分界。
+15  bash  loss=False  按已查看的935×1210页图把SNIP Bridging主图框定在[280,120,690,365]，保留面板并避开图注。
+17  mcp__officecli_ppt__render_slide  loss=False  我准备在画布置入 SNIP 全题与四位作者，将双编码器图置于中部预留位。
+19  read_image  loss=True  我打开 cover_preview.png 检查 SNIP 标题、四位作者及双编码器图预留区是否对齐。
+22  bash  loss=True  裁框还带图注，把下边向上移32像素，重裁为[191,116,752,333]以保留完整图面。
+24  mcp__officecli_ppt__render_slide  loss=True  我依据已提取的四位作者名与双编码器示意图，在白色背景上居中布局了标题与图片。
+26  read_image  loss=True  我查看cover_preview.png，重点核对双编码器示意图左右边缘及底部图注是否完整。
+29  交付  loss=True  看到四位作者已对齐，双编码器图完整展示且无残注，封面符合 SNIP 需求，准备交付 cover.pptx。
+
+# 116
+
+请把 paper.pdf 做成单页学术报告封面，保留英文题名和署名。用字号和留白拉开层次，封面只排文字与几何线条。交付可编辑的 cover.pptx。
+
+02  bash  loss=True  我读取 paper.pdf 首页，提取题名、作者与机构，并核查页脚是否标注会议信息。
+04  web_search  loss=True  先查Improving Probabilistic，用自然词组找与首页题名和署名相符的论文页；若有匹配项再打开对应链接。
+06  web_fetch  loss=True  Improving的检索结果中已出现目标链接，我按返回地址打开，核对出处与署名。
+08  mcp__officecli_ppt__render_slide  loss=False  基于检索到的ICLR 2025论文信息，我准备将英文长题拆分居中，用字号区分会议与作者层级。
+10  read_image  loss=True  我查看封面预览图 cover_preview.png，重点核对中心题名与上下层级的排版间距。
+13  mcp__officecli_ppt__patch_commands  loss=True  看到作者行颜色偏浅，我将颜色从#B1B8BE改为#192D40以增强对比度。
+15  read_image  loss=True  我查看 cover_preview.png 预览图，重点核对中心题名与深色署名行的对比度及留白层次是否达标。
+18  交付  loss=True  预览确认题名与作者清晰无遮挡，对比度已调深，满足单页几何封面标准，可交付cover.pptx。
+
+# 146
+
+我要讲 paper.pdf 中的 VILA，希望封面能同时看到方法示意图和会议标识。请做成深色单页，题名和署名可编辑，交付 cover.pptx。
+
+02  bash  loss=True  先从原论文首页核实封面需要的信息，检查题名、作者名单和所属单位，看看是否标了会议。
+04  web_search  loss=True  把VILA Learning Image作为检索线索，找与首页题名和署名相符的论文页，不猜测网页地址。
+06  web_search  loss=True  用CVPR 2023 VILA等自然关键词找与首页题名和署名相符的论文页，只跟进搜索实际返回的链接。
+08  web_fetch  loss=True  VILA Learning Image的检索结果中已出现目标链接，我按返回地址打开，核对出处与署名。
+10  bash  loss=True  先取VILA Learning Image全篇的Figure/Fig.图注和页码，按图注选页，避免逐页渲染。
+12  bash  loss=True  我会先渲染VILA Learning Image的第1页，用144 DPI保留细小标记，待看清布局再确定裁框。
+14  web_search  loss=True  我把CVPR 2023 official logo作为关键词，找能核实身份的官方标识来源，无需预设网页地址。
+16  web_fetch  loss=True  为核实用户要求的深色封面能否合法使用CVPR标识，我查阅了会议官方海报打印页面的素材下载指引。
+18  read_image  loss=True  先看page1.png的完整布局，对照VILA Learning Image图注找到图与正文的分界。
+21  bash  loss=True  按已查看的1224×1584页图把VILA Learning Image主图框定在[608,456,1098,873]，保留面板并避开图注。
+23  bash  loss=True  已下载CVPR标识包并解压，通过assets/cvpr.zip确认文件存在，后续将提取Logo验证。
+25  bash  loss=True  通过解压验证提取彩色温哥华标识 PNG，还要检查尺寸和文件完整性，可放心用于深色封面。
+27  mcp__officecli_ppt__render_slide  loss=False  我基于深色单页布局，将VILA题名与作者置于左栏，右侧上方嵌入方法示意图，下方放置CVPR标识。
+29  read_image  loss=True  打开刚渲染的预览，对照VILA Learning Image的封面核对题名的换行和署名留白，再决定是否交付。
+32  mcp__officecli_ppt__patch_commands  loss=True  看到作者名换行错乱，我调整了换行位置，让六位作者名在深色左栏整齐排列。
+34  read_image  loss=True  打开刚渲染的预览，对照VILA Learning Image的封面查看画面四边是否完整，核对题名与作者之间的间距。
+37  交付  loss=True  我确认深色封面左栏署名完整，右侧VILA图与CVPR标识清晰，准备交付cover.pptx。
+
+# 170
+
+我准备介绍 paper.pdf 里用场景与层级做地理定位的方法。请做一页浅色英文封面，把网络结构也放进去，最后给我可编辑的 cover.pptx。
+
+02  bash  loss=True  先从原论文首页核实英文封面需要的信息，检查题名、作者名单和所属单位，会议只记录论文上写明的部分。
+04  web_search  loss=True  把Where We Are and What We re作为检索线索，找与首页题名和署名相符的论文页，不猜测网页地址。
+06  web_search  loss=True  先查CVPR 2023 Where We Are and，用自然词组找与首页题名和署名相符的论文页；若有匹配项再打开对应链接。
+08  web_fetch  loss=True  Where We Are and What的检索结果中已出现目标链接，我按返回地址打开，核对出处与署名。
+10  bash  loss=True  用fitz一次扫完各页的Figure/Fig.图注和页码，再从中选择最能说明Where We Are and What的原图。
+12  bash  loss=True  我会先渲染Where We Are and What的第4页，用144 DPI保留细小标记，待看清布局再确定裁框。
+14  read_image  loss=True  先看page4.png（1224×1584像素）的完整布局，对照Where We Are and What图注找到图与正文的分界。
+17  bash  loss=False  整页为1224×1584像素，我按[96,136,1100,586]截取方法图，留下图内标记并切净下方图注。
+19  mcp__officecli_ppt__render_slide  loss=False  我准备把标题、作者放上半页，居中嵌入网络结构图于下方浅色横带。
+21  read_image  loss=True  打开刚渲染的预览，对照Where We Are and What的封面确认投影时题名字级清楚，逐项检查署名有没有被图框遮挡。
+24  bash  loss=True  裁框还带图注，把下边向上移30像素，重裁为[96,136,1100,556]以保留完整图面。
+26  mcp__officecli_ppt__render_slide  loss=True  我用 CVPR 2023 浅底，将题名与作者置上，把网络结构图放下方居中。
+28  read_image  loss=True  我查看 cover_preview.png 预览图，检查网络结构在浅色封面底图的布局是否完整。
+31  交付  loss=True  我核对了主图底边，地图下方的损失符号完整保留，图注残行已经去掉，复查完毕，交付 cover.pptx。
+
+# r40-076
+
+请根据 paper.pdf 做一页适合组会展示的英文封面，交付可编辑的 cover.pptx。
+
+02  bash  loss=True  我先读取 paper.pdf 首页，核对论文题名、作者及机构脚注，确认是否标注会议信息。
+04  web_search  loss=True  我把Towards Building Self-Aware作为关键词，找与首页题名和署名相符的论文页，无需预设网页地址。
+06  bash  loss=True  检索把题名开头的 Towards 当成了词条。我以首页为准，停止检索，不猜网址，一次扫全篇图注定位原图。
+08  bash  loss=True  按现有定位将第1页以144 DPI渲为整页图，先看清Towards Building的图文边界再裁。
+10  read_image  loss=True  先看p1.png（1224×1584像素）的完整布局，对照Towards Building图注找到图与正文的分界。
+13  bash  loss=True  按已查看的1224×1584页图把Towards Building主图框定在[608,455,1097,659]，保留面板并避开图注。
+15  mcp__officecli_ppt__render_slide  loss=False  我把原文图放在整行文字下方，给英文题名和署名单独留出空间。排入Towards Building时用可编辑文字记录出处。
+17  read_image  loss=True  打开刚渲染的预览，对照Towards Building的封面查看画面四边是否完整，核对题名与作者之间的间距。
+20  mcp__officecli_ppt__patch_commands  loss=True  看到封面作者名因灰蓝配色难辨，我将其颜色改为#EEF5F8以提升对比度。此微调仅修正视觉问题，不改变布局结构。
+22  read_image  loss=True  打开刚渲染的预览，对照Towards Building的封面确认投影时题名字级清楚，逐项检查署名有没有被图框遮挡。
+25  交付  loss=True  终稿预览中已核对Towards Building题名与署名，布局完整；到此结束修改，交付 cover.pptx。
+
+# 036
+
+请把 paper.pdf 做成单页学术报告封面，保留英文题名和署名。可以用正式的会议或单位标识帮助听众辨认出处。交付可编辑的 cover.pptx。
+
+02  bash  loss=True  为报告页取材，按论文顺序抄录题名和作者，再关联机构脚注，再从首页可见信息确认会议出处。
+04  web_search  loss=True  以「CDDFuse Correlation-Driven」为检索词，找与首页题名和署名相符的论文页，后续从返回结果选择出处。
+06  web_fetch  loss=True  从已有结果打开openaccess.thecvf.com的CDDFuse页面，核实来源，避免猜测地址。
+08  web_search  loss=True  先查Xi an Jiaotong University，用自然词组找能核实身份的官方标识来源；若有匹配项再打开对应链接。
+10  web_fetch  loss=True  前序结果已列出en.xjtu.edu.cn的链接，我沿这条记录核对页面内容与论文或标识的对应关系。
+12  bash  loss=True  沿已返回的subsites.chinadaily.com.cn链接取回这份素材，检查实际文件格式与像素后再决定如何排版。
+14  web_fetch  loss=True  CDDFuse的检索结果中已出现目标链接，我按返回地址打开，核对出处与署名。
+16  bash  loss=True  沿已返回的media.icml.cc链接取回这份素材，检查实际文件格式与像素后再决定如何排版。
+18  mcp__officecli_ppt__render_slide  loss=True  已定位CVPR徽标与长题，正按层级排布会议标识及作者名单于封面。
+20  read_image  loss=True  我查看了cover_preview.png预览图，重点核对英文题名CDDFuse与作者署名Zixiang Zhao等是否清晰完整。
+23  交付  loss=True  预览图显示CVPR与西交大徽标清晰，题名作者完整无遮挡，符合单页封面要求，准备交付cover.pptx。

@@ -1,0 +1,66 @@
+{
+  "source_commit": "ff8d2f55ee13c86f2cb2dc07276698f308b77db2",
+  "corpus_sha256": "0157a4bd807e306f2c593b5dfc3256aa4e37b0e1d4bce188da3d701affee364c",
+  "training_papers_checked": 305,
+  "cases": {
+    "mobilenet": {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "prompt": "请根据 paper.pdf 做一页英文论文封面，保留完整题名、作者与机构，放一张最能说明方法的核心图，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "subword": {
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "prompt": "请根据 paper.pdf 做一页适合组会展示的英文封面，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "fpn": {
+      "title": "Feature Pyramid Networks for Object Detection",
+      "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "prompt": "请根据 paper.pdf 做一页英文论文封面，保留完整题名、作者与机构，放一张最能说明方法的核心图，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "maskrcnn": {
+      "title": "Mask R-CNN",
+      "pdf_sha256": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "prompt": "请根据 paper.pdf 做一页英文报告封面，保留题名、作者与机构，放一张核心示意图，如能核实会议或机构标识也请合理排入，交付 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    }
+  },
+  "seed": 42,
+  "temperature": 0.2,
+  "presence_penalty": 0.2,
+  "max_turns": 18,
+  "max_calls": 36,
+  "max_tokens_per_turn": 6144,
+  "max_completion_tokens": 32768,
+  "arms": {
+    "v3-step60": {
+      "enable_thinking": true,
+      "preserve_thinking": true
+    },
+    "v3-step78": {
+      "enable_thinking": true,
+      "preserve_thinking": true
+    }
+  },
+  "modes": [
+    "normal",
+    "stress"
+  ],
+  "warning_filter": "ignore::FutureWarning",
+  "reference_run": "../qwen38-pure-pdf-v2",
+  "reasoning_budget": "shared per-turn and per-trial completion budgets",
+  "v2_source_sha256": "f2ab95f5a7992a314d7b50d16eda5d8a590b7110a5b8879add608014ac424940",
+  "image_max_pixels": 921600,
+  "reference_runs": [
+    "../qwen38-pure-pdf-v2",
+    "../qwen38-v2-guard-ablation"
+  ],
+  "chat_template_content_format": "openai"
+}
