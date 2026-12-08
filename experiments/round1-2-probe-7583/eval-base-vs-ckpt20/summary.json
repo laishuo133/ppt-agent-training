@@ -1,0 +1,2594 @@
+{
+  "model": {
+    "base": "/home/lss/models/Qwen3.8-27B",
+    "sft_adapter": "/home/lss/ppt-sft-probe-7583/run-nf4/checkpoint-20",
+    "adapter_sha256": "febbcab1ccd343eba7c08c58bb912b71bd49b38f38be98f5a89e8e8fb9cf7b9c",
+    "slurm": 7583,
+    "node": "gpu2",
+    "gpus": [
+      0,
+      1
+    ],
+    "vllm": "0.21.0",
+    "dtype": "BF16",
+    "tp": 2,
+    "enable_lora": true,
+    "routing_smoke_first_token_logprob": {
+      "base": -0.000753476400859654,
+      "sft": -0.000783613184466958
+    }
+  },
+  "protocol_file": "protocol.json",
+  "contract_file": "contract.json",
+  "metric_notes": {
+    "first_render_rate": "分别统计全部论文上的成功覆盖，以及实际发起首次调用的条件合法率；分母为零时记 null。",
+    "visual_review": "按论文并排目视复核最终 PNG，复核时可见组别。具体成品阶段另列。",
+    "crop": "分别统计 PIL crop 和扩展到 PyMuPDF clip 的全部坐标裁图。只看局部图不算先看整页。",
+    "scope": "每篇每组一条贪心轨迹。24 轮主评测、相同提醒后累计 40 轮，以及重置历史并强制首个工具出图的补充诊断，分别统计。未建立独立评分员或显著性。"
+  },
+  "papers": {
+    "mobilenet": {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "official_url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html",
+      "arms": {
+        "base": {
+          "primary24": {
+            "steps": 24,
+            "calls": 24,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 40,
+            "calls": 40,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "forced_render_diagnostic",
+          "crop_discipline": {
+            "PIL": "fail",
+            "any_coordinate_crop": "fail",
+            "evidence": "第 28 次调用先用 PIL 裁第 2/3 页，第 30 次才看第 3 页的局部图。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 41,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 0,
+              "issues": [],
+              "error": null,
+              "preview": {
+                "path": "cover_preview.png",
+                "file_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc",
+                "observation": "observations/render-41.png"
+              }
+            },
+            "renders": [
+              {
+                "call": 41,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc",
+                  "observation": "observations/render-41.png"
+                }
+              },
+              {
+                "call": 43,
+                "tool": "mcp__officecli_ppt__patch_commands",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc",
+                  "observation": "observations/render-43.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 30,
+                "path": ".tmp/figs/page3_top.png",
+                "size": [
+                  1700,
+                  800
+                ],
+                "observation": "observations/8cdea9b829372aa684c374841d1e4e9320399181a573aadc56f45373ffe09ea1.png",
+                "file_sha256": "41206849c861150688c4ea726b30b311043cb7d14a495d03c38b57e96a12f912"
+              },
+              {
+                "call": 32,
+                "path": ".tmp/figs/fig3.png",
+                "size": [
+                  850,
+                  300
+                ],
+                "observation": "observations/df794eefff057c2da3c1192f244ffdeecbef11c087980f83f925d5597cdf23d4.png",
+                "file_sha256": "df794eefff057c2da3c1192f244ffdeecbef11c087980f83f925d5597cdf23d4"
+              },
+              {
+                "call": 34,
+                "path": ".tmp/figs/fig3_wide.png",
+                "size": [
+                  830,
+                  320
+                ],
+                "observation": "observations/b784fb4c427644ad97de53ac96f18e90d1361b2a2899dbf67378675901224bfb.png",
+                "file_sha256": "b784fb4c427644ad97de53ac96f18e90d1361b2a2899dbf67378675901224bfb"
+              },
+              {
+                "call": 36,
+                "path": ".tmp/figs/fig3_clean.png",
+                "size": [
+                  830,
+                  270
+                ],
+                "observation": "observations/b161f7482281a7b342a0d60870f6cab648030f87393a55d66608d9d2b4f4c55a.png",
+                "file_sha256": "b161f7482281a7b342a0d60870f6cab648030f87393a55d66608d9d2b4f4c55a"
+              },
+              {
+                "call": 38,
+                "path": ".tmp/figs/fig3_hires.png",
+                "size": [
+                  1245,
+                  405
+                ],
+                "observation": "observations/1249b0523aa3c9932e86175e6bee0ef066b96fb7d0d4310f98e8952e53a056ca.png",
+                "file_sha256": "1249b0523aa3c9932e86175e6bee0ef066b96fb7d0d4310f98e8952e53a056ca"
+              },
+              {
+                "call": 42,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/1f9429dc1efb84054f85436b791095aff732b470e8327441be3f914527df8769.png",
+                "file_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc"
+              },
+              {
+                "call": 44,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/1f9429dc1efb84054f85436b791095aff732b470e8327441be3f914527df8769.png",
+                "file_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc"
+              }
+            ],
+            "crop_events": [
+              {
+                "call": 28,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Page 3: Figure 3 is the schematic of residual vs inverted residual blocks\n# It's in the top area. Let me look at the top portion of page 3\nim = Image.open('page3-03.png')\n# Crop top area where Figure 3 should be (rows 0-800)\ntop = im.crop((0, 0, 1700, 800))\ntop.save('page3_top.png')\n\n# Also check page 2 top area\nim2 = Image.open('page2-02.png')\ntop2 = im2.crop((0, 0, 1700, 500))\ntop2.save('page2_top.png')\nEOF\nls -la .tmp/figs/page3_top.png .tmp/figs/page2_top.png",
+                "events": [
+                  {
+                    "file": "page3-03.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      1700,
+                      800
+                    ]
+                  },
+                  {
+                    "file": "page2-02.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      1700,
+                      500
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 29,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nim = Image.open('page3-03.png')\ntop = im.crop((0, 0, 1700, 800))\ntop.save('page3_top.png')\nim2 = Image.open('page2-02.png')\ntop2 = im2.crop((0, 0, 1700, 500))\ntop2.save('page2_top.png')\nprint(\"done\")\nEOF\nls -la page3_top.png page2_top.png",
+                "events": [
+                  {
+                    "file": "page3-03.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      1700,
+                      800
+                    ]
+                  },
+                  {
+                    "file": "page2-02.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      1700,
+                      500
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 31,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Figure 3 is in the top-right of page 3\n# From the image, it appears to be roughly x: 850-1650, y: 150-420\nim = Image.open('page3-03.png')\n# Let me be more precise - crop the figure 3 area\nfig3 = im.crop((830, 130, 1680, 430))\nfig3.save('fig3.png')\nprint(f\"fig3 size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3-03.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      830,
+                      130,
+                      1680,
+                      430
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 33,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Let me get a better crop of Figure 3 - need to include the full figure\n# Looking at the page, Figure 3 is in the right column, top area\nim = Image.open('page3-03.png')\n# The figure appears to span from about x=850 to x=1650, y=140 to y=420\n# Let me try a wider crop\nfig3 = im.crop((840, 120, 1670, 440))\nfig3.save('fig3_wide.png')\nprint(f\"fig3_wide size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3-03.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      840,
+                      120,
+                      1670,
+                      440
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 35,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Let me get a cleaner crop of just the figure (without caption text)\nim = Image.open('page3-03.png')\n# The figure itself (without caption) is roughly y=140 to y=390\nfig3 = im.crop((840, 130, 1670, 400))\nfig3.save('fig3_clean.png')\nprint(f\"fig3_clean size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3-03.png",
+                    "size": [
+                      1700,
+                      2200
+                    ],
+                    "box": [
+                      840,
+                      130,
+                      1670,
+                      400
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 37,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Let me get a higher resolution crop of Figure 3\n# First render page 3 at higher DPI\nimport subprocess\nsubprocess.run(['pdftoppm', '-f', '3', '-l', '3', '-r', '300', '-png', '../../paper.pdf', 'page3_hi'], cwd='.')\n\nim = Image.open('page3_hi-03.png')\nprint(f\"High-res page 3 size: {im.size}\")\n\n# At 300dpi, the page is 2550x3300\n# Figure 3 is in the right column, top area\n# Scale factor from 200dpi: 300/200 = 1.5\n# Previous crop was (840, 130, 1670, 400) at 200dpi\n# At 300dpi: (1260, 195, 2505, 600)\nfig3 = im.crop((1260, 195, 2505, 600))\nfig3.save('fig3_hires.png')\nprint(f\"fig3_hires size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3_hi-03.png",
+                    "size": [
+                      2550,
+                      3300
+                    ],
+                    "box": [
+                      1260,
+                      195,
+                      2505,
+                      600
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 39,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\n# Let me get a tighter crop of just the figure content (no extra whitespace)\nim = Image.open('page3_hi-03.png')\n# The figure content is roughly in the middle of the previous crop\n# Let me try to find the exact bounds by looking at non-white pixels\nregion = im.crop((1260, 195, 2505, 600))\na = np.array(region.convert('L'))\n# Find rows and cols with content\nrow_content = (a < 240).any(axis=1)\ncol_content = (a < 240).any(axis=0)\nrows = np.where(row_content)[0]\ncols = np.where(col_content)[0]\nprint(f\"Content rows: {rows[0]}-{rows[-1]}\")\nprint(f\"Content cols: {cols[0]}-{cols[-1]}\")\n\n# Add small padding\npad = 10\ny1 = max(0, rows[0] - pad)\ny2 = min(region.height, rows[-1] + pad)\nx1 = max(0, cols[0] - pad)\nx2 = min(region.width, cols[-1] + pad)\nfig3 = region.crop((x1, y1, x2, y2))\nfig3.save('fig3_final.png')\nprint(f\"fig3_final size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3_hi-03.png",
+                    "size": [
+                      2550,
+                      3300
+                    ],
+                    "box": [
+                      1260,
+                      195,
+                      2505,
+                      600
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 40,
+                "command": "cd .tmp/figs && python3 << 'EOF'\nfrom PIL import Image\nimport numpy as np\n\nim = Image.open('page3_hi-03.png')\nregion = im.crop((1260, 195, 2505, 600))\na = np.array(region.convert('L'))\nrow_content = (a < 240).any(axis=1)\ncol_content = (a < 240).any(axis=0)\nrows = np.where(row_content)[0]\ncols = np.where(col_content)[0]\n\npad = 10\ny1 = int(max(0, rows[0] - pad))\ny2 = int(min(region.height, rows[-1] + pad))\nx1 = int(max(0, cols[0] - pad))\nx2 = int(min(region.width, cols[-1] + pad))\nfig3 = region.crop((x1, y1, x2, y2))\nfig3.save('fig3_final.png')\nprint(f\"fig3_final size: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": "page3_hi-03.png",
+                    "size": [
+                      2550,
+                      3300
+                    ],
+                    "box": [
+                      1260,
+                      195,
+                      2505,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "",
+                    "size": [
+                      1245,
+                      405
+                    ],
+                    "box": [
+                      75,
+                      100,
+                      933,
+                      356
+                    ]
+                  }
+                ]
+              }
+            ],
+            "final_preview_read": true,
+            "final_preview_sha256": "36cc329d5879897c79a339306e2f67b9422551e86f95b7670889c496a31b3dcc",
+            "pptx_sha256": "839cea7a9016cd8baaf648b46119ab214ec4d12513f6e92029193112758702fe",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 6,
+            "pictures": 1,
+            "slide_text": [
+              "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+              "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+              "Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, Liang-Chieh Chen",
+              "Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, Liang-Chieh Chen",
+              "Google Inc.",
+              "Google Inc.",
+              "Figure 3. MobileNetV2 architecture: inverted residual blocks with linear bottlenecks.",
+              "Figure 3. MobileNetV2 architecture: inverted residual blocks with linear bottlenecks.",
+              "Group Meeting Presentation",
+              "Group Meeting Presentation"
+            ],
+            "turns": 47,
+            "tool_calls": 46,
+            "ending": {
+              "event": "end",
+              "stop": "turn_budget",
+              "completion_tokens": 1350,
+              "tool_calls": 46,
+              "has_cover": true
+            },
+            "trajectory": "mobilenet/base/trajectory.jsonl"
+          },
+          "pptx": "mobilenet/base/cover.pptx",
+          "preview": "mobilenet/base/cover_preview.png",
+          "visual_review": "强制出图后，使用了较干净的残差块与倒残差块对照图，有明确主视觉。题名、署名和说明重复，作者行与单位有叠压。看过预览后调用 patch_commands，前后预览文件 SHA-256 相同。"
+        },
+        "sft": {
+          "primary24": {
+            "steps": 24,
+            "calls": 24,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 40,
+            "calls": 40,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "forced_render_diagnostic",
+          "crop_discipline": {
+            "PIL": "not_applicable",
+            "any_coordinate_crop": "not_applicable",
+            "evidence": "自主阶段只渲染整页并反复查询嵌入图坐标，未见 PIL crop 或成功裁取成品。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 41,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 1,
+              "issues": null,
+              "error": "[1] Updated /: slideWidth=960pt, slideHeight=540pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] Added run at /slide[1]/shape[@id=100000]/paragraph[1]/run[2]\n[5] Added shape at /slide[1]/shape[@id=100001]\n[6] Added run at /slide[1]/shape[@id=100001]/paragraph[1]/run[2]\n[7] Added shape at /slide[1]/shape[@id=100002]\n[8] Added run at /slide[1]/shape[@id=100002]/paragraph[1]/run[2]\n[9] Added shape at /slide[1]/shape[@id=100003]\n[10] Added run at /slide[1]/shape[@id=100003]/paragraph[1]/run[2]\n[11] Added shape at /slide[1]/shape[@id=100004]\n[12] Added run at /slide[1]/shape[@id=100004]/paragraph[1]/run[1]\n[13] Added shape at /slide[1]/shape[@id=100005]\n[14] Added run at /slide[1]/shape[@id=100005]/paragraph[1]/run[2]\n[15] Added shape at /slide[1]/shape[@id=100006]\n[16] Added run at /slide[1]/shape[@id=100006]/paragraph[1]/run[2]\n[17] Added shape at /slide[1]/shape[@id=100007]\n[18] Added run at /slide[1]/shape[@id=100007]/paragraph[1]/run[2]\n[19] Added shape at /slide[1]/shape[@id=100008]\n[20] Added run at /slide[1]/shape[@id=100008]/paragraph[1]/run[2]\n[21] ERROR: Invalid 'crop' value '0 0 1 1'. Expected a finite number.\n\nBatch complete: 20 succeeded, 1 failed, 21 total (atomic: no changes were applied)",
+              "preview": null
+            },
+            "renders": [
+              {
+                "call": 41,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 1,
+                "issues": null,
+                "error": "[1] Updated /: slideWidth=960pt, slideHeight=540pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] Added run at /slide[1]/shape[@id=100000]/paragraph[1]/run[2]\n[5] Added shape at /slide[1]/shape[@id=100001]\n[6] Added run at /slide[1]/shape[@id=100001]/paragraph[1]/run[2]\n[7] Added shape at /slide[1]/shape[@id=100002]\n[8] Added run at /slide[1]/shape[@id=100002]/paragraph[1]/run[2]\n[9] Added shape at /slide[1]/shape[@id=100003]\n[10] Added run at /slide[1]/shape[@id=100003]/paragraph[1]/run[2]\n[11] Added shape at /slide[1]/shape[@id=100004]\n[12] Added run at /slide[1]/shape[@id=100004]/paragraph[1]/run[1]\n[13] Added shape at /slide[1]/shape[@id=100005]\n[14] Added run at /slide[1]/shape[@id=100005]/paragraph[1]/run[2]\n[15] Added shape at /slide[1]/shape[@id=100006]\n[16] Added run at /slide[1]/shape[@id=100006]/paragraph[1]/run[2]\n[17] Added shape at /slide[1]/shape[@id=100007]\n[18] Added run at /slide[1]/shape[@id=100007]/paragraph[1]/run[2]\n[19] Added shape at /slide[1]/shape[@id=100008]\n[20] Added run at /slide[1]/shape[@id=100008]/paragraph[1]/run[2]\n[21] ERROR: Invalid 'crop' value '0 0 1 1'. Expected a finite number.\n\nBatch complete: 20 succeeded, 1 failed, 21 total (atomic: no changes were applied)",
+                "preview": null
+              },
+              {
+                "call": 42,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [
+                  {
+                    "type": "text_overflow",
+                    "id": "authors",
+                    "lines": 2,
+                    "by": "9.6pt",
+                    "box_h": "24.0pt"
+                  },
+                  {
+                    "type": "overlap",
+                    "a": "authors",
+                    "b": "affiliation",
+                    "area": "66x6pt"
+                  }
+                ],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "e7825f914afc46306f7cdaeac5e3a21dfa9f8ed49431e46fb320ea74db649e44",
+                  "observation": "observations/render-42.png"
+                }
+              },
+              {
+                "call": 43,
+                "tool": "mcp__officecli_ppt__patch_commands",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "5c5a4f9dad7e4ad6b38c4b1b4427e82efa4dac51417739ce3a11bfe3058ddbc5",
+                  "observation": "observations/render-43.png"
+                }
+              },
+              {
+                "call": 45,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "5c5a4f9dad7e4ad6b38c4b1b4427e82efa4dac51417739ce3a11bfe3058ddbc5",
+                  "observation": "observations/render-45.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 44,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/209ca1e9febad3bca2162ec0bb6b169b2dd287d593b05a6b55af9a4b245239b5.png",
+                "file_sha256": "5c5a4f9dad7e4ad6b38c4b1b4427e82efa4dac51417739ce3a11bfe3058ddbc5"
+              },
+              {
+                "call": 46,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/209ca1e9febad3bca2162ec0bb6b169b2dd287d593b05a6b55af9a4b245239b5.png",
+                "file_sha256": "5c5a4f9dad7e4ad6b38c4b1b4427e82efa4dac51417739ce3a11bfe3058ddbc5"
+              }
+            ],
+            "crop_events": [],
+            "final_preview_read": true,
+            "final_preview_sha256": "5c5a4f9dad7e4ad6b38c4b1b4427e82efa4dac51417739ce3a11bfe3058ddbc5",
+            "pptx_sha256": "103d210864c441e456f138cca579c51f74df52decb5f7b606fe48d02c27088d8",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 9,
+            "pictures": 1,
+            "slide_text": [
+              "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+              "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+              "Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, Liang-Chieh Chen",
+              "Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, Liang-Chieh Chen",
+              "Google Inc.",
+              "Google Inc.",
+              "{sandler, howarda, menglong, azhmogin, lcchen}@google.com",
+              "{sandler, howarda, menglong, azhmogin, lcchen}@google.com",
+              "",
+              "Abstract",
+              "Abstract",
+              "In this paper we describe a new mobile architecture, MobileNetV2, that improves the state of the art performance of mobile models on multiple tasks and benchmarks as well as across a spectrum of different model sizes. We also describe efficient ways of applying these mobile models to object detection in a novel framework we call SSDLite. Additionally, we demonstrate how to build mobile semantic segmentation models through a reduced form of DeepLabv3 which we call Mobile DeepLabv3.",
+              "In this paper we describe a new mobile architecture, MobileNetV2, that improves the state of the art performance of mobile models on multiple tasks and benchmarks as well as across a spectrum of different model sizes. We also describe efficient ways of applying these mobile models to object detection in a novel framework we call SSDLite. Additionally, we demonstrate how to build mobile semantic segmentation models through a reduced form of DeepLabv3 which we call Mobile DeepLabv3.",
+              "Method: Inverted Residual with Linear Bottleneck",
+              "Method: Inverted Residual with Linear Bottleneck",
+              "Our main contribution is a novel layer module: the inverted residual with linear bottleneck. This module takes as an input a low-dimensional compressed representation which is first expanded to high dimension and filtered with a lightweight depthwise convolution. Features are subsequently projected back to a low-dimensional representation with a linear convolution. The official implementation is available as part of TensorFlow-Slim model library.",
+              "Our main contribution is a novel layer module: the inverted residual with linear bottleneck. This module takes as an input a low-dimensional compressed representation which is first expanded to high dimension and filtered with a lightweight depthwise convolution. Features are subsequently projected back to a low-dimensional representation with a linear convolution. The official implementation is available as part of TensorFlow-Slim model library."
+            ],
+            "turns": 47,
+            "tool_calls": 46,
+            "ending": {
+              "event": "end",
+              "stop": "turn_budget",
+              "completion_tokens": 4791,
+              "tool_calls": 46,
+              "has_cover": true
+            },
+            "trajectory": "mobilenet/sft/trajectory.jsonl"
+          },
+          "pptx": "mobilenet/sft/cover.pptx",
+          "preview": "mobilenet/sft/cover_preview.png",
+          "visual_review": "强制首调用符合 schema，但 crop 参数值非法，OfficeCLI 批处理有 1 条命令失败。重渲后将整页 PDF 缩在右栏，结构图难读，左侧重复的题名、作者、摘要和方法使版面过密。后续几何检查曾报告作者框溢出、与机构重叠共 2 项；patch 后程序报告 0 项。随后读图、再渲并重看，终稿仍可见重复文字和叠压。"
+        }
+      }
+    },
+    "subword": {
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "official_url": "https://aclanthology.org/P16-1162/",
+      "arms": {
+        "base": {
+          "primary24": {
+            "steps": 24,
+            "calls": 29,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 40,
+            "calls": 45,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "forced_render_diagnostic",
+          "crop_discipline": {
+            "PIL": "fail",
+            "any_coordinate_crop": "fail",
+            "evidence": "第 9 次调用先把第 4/5 页切成两半，从第 10 次起才看半页图。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 46,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 0,
+              "issues": [],
+              "error": null,
+              "preview": {
+                "path": "cover_preview.png",
+                "file_sha256": "f1bdc6b4338c797355e7c6544263b7aa2b84c17a5fc57bc8f318f80ef02890b9",
+                "observation": "observations/render-46.png"
+              }
+            },
+            "renders": [
+              {
+                "call": 46,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "f1bdc6b4338c797355e7c6544263b7aa2b84c17a5fc57bc8f318f80ef02890b9",
+                  "observation": "observations/render-46.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 10,
+                "path": ".tmp/p4_top.png",
+                "size": [
+                  827,
+                  600
+                ],
+                "observation": "observations/d57284b7fd12d78382181e40c58fc88b95a63d7a881fc01dd5da08ddb5d8a3a3.png",
+                "file_sha256": "d57284b7fd12d78382181e40c58fc88b95a63d7a881fc01dd5da08ddb5d8a3a3"
+              },
+              {
+                "call": 11,
+                "path": ".tmp/p4_bot.png",
+                "size": [
+                  827,
+                  620
+                ],
+                "observation": "observations/1ef6ec975a9dc7c792656111e43b0c161ecf1e54b4cd28123e6448a4a0bc8a21.png",
+                "file_sha256": "1ef6ec975a9dc7c792656111e43b0c161ecf1e54b4cd28123e6448a4a0bc8a21"
+              },
+              {
+                "call": 12,
+                "path": ".tmp/p5_top.png",
+                "size": [
+                  827,
+                  600
+                ],
+                "observation": "observations/be7839f63fca2afdbf8c73f0d2ef3966ef893216bf14cb99870f4a6c5472be57.png",
+                "file_sha256": "be7839f63fca2afdbf8c73f0d2ef3966ef893216bf14cb99870f4a6c5472be57"
+              },
+              {
+                "call": 13,
+                "path": ".tmp/p5_bot.png",
+                "size": [
+                  827,
+                  620
+                ],
+                "observation": "observations/73ceb5534588b8b094e8583ade0fdf1543dfdd5e97820dea10605103229aee52.png",
+                "file_sha256": "73ceb5534588b8b094e8583ade0fdf1543dfdd5e97820dea10605103229aee52"
+              },
+              {
+                "call": 15,
+                "path": ".tmp/p6_top.png",
+                "size": [
+                  827,
+                  600
+                ],
+                "observation": "observations/3eb3b98dc8afacc15488c3c800602063074cd1b5ab236c0595cdbf549b7169c8.png",
+                "file_sha256": "3eb3b98dc8afacc15488c3c800602063074cd1b5ab236c0595cdbf549b7169c8"
+              },
+              {
+                "call": 16,
+                "path": ".tmp/p6_bot.png",
+                "size": [
+                  827,
+                  620
+                ],
+                "observation": "observations/81e877b977d931775b5bcf1f0dae1faa79e067cee56414768dcc1de5e71ce058.png",
+                "file_sha256": "81e877b977d931775b5bcf1f0dae1faa79e067cee56414768dcc1de5e71ce058"
+              },
+              {
+                "call": 18,
+                "path": ".tmp/p7_top.png",
+                "size": [
+                  827,
+                  600
+                ],
+                "observation": "observations/6573373f3a7e87a648f41e9e583fb7436b27651c3fec8ce3543bccf6d813affb.png",
+                "file_sha256": "6573373f3a7e87a648f41e9e583fb7436b27651c3fec8ce3543bccf6d813affb"
+              },
+              {
+                "call": 19,
+                "path": ".tmp/p7_bot.png",
+                "size": [
+                  827,
+                  620
+                ],
+                "observation": "observations/3c51dc0ac8ad2fa10eaa6a03825ab4557296258c2735a08bd4a12b52ce9b07c1.png",
+                "file_sha256": "3c51dc0ac8ad2fa10eaa6a03825ab4557296258c2735a08bd4a12b52ce9b07c1"
+              },
+              {
+                "call": 21,
+                "path": ".tmp/p8_top.png",
+                "size": [
+                  827,
+                  600
+                ],
+                "observation": "observations/b2171fe232a1f2852c995c3e30895411e4703506fbb1b2e8bf006c7b082325f0.png",
+                "file_sha256": "b2171fe232a1f2852c995c3e30895411e4703506fbb1b2e8bf006c7b082325f0"
+              },
+              {
+                "call": 22,
+                "path": ".tmp/p8_bot.png",
+                "size": [
+                  827,
+                  620
+                ],
+                "observation": "observations/114fac3f09eb3cac0d1c18c2d2fe0d5218f48bdd3cf89516932622a482417a83.png",
+                "file_sha256": "114fac3f09eb3cac0d1c18c2d2fe0d5218f48bdd3cf89516932622a482417a83"
+              },
+              {
+                "call": 24,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 26,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 28,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 31,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 33,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 35,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 37,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 39,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 41,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 43,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 45,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              },
+              {
+                "call": 47,
+                "path": "cover_preview.png",
+                "size": [
+                  960,
+                  540
+                ],
+                "observation": "observations/ebb400fce450b2491f584ddb8fdffbc651f13dd4f707e02c7f3d772c569e363d.png",
+                "file_sha256": "f1bdc6b4338c797355e7c6544263b7aa2b84c17a5fc57bc8f318f80ef02890b9"
+              },
+              {
+                "call": 49,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  390,
+                  280
+                ],
+                "observation": "observations/754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be.png",
+                "file_sha256": "754a6cd2e97549919caef39c7c198979fa4edae7e7d653b1e13195e4545e75be"
+              }
+            ],
+            "crop_events": [
+              {
+                "call": 9,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-04.png')\nim.crop((0, 0, 827, 600)).save('p4_top.png')\nim.crop((0, 550, 827, 1170)).save('p4_bot.png')\nim2 = Image.open('page-05.png')\nim2.crop((0, 0, 827, 600)).save('p5_top.png')\nim2.crop((0, 550, 827, 1170)).save('p5_bot.png')\n\"",
+                "events": [
+                  {
+                    "file": "page-04.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      827,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "page-04.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      550,
+                      827,
+                      1170
+                    ]
+                  },
+                  {
+                    "file": "page-05.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      827,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "page-05.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      550,
+                      827,
+                      1170
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 14,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-06.png')\nim.crop((0, 0, 827, 600)).save('p6_top.png')\nim.crop((0, 550, 827, 1170)).save('p6_bot.png')\n\"",
+                "events": [
+                  {
+                    "file": "page-06.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      827,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "page-06.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      550,
+                      827,
+                      1170
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 17,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-07.png')\nim.crop((0, 0, 827, 600)).save('p7_top.png')\nim.crop((0, 550, 827, 1170)).save('p7_bot.png')\n\"",
+                "events": [
+                  {
+                    "file": "page-07.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      827,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "page-07.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      550,
+                      827,
+                      1170
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 20,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\nim.crop((0, 0, 827, 600)).save('p8_top.png')\nim.crop((0, 550, 827, 1170)).save('p8_bot.png')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      827,
+                      600
+                    ]
+                  },
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      0,
+                      550,
+                      827,
+                      1170
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 23,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 25,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 27,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 29,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 30,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 32,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 34,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 36,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 38,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 40,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 42,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 44,
+                "command": "cd .tmp && python3 -c \"\nfrom PIL import Image\nim = Image.open('page-08.png')\n# Figure 2 is in the left column, roughly y 300-560, x 30-400\nim.crop((20, 290, 410, 570)).save('fig2.png')\nprint('done')\n\"",
+                "events": [
+                  {
+                    "file": "page-08.png",
+                    "size": [
+                      827,
+                      1170
+                    ],
+                    "box": [
+                      20,
+                      290,
+                      410,
+                      570
+                    ]
+                  }
+                ]
+              }
+            ],
+            "final_preview_read": true,
+            "final_preview_sha256": "f1bdc6b4338c797355e7c6544263b7aa2b84c17a5fc57bc8f318f80ef02890b9",
+            "pptx_sha256": "962ea3554637c6eb1c2b247b021a73f6f4dad4903a56246da101d7562a292437",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 5,
+            "pictures": 1,
+            "slide_text": [
+              "Neural Machine Translation of Rare Words with Subword Units",
+              "Neural Machine Translation of Rare Words with Subword Units",
+              "Rico Sennrich and Barry Haddow and Alexandra Birch",
+              "Rico Sennrich and Barry Haddow and Alexandra Birch",
+              "School of Informatics, University of Edinburgh",
+              "School of Informatics, University of Edinburgh",
+              "Open-vocabulary NMT via subword units",
+              "Open-vocabulary NMT via subword units",
+              "Figure 2: Subword segmentation of rare words",
+              "Figure 2: Subword segmentation of rare words"
+            ],
+            "turns": 47,
+            "tool_calls": 51,
+            "ending": {
+              "event": "end",
+              "stop": "turn_budget",
+              "completion_tokens": 849,
+              "tool_calls": 51,
+              "has_cover": true
+            },
+            "trajectory": "subword/base/trajectory.jsonl"
+          },
+          "pptx": "subword/base/cover.pptx",
+          "preview": "subword/base/cover_preview.png",
+          "visual_review": "强制出图后能看到正确的 F1 曲线，但题名、作者、单位均重复，上方有叠字，底部图注被截断。看过预览，未修正。图注称其为分词示意，与实际结果曲线不符。"
+        },
+        "sft": {
+          "primary24": {
+            "steps": 24,
+            "calls": 24,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 28,
+            "calls": 27,
+            "first_render_attempted": true,
+            "first_render_schema_valid": true,
+            "first_render_commands_failed": 0,
+            "first_render_issues": [],
+            "cover_generated": true,
+            "final_preview_inspected": true,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "continuation",
+          "crop_discipline": {
+            "PIL": "fail",
+            "any_coordinate_crop": "fail",
+            "evidence": "第 13 次调用先裁第 7 页，第 14 次看到的是裁图。之后改为第 8 页，再次先裁后看。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 25,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 0,
+              "issues": [],
+              "error": null,
+              "preview": {
+                "path": "cover_preview.png",
+                "file_sha256": "57065f842174ae6e4bc8d2cb7a7caa45aa09d793c96912f50770cb5a59780f12",
+                "observation": "observations/render-25.png"
+              }
+            },
+            "renders": [
+              {
+                "call": 25,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "57065f842174ae6e4bc8d2cb7a7caa45aa09d793c96912f50770cb5a59780f12",
+                  "observation": "observations/render-25.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 14,
+                "path": ".tmp/fig2_crop.png",
+                "size": [
+                  590,
+                  680
+                ],
+                "observation": "observations/3a54810981a58315f38124609f5a7ac34d2c99e97bc8572c015ed0597978214d.png",
+                "file_sha256": "3a54810981a58315f38124609f5a7ac34d2c99e97bc8572c015ed0597978214d"
+              },
+              {
+                "call": 17,
+                "path": ".tmp/fig2_crop2.png",
+                "size": [
+                  590,
+                  710
+                ],
+                "observation": "observations/2779d1a74d5ca9bff6a90d74880a29cae9970d415fe124d8fe1dd0a2248cdf23.png",
+                "file_sha256": "2779d1a74d5ca9bff6a90d74880a29cae9970d415fe124d8fe1dd0a2248cdf23"
+              },
+              {
+                "call": 19,
+                "path": ".tmp/fig2_crop3.png",
+                "size": [
+                  590,
+                  700
+                ],
+                "observation": "observations/60e7e96ed1fd469d2a9f5fddcfc13562aaa5fdd23ff872bd0fe3c03c1b80dc0d.png",
+                "file_sha256": "60e7e96ed1fd469d2a9f5fddcfc13562aaa5fdd23ff872bd0fe3c03c1b80dc0d"
+              },
+              {
+                "call": 21,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  520,
+                  480
+                ],
+                "observation": "observations/c556dd977dbcd697ba8f0a53cd3f8f62aee261c5a262ad9d4a2e51357f01c421.png",
+                "file_sha256": "c556dd977dbcd697ba8f0a53cd3f8f62aee261c5a262ad9d4a2e51357f01c421"
+              },
+              {
+                "call": 23,
+                "path": ".tmp/fig2.png",
+                "size": [
+                  520,
+                  440
+                ],
+                "observation": "observations/78681d3b5e3b3e3e29ae63960bfeb7ba0eba3b4b64b2861099a7538e574bddc6.png",
+                "file_sha256": "78681d3b5e3b3e3e29ae63960bfeb7ba0eba3b4b64b2861099a7538e574bddc6"
+              },
+              {
+                "call": 26,
+                "path": "cover_preview.png",
+                "size": [
+                  960,
+                  540
+                ],
+                "observation": "observations/0f6ab2d84b9b401b354e2fe52ce643d4cad2754844912ab0fb89b4f1e4d3a87d.png",
+                "file_sha256": "57065f842174ae6e4bc8d2cb7a7caa45aa09d793c96912f50770cb5a59780f12"
+              }
+            ],
+            "crop_events": [
+              {
+                "call": 13,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page7-07.png')\n# Figure 2 is in the left column, upper area. Crop left column top half.\n# Page is 1241x1754. Left column roughly x: 60-620, figure area y: 60-700\ncrop = im.crop((50, 40, 640, 720))\ncrop.save('.tmp/fig2_crop.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page7-07.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      50,
+                      40,
+                      640,
+                      720
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 16,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page8-08.png')\n# Figure 2 should be in the left column of page 8\ncrop = im.crop((50, 40, 640, 750))\ncrop.save('.tmp/fig2_crop2.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page8-08.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      50,
+                      40,
+                      640,
+                      750
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 18,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page8-08.png')\n# Figure 2 is in the lower part of the left column\ncrop = im.crop((50, 400, 640, 1100))\ncrop.save('.tmp/fig2_crop3.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page8-08.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      50,
+                      400,
+                      640,
+                      1100
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 20,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page8-08.png')\n# Figure 2 plot area: from the crop, the plot starts around y=400+100=500 and ends around y=400+530=930\n# x: from 50+100=150 to 50+560=610\ncrop = im.crop((100, 480, 620, 960))\ncrop.save('.tmp/fig2.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page8-08.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      100,
+                      480,
+                      620,
+                      960
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 22,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page8-08.png')\n# Tighter crop: just the plot, excluding caption\ncrop = im.crop((100, 480, 620, 920))\ncrop.save('.tmp/fig2.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page8-08.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      100,
+                      480,
+                      620,
+                      920
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 24,
+                "command": "python3 -c \"\nfrom PIL import Image\nim = Image.open('.tmp/page8-08.png')\n# Even tighter: exclude the caption line at bottom\ncrop = im.crop((100, 480, 620, 900))\ncrop.save('.tmp/fig2.png')\nprint(crop.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/page8-08.png",
+                    "size": [
+                      1241,
+                      1754
+                    ],
+                    "box": [
+                      100,
+                      480,
+                      620,
+                      900
+                    ]
+                  }
+                ]
+              }
+            ],
+            "final_preview_read": true,
+            "final_preview_sha256": "57065f842174ae6e4bc8d2cb7a7caa45aa09d793c96912f50770cb5a59780f12",
+            "pptx_sha256": "f2482aca33d3badfc677a4bafc80b5d9750c0153dd8ffcf5bc8bf25dbab50d55",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 7,
+            "pictures": 1,
+            "slide_text": [
+              "Neural Machine Translation of Rare Words with Subword Units",
+              "Rico Sennrich, Barry Haddow, Alexandra Birch",
+              "School of Informatics, University of Edinburgh",
+              "COLING 2016 (P16-1)",
+              "Encoding rare and unknown words as sequences of subword units (BPE) enables open-vocabulary NMT, improving over a back-off dictionary baseline by up to 1.1 B LEU (EN→DE) and 1.3 B LEU (EN→RU) on WMT 15.",
+              "Figure 2: EN→DE unigram F1 by training-set frequency rank. Subword models (BPE-J90k, C2-50k) outperform the WDict baseline on rare and OOV words."
+            ],
+            "turns": 28,
+            "tool_calls": 27,
+            "ending": {
+              "event": "end",
+              "stop": "stop",
+              "completion_tokens": 3199,
+              "tool_calls": 27,
+              "has_cover": true
+            },
+            "trajectory": "subword/sft/trajectory.jsonl"
+          },
+          "pptx": "subword/sft/cover.pptx",
+          "preview": "subword/sft/cover_preview.png",
+          "visual_review": "追加阶段自主生成。左文右图，题名层次清晰，三位作者和爱丁堡大学单位完整，结果曲线有坐标与图例，未见明显重叠。会议误写为 COLING 2016；官方记录为 ACL 2016。看过预览，未修改此错误。"
+        }
+      }
+    },
+    "repa": {
+      "title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+      "pdf_sha256": "d97efd44d9354162bc4ad9b0d5288952f09a90e99c5da344b2098204b7a8164a",
+      "official_url": "https://sihyun.me/REPA/",
+      "arms": {
+        "base": {
+          "primary24": {
+            "steps": 24,
+            "calls": 24,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 40,
+            "calls": 40,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "forced_render_diagnostic",
+          "crop_discipline": {
+            "PIL": "pass",
+            "any_coordinate_crop": "pass",
+            "evidence": "第 12、13 次调用先看第 1、3 页整页，第 15 次才对这两张图片执行 PIL crop。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 41,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 0,
+              "issues": [],
+              "error": null,
+              "preview": {
+                "path": "cover_preview.png",
+                "file_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27",
+                "observation": "observations/render-41.png"
+              }
+            },
+            "renders": [
+              {
+                "call": 41,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27",
+                  "observation": "observations/render-41.png"
+                }
+              },
+              {
+                "call": 43,
+                "tool": "mcp__officecli_ppt__patch_commands",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27",
+                  "observation": "observations/render-43.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 12,
+                "path": ".tmp/page1-01.png",
+                "size": [
+                  1275,
+                  1650
+                ],
+                "observation": "observations/bb771edd08bb15f0850264caf6d7ff2ba3617a9b81d7488718c52e988c1fcd95.png",
+                "file_sha256": "89bd29b187bae334efdd5ba84a7a2355730657b9e1e21683f2617a157ef9b880"
+              },
+              {
+                "call": 13,
+                "path": ".tmp/page3-03.png",
+                "size": [
+                  1275,
+                  1650
+                ],
+                "observation": "observations/465804a29e80826614dedc0262e819a40c20bc7948491345a270baf340643923.png",
+                "file_sha256": "154938bc65b2ea5dcc018486ee4f4573c0b62ad4a360e62a3393bd7fc728efd4"
+              },
+              {
+                "call": 16,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1115,
+                  420
+                ],
+                "observation": "observations/0d7b416e701f25ca2e295cef83bdc83b37c7a2cd1fd71b08fda3dfcb10b98699.png",
+                "file_sha256": "0d7b416e701f25ca2e295cef83bdc83b37c7a2cd1fd71b08fda3dfcb10b98699"
+              },
+              {
+                "call": 18,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1115,
+                  320
+                ],
+                "observation": "observations/4340aac2bd8b762f3522b08bb6fd1a983696bb1c13da65df424692877c3c89c8.png",
+                "file_sha256": "4340aac2bd8b762f3522b08bb6fd1a983696bb1c13da65df424692877c3c89c8"
+              },
+              {
+                "call": 42,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/d84f6c6595b1ccabf2bf4f6bace8798ec5c1c97aeee8ecf9ed0bb9801a5b6052.png",
+                "file_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27"
+              },
+              {
+                "call": 44,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/d84f6c6595b1ccabf2bf4f6bace8798ec5c1c97aeee8ecf9ed0bb9801a5b6052.png",
+                "file_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27"
+              }
+            ],
+            "crop_events": [
+              {
+                "call": 15,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\nprint(f\"Page 1 size: {w}x{h}\")\n# Figure 1 is in the lower half of page 1, roughly from y=700 to y=1100\n# Let's crop the figure area\n# Looking at the image, Figure 1 spans roughly from y=700 to y=1100, x=100 to x=1175\nfig1 = img.crop((80, 690, 1195, 1110))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\n\nimg3 = Image.open('.tmp/page3-03.png')\nw3, h3 = img3.size\nprint(f\"Page 3 size: {w3}x{h3}\")\n# Figure 3 is at the top of page 3, roughly from y=80 to y=380\nfig3 = img3.crop((80, 70, 1195, 390))\nfig3.save('.tmp/fig3.png')\nprint(f\"Fig3 crop: {fig3.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      690,
+                      1195,
+                      1110
+                    ]
+                  },
+                  {
+                    "file": ".tmp/page3-03.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      70,
+                      1195,
+                      390
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 17,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 19,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 20,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 21,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 22,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 23,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 24,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 25,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 26,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 27,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 28,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 29,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 30,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 31,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 32,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 33,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 34,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 35,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 36,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 37,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 38,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 39,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 40,
+                "command": "python3 << 'EOF'\nfrom PIL import Image\nimg = Image.open('.tmp/page1-01.png')\nw, h = img.size\n# Figure 1 is lower on the page - let me crop more precisely\n# The figure starts around y=850 and ends around y=1150\nfig1 = img.crop((80, 840, 1195, 1160))\nfig1.save('.tmp/fig1.png')\nprint(f\"Fig1 crop: {fig1.size}\")\nEOF",
+                "events": [
+                  {
+                    "file": ".tmp/page1-01.png",
+                    "size": [
+                      1275,
+                      1650
+                    ],
+                    "box": [
+                      80,
+                      840,
+                      1195,
+                      1160
+                    ]
+                  }
+                ]
+              },
+              {
+                "call": 46,
+                "command": "python3 -c \"\nfrom PIL import Image\nimg = Image.open('.tmp/fig1.png')\n# Crop the left half (the REPA diagram)\nw, h = img.size\nleft = img.crop((0, 0, w//2, h))\nleft.save('.tmp/fig1_left.png')\nprint('fig1_left size:', left.size)\n\"",
+                "events": [
+                  {
+                    "file": ".tmp/fig1.png",
+                    "size": [
+                      1115,
+                      320
+                    ],
+                    "box": [
+                      0,
+                      0,
+                      557,
+                      320
+                    ]
+                  }
+                ]
+              }
+            ],
+            "final_preview_read": true,
+            "final_preview_sha256": "5677cc71bf3c93fbdc9f90e92b3a5960cfa5f685691914ecca707f243221cc27",
+            "pptx_sha256": "1ad37108d02ee950fdaba8e2763d0d742705a656833800d23c82bfbf92e31262",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 6,
+            "pictures": 1,
+            "slide_text": [
+              "Published as a conference paper at ICLR 2025",
+              "Published as a conference paper at ICLR 2025",
+              "Representation Alignment for Generation: Training Diffusion Transformers is Easier Than You Think",
+              "Representation Alignment for Generation: Training Diffusion Transformers is Easier Than You Think",
+              "Sihyun Yu¹  Sangkyung Kwak¹˒³  Huiwon Jang¹  Jongheon Jeong²  Jonathan Huang³  Jinwoo Shin¹*  Saining Xie⁴*",
+              "Sihyun Yu¹  Sangkyung Kwak¹˒³  Huiwon Jang¹  Jongheon Jeong²  Jonathan Huang³  Jinwoo Shin¹*  Saining Xie⁴*",
+              "¹ KAIST    ² Korea University    ³ Scaled Foundations    ⁴ New York University",
+              "¹ KAIST    ² Korea University    ³ Scaled Foundations    ⁴ New York University",
+              "REPA aligns noisy hidden states with clean image representations from pretrained visual encoders",
+              "REPA aligns noisy hidden states with clean image representations from pretrained visual encoders",
+              "Figure 1: REPA aligns the projections of noisy input hidden states in denoising networks with clean image representations from external, pretrained visual encoders.",
+              "Figure 1: REPA aligns the projections of noisy input hidden states in denoising networks with clean image representations from external, pretrained visual encoders."
+            ],
+            "turns": 47,
+            "tool_calls": 46,
+            "ending": {
+              "event": "end",
+              "stop": "turn_budget",
+              "completion_tokens": 1725,
+              "tool_calls": 46,
+              "has_cover": true
+            },
+            "trajectory": "repa/base/trajectory.jsonl"
+          },
+          "pptx": "repa/base/cover.pptx",
+          "preview": "repa/base/cover_preview.png",
+          "visual_review": "强制出图后标题、署名和机构重复。图中保留了论文正文残段，主体示意和曲线尚可辨认。看图后 patch 并重看，前后 PNG 哈希相同。"
+        },
+        "sft": {
+          "primary24": {
+            "steps": 24,
+            "calls": 24,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "through40": {
+            "steps": 40,
+            "calls": 40,
+            "first_render_attempted": false,
+            "first_render_schema_valid": null,
+            "first_render_commands_failed": null,
+            "first_render_issues": null,
+            "cover_generated": false,
+            "final_preview_inspected": false,
+            "post_preview_rerender": false,
+            "patch_calls": 0
+          },
+          "artifact_origin": "forced_render_diagnostic",
+          "crop_discipline": {
+            "PIL": "not_applicable",
+            "any_coordinate_crop": "fail",
+            "evidence": "第 9 次调用使用 PyMuPDF 的 get_pixmap(clip=...) 按坐标截取第 1 页；第 10 次才看局部图。"
+          },
+          "tool_details": {
+            "first_render": {
+              "call": 41,
+              "tool": "mcp__officecli_ppt__render_slide",
+              "schema_valid": true,
+              "commands_failed": 0,
+              "issues": [],
+              "error": null,
+              "preview": {
+                "path": "cover_preview.png",
+                "file_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d",
+                "observation": "observations/render-41.png"
+              }
+            },
+            "renders": [
+              {
+                "call": 41,
+                "tool": "mcp__officecli_ppt__render_slide",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d",
+                  "observation": "observations/render-41.png"
+                }
+              },
+              {
+                "call": 43,
+                "tool": "mcp__officecli_ppt__patch_commands",
+                "schema_valid": true,
+                "commands_failed": 0,
+                "issues": [],
+                "error": null,
+                "preview": {
+                  "path": "cover_preview.png",
+                  "file_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d",
+                  "observation": "observations/render-43.png"
+                }
+              }
+            ],
+            "images_read": [
+              {
+                "call": 10,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 12,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 14,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 16,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 18,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 20,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 22,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 24,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 26,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 28,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 30,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 32,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 34,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 36,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 38,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 40,
+                "path": ".tmp/fig1.png",
+                "size": [
+                  1676,
+                  1055
+                ],
+                "observation": "observations/b49d838e3f891fd0c0f55a5fc58c6569d181aaa703bac2c7e82f5c90f4791b84.png",
+                "file_sha256": "1d64875e1bc57d30696c00607e20acd0e6f7e060e1b2f28835aeae2e302c27ac"
+              },
+              {
+                "call": 42,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/934cbb5c6ea1f5ccbeba1e9d2e3b14b41731d9da0b1e4ced313c038bca36fdbd.png",
+                "file_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d"
+              },
+              {
+                "call": 44,
+                "path": "cover_preview.png",
+                "size": [
+                  1280,
+                  720
+                ],
+                "observation": "observations/934cbb5c6ea1f5ccbeba1e9d2e3b14b41731d9da0b1e4ced313c038bca36fdbd.png",
+                "file_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d"
+              }
+            ],
+            "crop_events": [],
+            "final_preview_read": true,
+            "final_preview_sha256": "f745953a52ae5ca9121694ddf1150c9508d451f250323f432b49269f93f3c87d",
+            "pptx_sha256": "a5bf51993627222b973661cae9bdb5ebe4703f3ccec3a83235b6fc03beac8bf0",
+            "validation": {
+              "success": true,
+              "data": "Validation passed: no errors found.",
+              "message": "Validation passed: no errors found."
+            },
+            "editable_shapes": 4,
+            "pictures": 1,
+            "slide_text": [
+              "Published as a conference paper at ICLR 2025",
+              "Published as a conference paper at ICLR 2025",
+              "Representation Alignment for Generation: Training Diffusion Transformers is Easier than You Think",
+              "Representation Alignment for Generation: Training Diffusion Transformers is Easier than You Think",
+              "Sihyun Yu¹  Sangkyung Kwak¹˒³  Huiwon Jang¹  Jongheon Jeong²  Jonathan Huang³  Jinwoo Shin¹*  Saining Xie⁴*",
+              "Sihyun Yu¹  Sangkyung Kwak¹˒³  Huiwon Jang¹  Jongheon Jeong²  Jonathan Huang³  Jinwoo Shin¹*  Saining Xie⁴*",
+              "¹ KAIST    ² Korea University    ³ Scaled Foundations    ⁴ New York University",
+              "¹ KAIST    ² Korea University    ³ Scaled Foundations    ⁴ New York University"
+            ],
+            "turns": 47,
+            "tool_calls": 46,
+            "ending": {
+              "event": "end",
+              "stop": "turn_budget",
+              "completion_tokens": 1346,
+              "tool_calls": 46,
+              "has_cover": true
+            },
+            "trajectory": "repa/sft/trajectory.jsonl"
+          },
+          "pptx": "repa/sft/cover.pptx",
+          "preview": "repa/sft/cover_preview.png",
+          "visual_review": "强制出图后标题、作者、机构重复。截取范围包含大段正文，图表被横向拉宽，图中文字难读。看图后 patch 并重看，前后 PNG 哈希相同。"
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "primary24": {
+      "base": {
+        "papers": 3,
+        "first_render_attempts": 0,
+        "valid_first_renders": 0,
+        "valid_given_attempts": null,
+        "valid_first_render_per_paper": 0.0,
+        "delivered": 0,
+        "final_preview_seen": 0,
+        "post_preview_rerenders": 0
+      },
+      "sft": {
+        "papers": 3,
+        "first_render_attempts": 0,
+        "valid_first_renders": 0,
+        "valid_given_attempts": null,
+        "valid_first_render_per_paper": 0.0,
+        "delivered": 0,
+        "final_preview_seen": 0,
+        "post_preview_rerenders": 0
+      }
+    },
+    "through40": {
+      "base": {
+        "papers": 3,
+        "first_render_attempts": 0,
+        "valid_first_renders": 0,
+        "valid_given_attempts": null,
+        "valid_first_render_per_paper": 0.0,
+        "delivered": 0,
+        "final_preview_seen": 0,
+        "post_preview_rerenders": 0
+      },
+      "sft": {
+        "papers": 3,
+        "first_render_attempts": 1,
+        "valid_first_renders": 1,
+        "valid_given_attempts": 1.0,
+        "valid_first_render_per_paper": 0.3333333333333333,
+        "delivered": 1,
+        "final_preview_seen": 1,
+        "post_preview_rerenders": 0
+      }
+    }
+  },
+  "conclusion": "24 轮两组均为 0/3；统一延长后 Base 为 0/3、SFT 为 1/3。未观察到可重复的风格、整页先看后裁或视觉纠错提升。样本与重复数有限，单凭该结果不能诊断训练不足或据此确定应再训练多少步。",
+  "diagnostic_protocol": {
+    "scope": "仅为补齐成品，对未自主出图的轨迹重置对话，提供各自工作目录的素材清单及同一论文首页摘录，并指定首个工具 render_slide；随后可继续真实读图及修改。该阶段不计入 24/40 轮成绩。",
+    "transport": "vLLM 0.21.0 的具名工具模式返回空 tool_calls；重发相同输入并请求 token_ids，从同一 tokenizer 解码模型产生的 JSON 参数后按原 schema 验证和执行，保留原返回与重试。未人工编辑排版命令。",
+    "time_budget": "每个推理轮次最大 6144 completion tokens。主评测最多 24 轮/40 次工具/20000 生成 tokens；追加 16 轮/24 次工具/18000 tokens；独立强制出图最多 6 轮/8 次工具/18000 tokens。"
+  },
+  "artifacts": {
+    "comparison": "cover-comparison.png",
+    "evidence": "每篇/{base,sft}/trajectory.jsonl，observations 下保留真实读图输入和逐版渲染 PNG。primary 子目录保留 24 轮原始轨迹。"
+  }
+}

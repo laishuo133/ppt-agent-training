@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "stdout": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-pure-pdf-v2/runner/.task-python/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.\n  warnings.warn(\n9 Feature Pyramid Networks f\ncrop (100, 110)\nPillow 13.0.0 PyMuPDF 2.2\n[exit 0]",
+  "observed_operations": [
+    "PIL.crop",
+    "pdf.text",
+    "pdftoppm",
+    "pdftotext"
+  ],
+  "source": "fpn.pdf"
+}

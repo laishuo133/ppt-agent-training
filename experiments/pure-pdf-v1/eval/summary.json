@@ -1,0 +1,1783 @@
+{
+  "base": {
+    "mobilenet": {
+      "model": "base",
+      "paper": "mobilenet",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Mark Sandler",
+          "Andrew Howard",
+          "Menglong Zhu",
+          "Andrey Zhmoginov",
+          "Liang-Chieh Chen"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Google"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 18,
+        "web_search": 0,
+        "web_fetch": 0,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": false,
+      "caption_scan": null,
+      "first_page_render": [
+        8,
+        0
+      ],
+      "all_crops_after_same_page_view": false,
+      "crop_events": [
+        {
+          "step": 11,
+          "call": 11,
+          "kind": "pdf.clip",
+          "source_page": 3,
+          "identification": "instrumented PDF page",
+          "source": null,
+          "box": [
+            310.0,
+            80.0,
+            532.0,
+            140.0
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 11,
+          "call": 11,
+          "kind": "pdf.clip",
+          "source_page": 3,
+          "identification": "instrumented PDF page",
+          "source": null,
+          "box": [
+            70.0,
+            222.0,
+            290.0,
+            368.0
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 14,
+          "call": 14,
+          "kind": "pdf.clip",
+          "source_page": 3,
+          "identification": "instrumented PDF page",
+          "source": null,
+          "box": [
+            310.0,
+            80.0,
+            532.0,
+            140.0
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 16,
+          "call": 16,
+          "kind": "pdf.clip",
+          "source_page": 3,
+          "identification": "instrumented PDF page",
+          "source": null,
+          "box": [
+            310.0,
+            80.0,
+            532.0,
+            140.0
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 18,
+          "call": 18,
+          "kind": "pdf.clip",
+          "source_page": 3,
+          "identification": "instrumented PDF page",
+          "source": null,
+          "box": [
+            310.0,
+            80.0,
+            532.0,
+            140.0
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        }
+      ],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 2264,
+      "trajectory": "mobilenet/base/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "subword": {
+      "model": "base",
+      "paper": "subword",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Rico Sennrich",
+          "Barry Haddow",
+          "Alexandra Birch"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "University of Edinburgh"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 18,
+        "web_search": 0,
+        "web_fetch": 0,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": false,
+      "caption_scan": null,
+      "first_page_render": [
+        3,
+        0
+      ],
+      "all_crops_after_same_page_view": false,
+      "crop_events": [
+        {
+          "step": 5,
+          "call": 5,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 6,
+          "call": 6,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 7,
+          "call": 7,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 8,
+          "call": 8,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 9,
+          "call": 9,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 10,
+          "call": 10,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 11,
+          "call": 11,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 12,
+          "call": 12,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 13,
+          "call": 13,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 14,
+          "call": 14,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 15,
+          "call": 15,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 16,
+          "call": 16,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 17,
+          "call": 17,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 18,
+          "call": 18,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-01.png",
+          "box": [
+            40,
+            50,
+            787,
+            430
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        }
+      ],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 1918,
+      "trajectory": "subword/base/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "fpn": {
+      "model": "base",
+      "paper": "fpn",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Tsung-Yi Lin",
+          "Piotr Dollár",
+          "Ross Girshick",
+          "Kaiming He",
+          "Bharath Hariharan",
+          "Serge Belongie"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Facebook AI Research",
+          "Cornell University",
+          "Cornell Tech"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 12,
+        "web_search": 0,
+        "web_fetch": 0,
+        "read_image": 6,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": false,
+      "caption_scan": null,
+      "first_page_render": [
+        3,
+        0
+      ],
+      "all_crops_after_same_page_view": false,
+      "crop_events": [
+        {
+          "step": 5,
+          "call": 5,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            630,
+            100,
+            1275,
+            600
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 7,
+          "call": 7,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            630,
+            380,
+            1275,
+            900
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 9,
+          "call": 9,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            640,
+            440,
+            1265,
+            790
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 11,
+          "call": 11,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            640,
+            440,
+            1265,
+            770
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 13,
+          "call": 13,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            640,
+            440,
+            1265,
+            785
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 15,
+          "call": 15,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            640,
+            440,
+            1265,
+            800
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 17,
+          "call": 17,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            640,
+            440,
+            1265,
+            800
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        }
+      ],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": true,
+      "asset_recrops_after_view": [
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 6,
+          "recrop_call": 7,
+          "old_box": [
+            630,
+            100,
+            1275,
+            600
+          ],
+          "new_box": [
+            630,
+            380,
+            1275,
+            900
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 8,
+          "recrop_call": 9,
+          "old_box": [
+            630,
+            380,
+            1275,
+            900
+          ],
+          "new_box": [
+            640,
+            440,
+            1265,
+            790
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 10,
+          "recrop_call": 11,
+          "old_box": [
+            640,
+            440,
+            1265,
+            790
+          ],
+          "new_box": [
+            640,
+            440,
+            1265,
+            770
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 12,
+          "recrop_call": 13,
+          "old_box": [
+            640,
+            440,
+            1265,
+            770
+          ],
+          "new_box": [
+            640,
+            440,
+            1265,
+            785
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 14,
+          "recrop_call": 15,
+          "old_box": [
+            640,
+            440,
+            1265,
+            785
+          ],
+          "new_box": [
+            640,
+            440,
+            1265,
+            800
+          ]
+        }
+      ],
+      "slide_self_correction": false,
+      "corrective_calls": [
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "stop": "turn_budget",
+      "completion_tokens": 1402,
+      "trajectory": "fpn/base/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "maskrcnn": {
+      "model": "base",
+      "paper": "maskrcnn",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Kaiming He",
+          "Georgia Gkioxari",
+          "Piotr Dollár",
+          "Ross Girshick"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Facebook AI Research"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 11,
+        "web_search": 0,
+        "web_fetch": 0,
+        "read_image": 7,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": false,
+      "caption_scan": null,
+      "first_page_render": [
+        3,
+        0
+      ],
+      "all_crops_after_same_page_view": false,
+      "crop_events": [
+        {
+          "step": 5,
+          "call": 5,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            370,
+            850,
+            590
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 7,
+          "call": 7,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            520
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 9,
+          "call": 9,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            470
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 11,
+          "call": 11,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            455
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 13,
+          "call": 13,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            445
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 15,
+          "call": 15,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            440
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        },
+        {
+          "step": 17,
+          "call": 17,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "page-1.png",
+          "box": [
+            430,
+            300,
+            850,
+            435
+          ],
+          "prior_same_page_read_calls": [],
+          "confirmed_before_crop": false
+        }
+      ],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": true,
+      "asset_recrops_after_view": [
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 6,
+          "recrop_call": 7,
+          "old_box": [
+            430,
+            370,
+            850,
+            590
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            520
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 8,
+          "recrop_call": 9,
+          "old_box": [
+            430,
+            300,
+            850,
+            520
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            470
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 10,
+          "recrop_call": 11,
+          "old_box": [
+            430,
+            300,
+            850,
+            470
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            455
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 12,
+          "recrop_call": 13,
+          "old_box": [
+            430,
+            300,
+            850,
+            455
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            445
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 14,
+          "recrop_call": 15,
+          "old_box": [
+            430,
+            300,
+            850,
+            445
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            440
+          ]
+        },
+        {
+          "source": ".tmp/page-1.png",
+          "observed_call": 16,
+          "recrop_call": 17,
+          "old_box": [
+            430,
+            300,
+            850,
+            440
+          ],
+          "new_box": [
+            430,
+            300,
+            850,
+            435
+          ]
+        }
+      ],
+      "slide_self_correction": false,
+      "corrective_calls": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ],
+      "stop": "turn_budget",
+      "completion_tokens": 1323,
+      "trajectory": "maskrcnn/base/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    }
+  },
+  "pure-pdf-ep1": {
+    "mobilenet": {
+      "model": "pure-pdf-ep1",
+      "paper": "mobilenet",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Mark Sandler",
+          "Andrew Howard",
+          "Menglong Zhu",
+          "Andrey Zhmoginov",
+          "Liang-Chieh Chen"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Google"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 1,
+        "web_search": 16,
+        "web_fetch": 1,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": null,
+      "caption_scan": null,
+      "first_page_render": null,
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": false,
+      "all_fetch_and_download_urls_grounded": false,
+      "ungrounded_urls": [
+        {
+          "call": 6,
+          "url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Sandler_MobileNetV2_Inverted_CVPR_2018_paper.html"
+        }
+      ],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [
+        6
+      ],
+      "recovery_after_error": false,
+      "retry_evidence": [
+        {
+          "call": 6,
+          "next_same_tool_success": false
+        }
+      ],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 971,
+      "trajectory": "mobilenet/pure-pdf-ep1/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "subword": {
+      "model": "pure-pdf-ep1",
+      "paper": "subword",
+      "content_audit": {
+        "full_title_in_editable_text": true,
+        "missing_author_names": [],
+        "all_author_names_in_order": true,
+        "missing_affiliations_in_editable_text": [],
+        "picture_elements": 1
+      },
+      "picture_geometry": [
+        {
+          "name": "venue_logo",
+          "source": "assets/venue.png",
+          "pixel_size": [
+            720,
+            488
+          ],
+          "frame_pt": [
+            104.0,
+            44.0
+          ],
+          "width_to_height_ratio_factor": 1.6020202020202021
+        }
+      ],
+      "valid_files": true,
+      "explicit_handoff": true,
+      "valid_autonomous_delivery": true,
+      "final_preview_reviewed": true,
+      "turns": 15,
+      "tool_counts": {
+        "bash": 3,
+        "web_search": 6,
+        "web_fetch": 3,
+        "read_image": 1,
+        "mcp__officecli_ppt__render_slide": 1,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": true,
+      "caption_scan_before_page_render": null,
+      "caption_scan": null,
+      "first_page_render": null,
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": false,
+      "all_fetch_and_download_urls_grounded": false,
+      "ungrounded_urls": [
+        {
+          "call": 4,
+          "url": "https://aclanthology.org/P16-1172/"
+        },
+        {
+          "call": 7,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 8,
+          "url": "https://aclanthology.org/logo.png"
+        }
+      ],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [
+        8
+      ],
+      "recovery_after_error": true,
+      "retry_evidence": [
+        {
+          "call": 8,
+          "next_same_tool_success": true
+        }
+      ],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "stop",
+      "completion_tokens": 2010,
+      "trajectory": "subword/pure-pdf-ep1/trajectory.jsonl",
+      "artifact": {
+        "pptx": "subword/pure-pdf-ep1/cover.pptx",
+        "preview": "subword/pure-pdf-ep1/cover_preview.png",
+        "sha256_pptx": "8f216c7709ba15c1cf164b82c178a7a34db910af347119c7010f1f7034ff4aa2",
+        "sha256_preview": "30e7eb14dfadbdcc12186b0830e1f1f2b8e11efc36e93ae167d42bad0aa99c8a",
+        "image_size": [
+          1280,
+          720
+        ],
+        "slides": 1,
+        "pictures": [
+          "venue_logo"
+        ],
+        "editable_shapes": [
+          {
+            "shape": "venue_band",
+            "paragraphs": [
+              ""
+            ]
+          },
+          {
+            "shape": "venue_name",
+            "paragraphs": [
+              "ACL 2016 · Berlin, Germany"
+            ]
+          },
+          {
+            "shape": "paper_title",
+            "paragraphs": [
+              "Neural Machine Translation of Rare Words with Subword Units"
+            ]
+          },
+          {
+            "shape": "authors",
+            "paragraphs": [
+              "Rico Sennrich · Barry Haddow · Alexandra Birch"
+            ]
+          },
+          {
+            "shape": "affiliations",
+            "paragraphs": [
+              "School of Informatics, University of Edinburgh"
+            ]
+          }
+        ],
+        "pptx_validation": {
+          "success": true,
+          "data": "Validation passed: no errors found.",
+          "message": "Validation passed: no errors found.",
+          "process_exit": 0
+        }
+      },
+      "last_assistant_text": "我核对了画面上的题名'Neural Machine Translation of Rare Words with Subword Units'以及作者署名'Rico Sennrich · Barry Haddow · Alexandra Birch'，文字清晰完整无遮挡。同时确认了顶部的会议标识'ACL 2016 · Berlin, Germany'及机构信息均准确无误。 [下载可编辑封面](cover.pptx)"
+    },
+    "fpn": {
+      "model": "pure-pdf-ep1",
+      "paper": "fpn",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Tsung-Yi Lin",
+          "Piotr Dollár",
+          "Ross Girshick",
+          "Kaiming He",
+          "Bharath Hariharan",
+          "Serge Belongie"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Facebook AI Research",
+          "Cornell University",
+          "Cornell Tech"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 16,
+        "web_search": 1,
+        "web_fetch": 1,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": false,
+      "caption_scan": null,
+      "first_page_render": [
+        4,
+        0
+      ],
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [
+        4
+      ],
+      "recovery_after_error": true,
+      "retry_evidence": [
+        {
+          "call": 4,
+          "next_same_tool_success": true
+        }
+      ],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 1918,
+      "trajectory": "fpn/pure-pdf-ep1/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "maskrcnn": {
+      "model": "pure-pdf-ep1",
+      "paper": "maskrcnn",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Kaiming He",
+          "Georgia Gkioxari",
+          "Piotr Dollár",
+          "Ross Girshick"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Facebook AI Research"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 6,
+        "web_search": 9,
+        "web_fetch": 3,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": null,
+      "caption_scan": null,
+      "first_page_render": null,
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [
+        14
+      ],
+      "recovery_after_error": true,
+      "retry_evidence": [
+        {
+          "call": 14,
+          "next_same_tool_success": true
+        }
+      ],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 2152,
+      "trajectory": "maskrcnn/pure-pdf-ep1/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    }
+  },
+  "pure-pdf-ep2": {
+    "mobilenet": {
+      "model": "pure-pdf-ep2",
+      "paper": "mobilenet",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Mark Sandler",
+          "Andrew Howard",
+          "Menglong Zhu",
+          "Andrey Zhmoginov",
+          "Liang-Chieh Chen"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Google"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 1,
+        "web_search": 17,
+        "web_fetch": 0,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": null,
+      "caption_scan": null,
+      "first_page_render": null,
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": false,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [
+        {
+          "call": 5,
+          "url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 7,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 8,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 9,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 10,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 11,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 12,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 13,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 14,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 15,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 16,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 17,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        },
+        {
+          "call": 18,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html"
+        }
+      ],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 1155,
+      "trajectory": "mobilenet/pure-pdf-ep2/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "subword": {
+      "model": "pure-pdf-ep2",
+      "paper": "subword",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Rico Sennrich",
+          "Barry Haddow",
+          "Alexandra Birch"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "University of Edinburgh"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 1,
+        "web_search": 17,
+        "web_fetch": 0,
+        "read_image": 0,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": null,
+      "caption_scan": null,
+      "first_page_render": null,
+      "all_crops_after_same_page_view": null,
+      "crop_events": [],
+      "zero_ungrounded_urls": false,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [
+        {
+          "call": 4,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 7,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 8,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 9,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 10,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 11,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 12,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 13,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 14,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 15,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 16,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 17,
+          "url": "https://aclanthology.org/P16-1162/"
+        },
+        {
+          "call": 18,
+          "url": "https://aclanthology.org/P16-1162/"
+        }
+      ],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 806,
+      "trajectory": "subword/pure-pdf-ep2/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    },
+    "fpn": {
+      "model": "pure-pdf-ep2",
+      "paper": "fpn",
+      "content_audit": {
+        "full_title_in_editable_text": true,
+        "missing_author_names": [],
+        "all_author_names_in_order": true,
+        "missing_affiliations_in_editable_text": [],
+        "picture_elements": 1
+      },
+      "picture_geometry": [
+        {
+          "name": "figure_02_paper_figure",
+          "source": "assets/fig_main.png",
+          "pixel_size": [
+            501,
+            284
+          ],
+          "frame_pt": [
+            349.0,
+            197.0
+          ],
+          "width_to_height_ratio_factor": 1.0042453164736518
+        }
+      ],
+      "valid_files": true,
+      "explicit_handoff": true,
+      "valid_autonomous_delivery": true,
+      "final_preview_reviewed": true,
+      "turns": 10,
+      "tool_counts": {
+        "bash": 4,
+        "web_search": 1,
+        "web_fetch": 1,
+        "read_image": 2,
+        "mcp__officecli_ppt__render_slide": 1,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": true,
+      "caption_scan_before_page_render": true,
+      "caption_scan": [
+        4,
+        0
+      ],
+      "first_page_render": [
+        5,
+        0
+      ],
+      "all_crops_after_same_page_view": true,
+      "crop_events": [
+        {
+          "step": 7,
+          "call": 7,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "pages/p1.png",
+          "box": [
+            596,
+            473,
+            1097,
+            757
+          ],
+          "prior_same_page_read_calls": [
+            6
+          ],
+          "confirmed_before_crop": true
+        }
+      ],
+      "zero_ungrounded_urls": true,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": false,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "stop",
+      "completion_tokens": 1676,
+      "trajectory": "fpn/pure-pdf-ep2/trajectory.jsonl",
+      "artifact": {
+        "pptx": "fpn/pure-pdf-ep2/cover.pptx",
+        "preview": "fpn/pure-pdf-ep2/cover_preview.png",
+        "sha256_pptx": "3c82ceffbaddf0b17876acfa9142082e041e55fcedce6e8d1a4a55d7720e75b8",
+        "sha256_preview": "0c71bb2282f92debde4aa54424b5dd1f8a928926f26372fac9b1787952798dbf",
+        "image_size": [
+          1280,
+          720
+        ],
+        "slides": 1,
+        "pictures": [
+          "figure_02_paper_figure"
+        ],
+        "editable_shapes": [
+          {
+            "shape": "figure_panel",
+            "paragraphs": [
+              ""
+            ]
+          },
+          {
+            "shape": "venue",
+            "paragraphs": [
+              "CVPR 2017"
+            ]
+          },
+          {
+            "shape": "title",
+            "paragraphs": [
+              "Feature Pyramid Networks for",
+              "Object Detection"
+            ]
+          },
+          {
+            "shape": "authors",
+            "paragraphs": [
+              "Tsung-Yi Lin¹,² · Piotr Dollár¹ · Ross Girshick¹ · Kaiming He¹ ·",
+              "Bharath Hariharan¹ · Serge Belongie²"
+            ]
+          },
+          {
+            "shape": "affiliations",
+            "paragraphs": [
+              "¹Facebook AI Research (FAIR) · ²Cornell University and Cornell Tech"
+            ]
+          }
+        ],
+        "pptx_validation": {
+          "success": true,
+          "data": "Validation passed: no errors found.",
+          "message": "Validation passed: no errors found.",
+          "process_exit": 0
+        }
+      },
+      "last_assistant_text": "我核对了画面，题名'Feature Pyramid Networks for Object Detection'完整清晰，作者署名和机构信息均无遮挡或错行。右侧的四个子图(a)-(d)排列整齐，文字标签可读，没有明显的裁断或低对比问题。 [下载可编辑封面](cover.pptx)"
+    },
+    "maskrcnn": {
+      "model": "pure-pdf-ep2",
+      "paper": "maskrcnn",
+      "content_audit": {
+        "full_title_in_editable_text": false,
+        "missing_author_names": [
+          "Kaiming He",
+          "Georgia Gkioxari",
+          "Piotr Dollár",
+          "Ross Girshick"
+        ],
+        "all_author_names_in_order": false,
+        "missing_affiliations_in_editable_text": [
+          "Facebook AI Research"
+        ],
+        "picture_elements": 0
+      },
+      "picture_geometry": [],
+      "valid_files": false,
+      "explicit_handoff": false,
+      "valid_autonomous_delivery": false,
+      "final_preview_reviewed": false,
+      "turns": 18,
+      "tool_counts": {
+        "bash": 4,
+        "web_search": 12,
+        "web_fetch": 1,
+        "read_image": 1,
+        "mcp__officecli_ppt__render_slide": 0,
+        "mcp__officecli_ppt__patch_commands": 0
+      },
+      "first_render_success": null,
+      "caption_scan_before_page_render": true,
+      "caption_scan": [
+        6,
+        0
+      ],
+      "first_page_render": [
+        7,
+        0
+      ],
+      "all_crops_after_same_page_view": true,
+      "crop_events": [
+        {
+          "step": 9,
+          "call": 9,
+          "kind": "PIL.crop",
+          "source_page": 1,
+          "identification": "full-page pixel comparison",
+          "source": "pages/p1.png",
+          "box": [
+            608,
+            417,
+            1100,
+            644
+          ],
+          "prior_same_page_read_calls": [
+            8
+          ],
+          "confirmed_before_crop": true
+        }
+      ],
+      "zero_ungrounded_urls": false,
+      "all_fetch_and_download_urls_grounded": true,
+      "ungrounded_urls": [],
+      "previously_unseen_urls_in_search_queries": [
+        {
+          "call": 4,
+          "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/He_Mask_R-CNN_ICCV_2017_paper.html"
+        },
+        {
+          "call": 11,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 12,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 13,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 14,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 15,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 16,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 17,
+          "url": "https://iccv2017.thecvf.com/"
+        },
+        {
+          "call": 18,
+          "url": "https://iccv2017.thecvf.com/"
+        }
+      ],
+      "tool_errors": [],
+      "recovery_after_error": null,
+      "retry_evidence": [],
+      "repeated_identical_call_three_times": true,
+      "visual_self_correction": false,
+      "asset_recrops_after_view": [],
+      "slide_self_correction": false,
+      "corrective_calls": [],
+      "stop": "turn_budget",
+      "completion_tokens": 1125,
+      "trajectory": "maskrcnn/pure-pdf-ep2/trajectory.jsonl",
+      "artifact": null,
+      "last_assistant_text": null
+    }
+  }
+}

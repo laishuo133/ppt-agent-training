@@ -1,0 +1,37 @@
+{
+  "cases": {
+    "mobilenet": {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "title_matches": []
+    },
+    "subword": {
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "title_matches": []
+    },
+    "fpn": {
+      "title": "Feature Pyramid Networks for Object Detection",
+      "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "title_matches": []
+    },
+    "maskrcnn": {
+      "title": "Mask R-CNN",
+      "pdf_sha256": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "title_matches": []
+    }
+  },
+  "training_titles_checked": 130,
+  "matching": "normalized title and PDF SHA256",
+  "source_commit": "678d44d22b25129bb9fc13d0cdfd8c286e313d0a",
+  "max_turns": 12,
+  "max_calls": 24,
+  "max_tokens_per_turn": 6144,
+  "max_completion_tokens": 24576,
+  "temperature": 0.2,
+  "presence_penalty": 0.2,
+  "seed": 42,
+  "enable_thinking": false,
+  "selection": "Rank v6 arms by valid autonomous handoffs, then number of suitable final covers, then reviewed final previews, then earlier checkpoint. For the specialist use epochs 3 and 4 if finite and stable. Rerun Base, the selected v6 baseline and both specialist adapters together on one BF16 TP=2 server in final/. Keep first-stage trials for selection only.",
+  "cases_per_arm": 4
+}

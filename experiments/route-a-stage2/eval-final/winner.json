@@ -1,0 +1,34 @@
+{
+  "winner_served_name": "checkpoint-40",
+  "winner_adapter": "/home/lss/ppt-sft-v6-160/run-nf4-lr5e5/checkpoint-40",
+  "ranking": {
+    "base": [
+      3,
+      4,
+      1,
+      -5.666666666666667,
+      false
+    ],
+    "checkpoint-40": [
+      4,
+      4,
+      4,
+      -4.25,
+      true
+    ],
+    "specialist-20": [
+      3,
+      3,
+      2,
+      -5,
+      false
+    ],
+    "specialist-40": [
+      3,
+      3,
+      2,
+      -4.333333333333333,
+      false
+    ]
+  }
+}

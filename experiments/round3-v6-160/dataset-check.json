@@ -1,0 +1,16 @@
+{
+  "commit": "678d44d22b25129bb9fc13d0cdfd8c286e313d0a",
+  "rows": 160,
+  "unique_rows": 130,
+  "image_references": 389,
+  "unique_images": 314,
+  "sha256": "05d969c856ee089b90bb6bf3e08acec5f815200d17a8d9fd295d53a6ab3fc2df",
+  "reference_png": 0,
+  "eval_pdf_matches": {
+    "mobilenet": [],
+    "subword": [],
+    "repa": [
+      "095"
+    ]
+  }
+}

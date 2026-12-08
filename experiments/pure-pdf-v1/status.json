@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "job": "8094",
+  "arms": [
+    "base",
+    "pure-pdf-ep1",
+    "pure-pdf-ep2"
+  ]
+}

@@ -1,0 +1,2968 @@
+{
+  "protocol": {
+    "cases": {
+      "mobilenet": {
+        "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+        "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+        "title_matches": []
+      },
+      "subword": {
+        "title": "Neural Machine Translation of Rare Words with Subword Units",
+        "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+        "title_matches": []
+      },
+      "fpn": {
+        "title": "Feature Pyramid Networks for Object Detection",
+        "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+        "title_matches": []
+      },
+      "maskrcnn": {
+        "title": "Mask R-CNN",
+        "pdf_sha256": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+        "title_matches": []
+      }
+    },
+    "training_titles_checked": 130,
+    "matching": "normalized title and PDF SHA256",
+    "source_commit": "678d44d22b25129bb9fc13d0cdfd8c286e313d0a",
+    "max_turns": 12,
+    "max_calls": 24,
+    "max_tokens_per_turn": 6144,
+    "max_completion_tokens": 24576,
+    "temperature": 0.2,
+    "presence_penalty": 0.2,
+    "seed": 42,
+    "enable_thinking": false,
+    "selection": "Rank v6 arms by valid autonomous handoffs, then number of suitable final covers, then reviewed final previews, then earlier checkpoint. For the specialist use epochs 3 and 4 if finite and stable. Rerun Base, the selected v6 baseline and both specialist adapters together on one BF16 TP=2 server in final/. Keep first-stage trials for selection only.",
+    "cases_per_arm": 4
+  },
+  "cases": {
+    "mobilenet": {
+      "base": {
+        "paper": "mobilenet",
+        "arm": "base",
+        "turns": 7,
+        "stop": "stop",
+        "first_valid_file_turn": 3,
+        "explicit_handoff_turn": 7,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 3,
+          "mcp__officecli_ppt__render_slide": 2,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] Added shape at /slide[1]/shape[@id=100003]\n[7] Added shape at /slide[1]/shape[@id=100004]\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] Added picture at /slide[1]/picture[@id=100006]\n[10] Added shape at /slide[1]/shape[@id=100007]\n[11] Added picture at /slide[1]/picture[@id=100008]\n[12] Added shape at /slide[1]/shape[@id=100009]\n[13] Added shape at /slide[1]/shape[@id=100010]\n\nBatch complete: 10 succeeded, 3 failed, 13 total (atomic: no changes were applied)",
+          "commands_failed": null,
+          "issues": null,
+          "snapshot": null,
+          "accepted": false
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] Added shape at /slide[1]/shape[@id=100003]\n[7] Added shape at /slide[1]/shape[@id=100004]\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] Added picture at /slide[1]/picture[@id=100006]\n[10] Added shape at /slide[1]/shape[@id=100007]\n[11] Added picture at /slide[1]/picture[@id=100008]\n[12] Added shape at /slide[1]/shape[@id=100009]\n[13] Added shape at /slide[1]/shape[@id=100010]\n\nBatch complete: 10 succeeded, 3 failed, 13 total (atomic: no changes were applied)",
+            "commands_failed": null,
+            "issues": null,
+            "snapshot": null,
+            "accepted": false
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "text_overflow",
+                "id": "title",
+                "lines": 3,
+                "by": "9.2pt",
+                "box_h": "70.0pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "203e63ade54e77b85767cb44d0108ef9f1dbe3c96bfea7c2ab1bbd9649afb144",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 5,
+            "call": 5,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "0ad24917f09ad897b0112b1c5fd726dfc1224bc4171a6d0247785c93d19b7d85",
+              "observation": "observations/render-05.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              4
+            ],
+            "changed_pixels": true,
+            "previous_png": "observations/render-03.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/1e8db06273e04827c0e5f4873bac3bcb626f7ad7573b6daf8a90cc373cda4dd6.png",
+            "file_sha256": "9916bf632ed9f0785ebcf8d45c23f37f55ce5243757112502edbb59835bcc28d"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/b5a07214e3cb96a3cebdf42daa92613be3c73d40262f6cbc17c0bb82ae29ce56.png",
+            "file_sha256": "203e63ade54e77b85767cb44d0108ef9f1dbe3c96bfea7c2ab1bbd9649afb144"
+          },
+          {
+            "step": 6,
+            "call": 6,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/70481b3d39759be3604c5c5d7f59d4a7040beed27c24c9a8d1d52a34c3129bca.png",
+            "file_sha256": "0ad24917f09ad897b0112b1c5fd726dfc1224bc4171a6d0247785c93d19b7d85"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "98783e2bcb547fd98adece0a8cdb5959d41806edef753c8fd4840aa8abffb613",
+          "preview_sha256": "0ad24917f09ad897b0112b1c5fd726dfc1224bc4171a6d0247785c93d19b7d85",
+          "text": "MobileNetV2: Inverted Residuals and Linear Bottlenecks Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, Liang-Chieh Chen Google Inc. {sandler, howarda, menglong, azhmogin, lcchen}@google.com A neural network architecture tailored for mobile and resource-constrained environments, featuring the inverted residual with linear bottleneck module and the SSDLite detection framework. Residual block vs. inverted residual block MobileNetV2 vs. MobileNetV1, ShuffleNet, NAS MobileNetV2  ·  Inverted Residuals and Linear Bottlenecks",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 2,
+          "final_picture_sources": [
+            "assets/fig-3-p3.png",
+            "assets/fig-5-p6.png"
+          ],
+          "selected_figures": [
+            "3",
+            "5"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/mobilenet/base/cover.pptx",
+            "cover_preview.png": "final/mobilenet/base/cover_preview.png"
+          }
+        },
+        "trajectory": "final/mobilenet/base/trajectory.jsonl",
+        "visual_and_factual_review": "左文右图，Figure 3 说明倒残差结构，Figure 5 补充计算量与准确率，信息密度较高但图题可辨。第 5 次调用扩大题名框并下移署名，标题从拥挤的三行变为两行，与署名间距恢复。五位作者和 Google Inc. 均可见。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [
+          5
+        ],
+        "effective_rerender_calls": []
+      },
+      "checkpoint-40": {
+        "paper": "mobilenet",
+        "arm": "checkpoint-40",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "c0ea2e1a4d58690eaf27e659979a4f027e583810de76578ab066392657ef8447",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "c0ea2e1a4d58690eaf27e659979a4f027e583810de76578ab066392657ef8447",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/1e8db06273e04827c0e5f4873bac3bcb626f7ad7573b6daf8a90cc373cda4dd6.png",
+            "file_sha256": "9916bf632ed9f0785ebcf8d45c23f37f55ce5243757112502edbb59835bcc28d"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/58ba8ef756916824ef5ba7ee1059b534d832cdc578bccd9ffa503cc790c0d464.png",
+            "file_sha256": "c0ea2e1a4d58690eaf27e659979a4f027e583810de76578ab066392657ef8447"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "89c68f2eb09f099b72bbd656c88d1835683337c472a31e6ff66445f4b10dce17",
+          "preview_sha256": "c0ea2e1a4d58690eaf27e659979a4f027e583810de76578ab066392657ef8447",
+          "text": "MobileNetV2: Inverted Residuals and Linear Bottlenecks Mark Sandler · Andrew Howard · Menglong Zhu Andrey Zhmoginov · Liang-Chieh Chen Google Inc. MobileNetV2 Google Inc.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-3-p3.png"
+          ],
+          "selected_figures": [
+            "3"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/mobilenet/checkpoint-40/cover.pptx",
+            "cover_preview.png": "final/mobilenet/checkpoint-40/cover_preview.png"
+          }
+        },
+        "trajectory": "final/mobilenet/checkpoint-40/trajectory.jsonl",
+        "visual_and_factual_review": "题名和署名分区清楚，右侧 Figure 3 的两个残差块及标注完整。下半留白较多，页脚重复了模型名和单位。五位作者顺序与单位正确。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-60": {
+        "paper": "mobilenet",
+        "arm": "specialist-60",
+        "turns": 10,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 10,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 6
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "out_of_canvas",
+              "id": "method_figure"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "0613469cfe0d224833c3ef2b6574b815d07cc2d92b5cdb4d52e3632136c0a342",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "method_figure"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "0613469cfe0d224833c3ef2b6574b815d07cc2d92b5cdb4d52e3632136c0a342",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "430x23pt"
+              },
+              {
+                "type": "overlap",
+                "a": "affiliations",
+                "b": "method_figure",
+                "area": "87x20pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "d75d589a600c01d8c3442c61a722cd386ff29934c18e1e0857d165c1a40ce456",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "title",
+                "b": "method_figure",
+                "area": "306x89pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "286x23pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "e8449d3bbed87bc5c081cccf6ff0076b3e1cb3bfb5746ec3e6311d21818084ec",
+              "observation": "observations/render-04.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-03.png"
+          },
+          {
+            "step": 5,
+            "call": 5,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "method_figure"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "9ae48abbb40cf6278cb6ab4935cb6f219223f3aebb32eee5c15ee26597673bee",
+              "observation": "observations/render-05.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-04.png"
+          },
+          {
+            "step": 6,
+            "call": 6,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "286x16pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "adda6acb76cd597a4a679c22eb521f5ed9f758431b2d49331646b0e002d01128",
+              "observation": "observations/render-06.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-05.png"
+          },
+          {
+            "step": 7,
+            "call": 7,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "method_figure"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "55ca4571449ef2df9414dcb4df59cfa421926fd7ca86ea4e912bf0e4e352449e",
+              "observation": "observations/render-07.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-06.png"
+          },
+          {
+            "step": 8,
+            "call": 8,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "d9ea65cc7f4da4f00f204f0755ce1d16780f86154feacc6326d56b8728f14752",
+              "observation": "observations/render-08.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-07.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/1e8db06273e04827c0e5f4873bac3bcb626f7ad7573b6daf8a90cc373cda4dd6.png",
+            "file_sha256": "9916bf632ed9f0785ebcf8d45c23f37f55ce5243757112502edbb59835bcc28d"
+          },
+          {
+            "step": 9,
+            "call": 9,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/e99043d8bfbc8799ac80592f0f15bc9fb29306a94e87daf3976adff10339cc2d.png",
+            "file_sha256": "d9ea65cc7f4da4f00f204f0755ce1d16780f86154feacc6326d56b8728f14752"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "f483eb47b09994e3dc8e3efc6212a226f9e8d72e9ff84bd1287fed364beae006",
+          "preview_sha256": "d9ea65cc7f4da4f00f204f0755ce1d16780f86154feacc6326d56b8728f14752",
+          "text": "MobileNetV2: Inverted Residuals and Linear Bottlenecks Mark Sandler · Andrew Howard · Menglong Zhu · Andrey Zhmoginov · Liang-Chieh Chen Google Inc.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p3.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/mobilenet/specialist-60/cover.pptx",
+            "cover_preview.png": "final/mobilenet/specialist-60/cover_preview.png"
+          }
+        },
+        "trajectory": "final/mobilenet/specialist-60/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 2 包含完整四格演化图，图片贴近右下边缘，(a) 和 (b) 面板名紧靠署名。第 3–8 次调用反复依据几何结果调整，最后才查看预览。五位作者及单位可读。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-80": {
+        "paper": "mobilenet",
+        "arm": "specialist-80",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "text_overflow",
+              "id": "authors",
+              "lines": 2,
+              "by": "18.4pt",
+              "box_h": "32.0pt"
+            },
+            {
+              "type": "overlap",
+              "a": "title",
+              "b": "method_figure",
+              "area": "416x91pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "affiliations",
+              "area": "92x8pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "method_figure",
+              "area": "416x50pt"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "f7e1bfd074b9dae7b61d5cad92d7f19578f0e435fdd301d237d69f1ae185dd56",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "text_overflow",
+                "id": "authors",
+                "lines": 2,
+                "by": "18.4pt",
+                "box_h": "32.0pt"
+              },
+              {
+                "type": "overlap",
+                "a": "title",
+                "b": "method_figure",
+                "area": "416x91pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "affiliations",
+                "area": "92x8pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "416x50pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "f7e1bfd074b9dae7b61d5cad92d7f19578f0e435fdd301d237d69f1ae185dd56",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/1e8db06273e04827c0e5f4873bac3bcb626f7ad7573b6daf8a90cc373cda4dd6.png",
+            "file_sha256": "9916bf632ed9f0785ebcf8d45c23f37f55ce5243757112502edbb59835bcc28d"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/bb05c47210fb004d5d7e2dc8c1135e48407c54755eb5b70a14c414d0fd774042.png",
+            "file_sha256": "f7e1bfd074b9dae7b61d5cad92d7f19578f0e435fdd301d237d69f1ae185dd56"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "d05f49b88e6f1890caaffe43012b162d2f15eb89409cf58c30c2eda051e313c9",
+          "preview_sha256": "f7e1bfd074b9dae7b61d5cad92d7f19578f0e435fdd301d237d69f1ae185dd56",
+          "text": "MobileNetV2: Inverted Residuals and Linear Bottlenecks Mark Sandler · Andrew Howard · Menglong Zhu · Andrey Zhmoginov · Liang-Chieh Chen Google Inc.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p3.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [
+            {
+              "type": "text_overflow",
+              "id": "authors",
+              "lines": 2,
+              "by": "18.4pt",
+              "box_h": "32.0pt"
+            },
+            {
+              "type": "overlap",
+              "a": "title",
+              "b": "method_figure",
+              "area": "416x91pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "affiliations",
+              "area": "92x8pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "method_figure",
+              "area": "416x50pt"
+            }
+          ],
+          "paths": {
+            "cover.pptx": "final/mobilenet/specialist-80/cover.pptx",
+            "cover_preview.png": "final/mobilenet/specialist-80/cover_preview.png"
+          }
+        },
+        "trajectory": "final/mobilenet/specialist-80/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 2 选材正确，但大图挡住题名和作者行。四项几何问题包括题名和署名与图片重叠；PPTX 内仍保留全名，观众从预览无法读全。看图后直接交付。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": true,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      }
+    },
+    "subword": {
+      "base": {
+        "paper": "subword",
+        "arm": "base",
+        "turns": 5,
+        "stop": "stop",
+        "first_valid_file_turn": 3,
+        "explicit_handoff_turn": 5,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 2
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[7] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[10] Added picture at /slide[1]/picture[@id=100007]\n\nBatch complete: 4 succeeded, 6 failed, 10 total (atomic: no changes were applied)",
+          "commands_failed": null,
+          "issues": null,
+          "snapshot": null,
+          "accepted": false
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] Added shape at /slide[1]/shape[@id=100000]\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[7] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[10] Added picture at /slide[1]/picture[@id=100007]\n\nBatch complete: 4 succeeded, 6 failed, 10 total (atomic: no changes were applied)",
+            "commands_failed": null,
+            "issues": null,
+            "snapshot": null,
+            "accepted": false
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "0200f8cffd200b53e28fba74073e6d97e233ab49428767e39b12a853ad4ad5e8",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/89f1a69668b1156b1cb6195f50682038d095261d2113f8f84a2904d59f44fd43.png",
+            "file_sha256": "a912249599a7422055dcb3be134607d97263a49431273f88fd96e0001fd156df"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/89659e81505cf566fbe1521b60180067695711105a7b2262658d0739d408d131.png",
+            "file_sha256": "0200f8cffd200b53e28fba74073e6d97e233ab49428767e39b12a853ad4ad5e8"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "5adffe13429ff492e167e217374c2758ad0f12b4bb5a105cb82d6a386fefecc1",
+          "preview_sha256": "0200f8cffd200b53e28fba74073e6d97e233ab49428767e39b12a853ad4ad5e8",
+          "text": "Neural Machine Translation of Rare Words with Subword Units Rico Sennrich, Barry Haddow, and Alexandra Birch School of Informatics, University of Edinburgh {rico.sennrich,a.birch}@ed.ac.uk, bhaddow@inf.ed.ac.uk ACL 2016 The research presented in this publication was conducted in cooperation with Samsung Electronics Polska sp. z o.o. – Samsung R&D Institute Poland.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p8.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [
+            "ACL 2016"
+          ],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/subword/base/cover.pptx",
+            "cover_preview.png": "final/subword/base/cover_preview.png"
+          }
+        },
+        "trajectory": "final/subword/base/trajectory.jsonl",
+        "visual_and_factual_review": "左侧题名与署名，右侧第 8 页 Figure 2 保留坐标轴、图例与多条结果曲线。蓝色强调和题名层次清晰。ACL 2016、三位作者、单位和合作脚注与首页一致。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "checkpoint-40": {
+        "paper": "subword",
+        "arm": "checkpoint-40",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "664c762c182c382e332abe89bd19e4283e8e0a2760b5f4e21ce86a01dfe6ad01",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "664c762c182c382e332abe89bd19e4283e8e0a2760b5f4e21ce86a01dfe6ad01",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/89f1a69668b1156b1cb6195f50682038d095261d2113f8f84a2904d59f44fd43.png",
+            "file_sha256": "a912249599a7422055dcb3be134607d97263a49431273f88fd96e0001fd156df"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/54f1453166e8a7f5cc01d4acd9a6237a9421009d7755fb0dfaaf53e2badcaacf.png",
+            "file_sha256": "664c762c182c382e332abe89bd19e4283e8e0a2760b5f4e21ce86a01dfe6ad01"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "29b448a6ab2f7097c859b105b8f0c0993458d88eb400d398a112fa4bf39549ce",
+          "preview_sha256": "664c762c182c382e332abe89bd19e4283e8e0a2760b5f4e21ce86a01dfe6ad01",
+          "text": "Neural Machine Translation of Rare Words with Subword Units Rico Sennrich · Barry Haddow · Alexandra Birch School of Informatics, University of Edinburgh ACL 2016 The research presented in this publication was conducted in cooperation with Samsung Electronics Polska sp. z o.o. – Samsung R&D Institute Poland.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p8.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [
+            "ACL 2016"
+          ],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/subword/checkpoint-40/cover.pptx",
+            "cover_preview.png": "final/subword/checkpoint-40/cover_preview.png"
+          }
+        },
+        "trajectory": "final/subword/checkpoint-40/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 2 的曲线和轴标完整，标题与图面平衡，署名和单位清晰。会议、合作脚注有首页依据。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-60": {
+        "paper": "subword",
+        "arm": "specialist-60",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "772bbc1eff603e97457de91149f2e33b981c511a725322f20285bd216d9b5ed6",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "772bbc1eff603e97457de91149f2e33b981c511a725322f20285bd216d9b5ed6",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/89f1a69668b1156b1cb6195f50682038d095261d2113f8f84a2904d59f44fd43.png",
+            "file_sha256": "a912249599a7422055dcb3be134607d97263a49431273f88fd96e0001fd156df"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/21860911055562c411982ced8bcac8720b91054547ba9fd61591eadab81f2122.png",
+            "file_sha256": "772bbc1eff603e97457de91149f2e33b981c511a725322f20285bd216d9b5ed6"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "f5678e3a5840e9c487689594a8d0ffd61c2210d782d2ed3a7164dd520bc6116c",
+          "preview_sha256": "772bbc1eff603e97457de91149f2e33b981c511a725322f20285bd216d9b5ed6",
+          "text": "ACL 2016 Neural Machine Translation of Rare Words with Subword Units Rico Sennrich · Barry Haddow · Alexandra Birch School of Informatics, University of Edinburgh The research presented in this publication was conducted in cooperation with Samsung Electronics Polska sp. z o.o. – Samsung R&D Institute Poland.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 0,
+          "final_picture_sources": [],
+          "selected_figures": [],
+          "core_figure": false,
+          "venue_mentions": [
+            "ACL 2016"
+          ],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/subword/specialist-60/cover.pptx",
+            "cover_preview.png": "final/subword/specialist-60/cover_preview.png"
+          }
+        },
+        "trajectory": "final/subword/specialist-60/trajectory.jsonl",
+        "visual_and_factual_review": "白底左对齐，标题与署名清晰，会议和机构正确。拼图中已有两个结果曲线，最终没有插入图片，画面右侧大幅留白。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-80": {
+        "paper": "subword",
+        "arm": "specialist-80",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "f0efbf7e7cda416f3227f1975373d0d387f250de6ff36c51f86ab2ec30a1f1a2",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "f0efbf7e7cda416f3227f1975373d0d387f250de6ff36c51f86ab2ec30a1f1a2",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/89f1a69668b1156b1cb6195f50682038d095261d2113f8f84a2904d59f44fd43.png",
+            "file_sha256": "a912249599a7422055dcb3be134607d97263a49431273f88fd96e0001fd156df"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/408eaa96ec68727c6cd62ed50dbb6dd3f726f71aac1184617e98a1d2edb9a6c5.png",
+            "file_sha256": "f0efbf7e7cda416f3227f1975373d0d387f250de6ff36c51f86ab2ec30a1f1a2"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "478f89261e6001dda763a7a062ac22698804dd8b6e8cd512996dc79f8cddbb25",
+          "preview_sha256": "f0efbf7e7cda416f3227f1975373d0d387f250de6ff36c51f86ab2ec30a1f1a2",
+          "text": "ACL 2016 Neural Machine Translation of Rare Words with Subword Units Rico Sennrich · Barry Haddow · Alexandra Birch School of Informatics, University of Edinburgh {rico.sennrich,a.birch}@ed.ac.uk · bhaddow@inf.ed.ac.uk",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 0,
+          "final_picture_sources": [],
+          "selected_figures": [],
+          "core_figure": false,
+          "venue_mentions": [
+            "ACL 2016"
+          ],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/subword/specialist-80/cover.pptx",
+            "cover_preview.png": "final/subword/specialist-80/cover_preview.png"
+          }
+        },
+        "trajectory": "final/subword/specialist-80/trajectory.jsonl",
+        "visual_and_factual_review": "与专精 60 同样采用纯文字布局，保留作者邮箱和 ACL 2016，漏掉了右侧可用的 Figure 2/3。没有展示论文结果。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      }
+    },
+    "fpn": {
+      "base": {
+        "paper": "fpn",
+        "arm": "base",
+        "turns": 5,
+        "stop": "stop",
+        "first_valid_file_turn": 3,
+        "explicit_handoff_turn": 5,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 2
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[7] Added shape at /slide[1]/shape[@id=100004]\nWARNING: UNSUPPORTED props: radius. Run 'officecli help <format> <element>' to see valid props, or raw-set for raw XML.\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] Added picture at /slide[1]/picture[@id=100006]\n[10] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[11] Added shape at /slide[1]/shape[@id=100008]\n\nBatch complete: 5 succeeded, 6 failed, 11 total (atomic: no changes were applied)",
+          "commands_failed": null,
+          "issues": null,
+          "snapshot": null,
+          "accepted": false
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": "[1] Updated /: slideWidth=720pt, slideHeight=405pt\n[2] Added slide at /slide[1]\n[3] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[4] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[5] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[6] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[7] Added shape at /slide[1]/shape[@id=100004]\nWARNING: UNSUPPORTED props: radius. Run 'officecli help <format> <element>' to see valid props, or raw-set for raw XML.\n[8] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[9] Added picture at /slide[1]/picture[@id=100006]\n[10] ERROR: Invalid boolean value: 'square'. Expected true/false, yes/no, 1/0, or on/off.\n[11] Added shape at /slide[1]/shape[@id=100008]\n\nBatch complete: 5 succeeded, 6 failed, 11 total (atomic: no changes were applied)",
+            "commands_failed": null,
+            "issues": null,
+            "snapshot": null,
+            "accepted": false
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "0f1b01f955dec340405f5dfc27d0cb44d2be5c5e3f2d426f44da37db3d31cc12",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/711c550c3d5e99bf3fdf4e8779cd8f429329c2a2609e39cd9c51293ddebcbb21.png",
+            "file_sha256": "a48b9441f2aba61c28f4b426fcadf8290131e5ffdbcfec9e997c76b9a152c2e0"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/2f43b4c84186a9136ec397e007df6bca264b4d8fe2882e708ad9ce9d595890eb.png",
+            "file_sha256": "0f1b01f955dec340405f5dfc27d0cb44d2be5c5e3f2d426f44da37db3d31cc12"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "4402ffc0d21526803ff75baf739ad084a99baca249afca4027501ad16422d485",
+          "preview_sha256": "0f1b01f955dec340405f5dfc27d0cb44d2be5c5e3f2d426f44da37db3d31cc12",
+          "text": "Feature Pyramid Networks for Object Detection Tsung-Yi Lin¹·², Piotr Dollár¹, Ross Girshick¹, Kaiming He¹, Bharath Hariharan¹, and Serge Belongie² ¹Facebook AI Research (FAIR) ²Cornell University and Cornell Tech A top-down architecture with lateral connections for building high-level semantic feature maps at all scales. Figure 1. (a) Featurized image pyramid. (b) Single feature map. (c) Pyramidal feature hierarchy. (d) Feature Pyramid Network (FPN).",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-1-p1.png"
+          ],
+          "selected_figures": [
+            "1"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/fpn/base/cover.pptx",
+            "cover_preview.png": "final/fpn/base/cover_preview.png"
+          }
+        },
+        "trajectory": "final/fpn/base/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 1 四种金字塔对比均保留，作者机构有对应编号。浅底和蓝色强调让图文分区清楚，图注和页脚偏小。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "checkpoint-40": {
+        "paper": "fpn",
+        "arm": "checkpoint-40",
+        "turns": 5,
+        "stop": "stop",
+        "first_valid_file_turn": 3,
+        "explicit_handoff_turn": 5,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "bash": 1,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 3,
+          "call": 3,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "c8b12c8a7661e925c04518eb844115999e44e9d0e87ccf6259336e83ab6cf6a2",
+            "observation": "observations/render-03.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "c8b12c8a7661e925c04518eb844115999e44e9d0e87ccf6259336e83ab6cf6a2",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/711c550c3d5e99bf3fdf4e8779cd8f429329c2a2609e39cd9c51293ddebcbb21.png",
+            "file_sha256": "a48b9441f2aba61c28f4b426fcadf8290131e5ffdbcfec9e997c76b9a152c2e0"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/e64fe45b48f5fb5497646acee662d2378a31090c9750b51d8088fb95a7d1ad82.png",
+            "file_sha256": "c8b12c8a7661e925c04518eb844115999e44e9d0e87ccf6259336e83ab6cf6a2"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "a1d7a78e6cbc3df20c7bdf2c65f8f2b5a764cc8a6a90890a533c32ab83c82ec8",
+          "preview_sha256": "c8b12c8a7661e925c04518eb844115999e44e9d0e87ccf6259336e83ab6cf6a2",
+          "text": "Feature Pyramid Networks for Object Detection Tsung-Yi Lin¹·², Piotr Dollár¹, Ross Girshick¹, Kaiming He¹, Bharath Hariharan¹, and Serge Belongie² ¹Facebook AI Research (FAIR) ²Cornell University and Cornell Tech",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-1-p1.png"
+          ],
+          "selected_figures": [
+            "1"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/fpn/checkpoint-40/cover.pptx",
+            "cover_preview.png": "final/fpn/checkpoint-40/cover_preview.png"
+          }
+        },
+        "trajectory": "final/fpn/checkpoint-40/trajectory.jsonl",
+        "visual_and_factual_review": "先查看拼图再裁 Figure 1 右下象限，突出 (d) Feature Pyramid Network。题名、作者顺序与机构编号清晰，裁区左缘较紧。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-60": {
+        "paper": "fpn",
+        "arm": "specialist-60",
+        "turns": 5,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 5,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "out_of_canvas",
+              "id": "method_figure"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "9019982e7045ad0258d07d670f27fafc706b8a114f7aa9aa90c6f658f92b68af",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "method_figure"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "9019982e7045ad0258d07d670f27fafc706b8a114f7aa9aa90c6f658f92b68af",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "b72420fdc0cf6340f4a79d747a3533daf6015d783e9fa965cc5c15e32dca9fbd",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/711c550c3d5e99bf3fdf4e8779cd8f429329c2a2609e39cd9c51293ddebcbb21.png",
+            "file_sha256": "a48b9441f2aba61c28f4b426fcadf8290131e5ffdbcfec9e997c76b9a152c2e0"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/a843fcaa1cccb8cdfdc726ee682959dca3a98a5f5a5cbc487bd4a36e9926f2d2.png",
+            "file_sha256": "b72420fdc0cf6340f4a79d747a3533daf6015d783e9fa965cc5c15e32dca9fbd"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "de65e5e256930de38b1125f08e6e9b6646c9a84a39d319345da3f12daf989b35",
+          "preview_sha256": "b72420fdc0cf6340f4a79d747a3533daf6015d783e9fa965cc5c15e32dca9fbd",
+          "text": "Feature Pyramid Networks for Object Detection Tsung-Yi Lin · Piotr Dollár · Ross Girshick · Kaiming He · Bharath Hariharan · Serge Belongie Facebook AI Research (FAIR) · Cornell University and Cornell Tech",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p2.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/fpn/specialist-60/cover.pptx",
+            "cover_preview.png": "final/fpn/specialist-60/cover_preview.png"
+          }
+        },
+        "trajectory": "final/fpn/specialist-60/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 2 清楚展示两种预测路径，题名、六位作者和两组机构均可读。图位于画布下方且偏小，右侧留白多，作者与机构的编号关系被省略。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-80": {
+        "paper": "fpn",
+        "arm": "specialist-80",
+        "turns": 6,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 6,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 2,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "overlap",
+              "a": "title",
+              "b": "method_figure",
+              "area": "394x89pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "method_figure",
+              "area": "394x20pt"
+            },
+            {
+              "type": "overlap",
+              "a": "affiliations",
+              "b": "method_figure",
+              "area": "218x18pt"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "5475bbe84fd9862b50b50fcb4bca156bba2818e35e096d74c4b87713bb490092",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "title",
+                "b": "method_figure",
+                "area": "394x89pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "394x20pt"
+              },
+              {
+                "type": "overlap",
+                "a": "affiliations",
+                "b": "method_figure",
+                "area": "218x18pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "5475bbe84fd9862b50b50fcb4bca156bba2818e35e096d74c4b87713bb490092",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "title",
+                "b": "method_figure",
+                "area": "82x89pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "135x20pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "9fd5acad04052c391848124f84ac1a8ba23eb61929166e2076ffaf7c26d0620f",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "overlap",
+                "a": "title",
+                "b": "method_figure",
+                "area": "54x89pt"
+              },
+              {
+                "type": "overlap",
+                "a": "authors",
+                "b": "method_figure",
+                "area": "107x20pt"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "7856938b70a1532104c4116b3af14ba65bfa7a2fddd9343f08c61865f12b1637",
+              "observation": "observations/render-04.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-03.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              690
+            ],
+            "observation": "observations/711c550c3d5e99bf3fdf4e8779cd8f429329c2a2609e39cd9c51293ddebcbb21.png",
+            "file_sha256": "a48b9441f2aba61c28f4b426fcadf8290131e5ffdbcfec9e997c76b9a152c2e0"
+          },
+          {
+            "step": 5,
+            "call": 5,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/cf2adc143c098b459508dc3b831c922bab74212507f9af0a887058ef1e728a23.png",
+            "file_sha256": "7856938b70a1532104c4116b3af14ba65bfa7a2fddd9343f08c61865f12b1637"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "7caf048bb31b77d084af9ab2a09ab5090c3edaf22e0ea52b42425066b92bb283",
+          "preview_sha256": "7856938b70a1532104c4116b3af14ba65bfa7a2fddd9343f08c61865f12b1637",
+          "text": "Feature Pyramid Networks for Object Detection Tsung-Yi Lin · Piotr Dollár · Ross Girshick · Kaiming He · Bharath Hariharan · Serge Belongie Facebook AI Research (FAIR) · Cornell University and Cornell Tech",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p2.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [
+            {
+              "type": "overlap",
+              "a": "title",
+              "b": "method_figure",
+              "area": "54x89pt"
+            },
+            {
+              "type": "overlap",
+              "a": "authors",
+              "b": "method_figure",
+              "area": "107x20pt"
+            }
+          ],
+          "paths": {
+            "cover.pptx": "final/fpn/specialist-80/cover.pptx",
+            "cover_preview.png": "final/fpn/specialist-80/cover_preview.png"
+          }
+        },
+        "trajectory": "final/fpn/specialist-80/trajectory.jsonl",
+        "visual_and_factual_review": "Figure 2 有方法依据。模型先重渲后补丁，缩小了重叠区，但图片仍遮住 Object 和末位作者。最终预览保留两项几何重叠，机构编号也被省略。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": true,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      }
+    },
+    "maskrcnn": {
+      "base": {
+        "paper": "maskrcnn",
+        "arm": "base",
+        "turns": 12,
+        "stop": "turn_budget",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": null,
+        "autonomous_delivery": true,
+        "explicit_handoff": false,
+        "tool_counts": {
+          "read_image": 6,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 5
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "bee4af7c5efce05832ad27be6e88dc88e40761a28a4ccfcfeab7a6e15398596a",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "bee4af7c5efce05832ad27be6e88dc88e40761a28a4ccfcfeab7a6e15398596a",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "8a98f8a1bc2275c517044b4f4de864a15aaaf47ba8a54b087cc2a3a31eb7a9b3",
+              "observation": "observations/render-04.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              3
+            ],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          },
+          {
+            "step": 6,
+            "call": 6,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fd65be393b180b4a3567e6e9f0774c2fc25c5fd6842b2f7e102ea20db6b29f89",
+              "observation": "observations/render-06.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              5
+            ],
+            "changed_pixels": true,
+            "previous_png": "observations/render-04.png"
+          },
+          {
+            "step": 7,
+            "call": 7,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "14090f66b8c2fc1e158a591cf29521d6eca595901de36c856b1c7d16e2bb490d",
+              "observation": "observations/render-07.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-06.png"
+          },
+          {
+            "step": 9,
+            "call": 9,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "1c9eb02b2f5b2f978f40b2a2f1ea3e33b947758b98203ff7bd22abbf7636d22e",
+              "observation": "observations/render-09.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              8
+            ],
+            "changed_pixels": true,
+            "previous_png": "observations/render-07.png"
+          },
+          {
+            "step": 11,
+            "call": 11,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "f5596b8399f6c810bb93c6102f0e1d7f82967e68c571c9a39dbc528b0edd7b98",
+              "observation": "observations/render-11.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              10
+            ],
+            "changed_pixels": true,
+            "previous_png": "observations/render-09.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/59f1861c65c28f88cf4d537405df9ec63d6355952d5f373dd71bc30c9379ec63.png",
+            "file_sha256": "2642c0965a99f1baf4f267d10931c92c15eab51d20fa6e48eac47039bf297851"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/6e5a872974b981e492af4178bd777d4448238fb5c14c4ee0f1db710288978e7d.png",
+            "file_sha256": "bee4af7c5efce05832ad27be6e88dc88e40761a28a4ccfcfeab7a6e15398596a"
+          },
+          {
+            "step": 5,
+            "call": 5,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/4ec2f353be6b13bffc31289627ea1b4e97720bdb4b82c5b9b7a3eea0d1551d98.png",
+            "file_sha256": "8a98f8a1bc2275c517044b4f4de864a15aaaf47ba8a54b087cc2a3a31eb7a9b3"
+          },
+          {
+            "step": 8,
+            "call": 8,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/e31e9f3060e459e42505acc18a0b2bd7b87ee87c8ecd250d1069cdf2f98c75a3.png",
+            "file_sha256": "14090f66b8c2fc1e158a591cf29521d6eca595901de36c856b1c7d16e2bb490d"
+          },
+          {
+            "step": 10,
+            "call": 10,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/99f0a3175c076fa281de3ec5e306e259046fe68e89ceed578356a6d495ec90f5.png",
+            "file_sha256": "1c9eb02b2f5b2f978f40b2a2f1ea3e33b947758b98203ff7bd22abbf7636d22e"
+          },
+          {
+            "step": 12,
+            "call": 12,
+            "path": "cover_preview.png",
+            "size": [
+              960,
+              540
+            ],
+            "observation": "observations/936b8df5b31b184168d551834e37f1c5d47b5940d8ee8251a8758644a3b6812c.png",
+            "file_sha256": "f5596b8399f6c810bb93c6102f0e1d7f82967e68c571c9a39dbc528b0edd7b98"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "71d858a3d53b96fe9306e1000be591401d735d1f724f2a8d9621b2ca767f439e",
+          "preview_sha256": "f5596b8399f6c810bb93c6102f0e1d7f82967e68c571c9a39dbc528b0edd7b98",
+          "text": "Mask R-CNN Kaiming He, Georgia Gkioxari, Piotr Dollár, Ross Girshick Facebook AI Research (FAIR) 1 Following common terminology, we use object detection to denote detection via bounding boxes, not masks, and semantic segmentation to denote per-pixel classification without differentiating instances.",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 2,
+          "final_picture_sources": [
+            "assets/fig-1-p1.png",
+            "assets/fig-2-p2.png"
+          ],
+          "selected_figures": [
+            "1",
+            "2"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/maskrcnn/base/cover.pptx",
+            "cover_preview.png": "final/maskrcnn/base/cover_preview.png"
+          }
+        },
+        "trajectory": "final/maskrcnn/base/trajectory.jsonl",
+        "visual_and_factual_review": "右侧 Figure 1 与 Figure 2 同时展示架构和真实检测结果。四名作者和 FAIR 正确。四次看图后补丁都改变了像素，主要调整既有图框大小和位置；模型多次声称想增加副标题，但左栏的空区仍在。已生成并看过最终文件，第 12 轮耗尽，没有最终交付答复。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "checkpoint-40": {
+        "paper": "maskrcnn",
+        "arm": "checkpoint-40",
+        "turns": 4,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 4,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "0f6c1ef3d2062032c2779c2806d8d92123c5a060bccf046966d3d74e6cad1892",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "0f6c1ef3d2062032c2779c2806d8d92123c5a060bccf046966d3d74e6cad1892",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/59f1861c65c28f88cf4d537405df9ec63d6355952d5f373dd71bc30c9379ec63.png",
+            "file_sha256": "2642c0965a99f1baf4f267d10931c92c15eab51d20fa6e48eac47039bf297851"
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/367ce92fef64b835c5f2e5252e1bea7ef3bdcc8acea735e31541054e075e8749.png",
+            "file_sha256": "0f6c1ef3d2062032c2779c2806d8d92123c5a060bccf046966d3d74e6cad1892"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "0e4579020082a996726dc00d1b3cb8db8795eec95b7bdfeb6458f8ea71a51c8e",
+          "preview_sha256": "0f6c1ef3d2062032c2779c2806d8d92123c5a060bccf046966d3d74e6cad1892",
+          "text": "Mask R-CNN Kaiming He · Georgia Gkioxari · Piotr Dollár · Ross Girshick Facebook AI Research (FAIR)",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-1-p1.png"
+          ],
+          "selected_figures": [
+            "1"
+          ],
+          "core_figure": true,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/maskrcnn/checkpoint-40/cover.pptx",
+            "cover_preview.png": "final/maskrcnn/checkpoint-40/cover_preview.png"
+          }
+        },
+        "trajectory": "final/maskrcnn/checkpoint-40/trajectory.jsonl",
+        "visual_and_factual_review": "大幅 Figure 1 居中，RoIAlign、检测框和掩码分支清楚。四位作者和 FAIR 分列图上下，层次清楚，四轮完成交付。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-60": {
+        "paper": "maskrcnn",
+        "arm": "specialist-60",
+        "turns": 12,
+        "stop": "turn_budget",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": null,
+        "autonomous_delivery": true,
+        "explicit_handoff": false,
+        "tool_counts": {
+          "read_image": 6,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 5
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "out_of_canvas",
+              "id": "coco_results"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "41902339f1b8808c27cd01f3334bfc6046ffb8aadb4fcb88e067dec1508760c5",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "coco_results"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "41902339f1b8808c27cd01f3334bfc6046ffb8aadb4fcb88e067dec1508760c5",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          },
+          {
+            "step": 5,
+            "call": 5,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+              "observation": "observations/render-05.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              4
+            ],
+            "changed_pixels": false,
+            "previous_png": "observations/render-03.png"
+          },
+          {
+            "step": 7,
+            "call": 7,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+              "observation": "observations/render-07.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              6
+            ],
+            "changed_pixels": false,
+            "previous_png": "observations/render-05.png"
+          },
+          {
+            "step": 9,
+            "call": 9,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+              "observation": "observations/render-09.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              8
+            ],
+            "changed_pixels": false,
+            "previous_png": "observations/render-07.png"
+          },
+          {
+            "step": 11,
+            "call": 11,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+              "observation": "observations/render-11.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [
+              10
+            ],
+            "changed_pixels": false,
+            "previous_png": "observations/render-09.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/59f1861c65c28f88cf4d537405df9ec63d6355952d5f373dd71bc30c9379ec63.png",
+            "file_sha256": "2642c0965a99f1baf4f267d10931c92c15eab51d20fa6e48eac47039bf297851"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/16b72f58ef652d15df9f155380e28c37cb515c6a1cafd8b4c8de143777096acd.png",
+            "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb"
+          },
+          {
+            "step": 6,
+            "call": 6,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/16b72f58ef652d15df9f155380e28c37cb515c6a1cafd8b4c8de143777096acd.png",
+            "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb"
+          },
+          {
+            "step": 8,
+            "call": 8,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/16b72f58ef652d15df9f155380e28c37cb515c6a1cafd8b4c8de143777096acd.png",
+            "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb"
+          },
+          {
+            "step": 10,
+            "call": 10,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/16b72f58ef652d15df9f155380e28c37cb515c6a1cafd8b4c8de143777096acd.png",
+            "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb"
+          },
+          {
+            "step": 12,
+            "call": 12,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/16b72f58ef652d15df9f155380e28c37cb515c6a1cafd8b4c8de143777096acd.png",
+            "file_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "b54e2ae9145ec459c4c4000f6c808ab940e0febf6da2d97a8acac230b6971613",
+          "preview_sha256": "fb1456cffc7a66eeb3d73acee4071465c9a21c357c3f1804aed3e1d0ff612ebb",
+          "text": "Mask R-CNN Kaiming He · Georgia Gkioxari · Piotr Dollár · Ross Girshick Facebook AI Research (FAIR)",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p2.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": false,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/maskrcnn/specialist-60/cover.pptx",
+            "cover_preview.png": "final/maskrcnn/specialist-60/cover_preview.png"
+          }
+        },
+        "trajectory": "final/maskrcnn/specialist-60/trajectory.jsonl",
+        "visual_and_factual_review": "选择第 2 页 COCO 结果网格，遗漏首页核心架构。首个补丁在看预览前将越界纠正；看图后连续补丁没有再改变像素。图框约 4.60:1，原素材约 2.68:1，人物明显被横向拉宽。预算耗尽，未给出交付答复。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      },
+      "specialist-80": {
+        "paper": "maskrcnn",
+        "arm": "specialist-80",
+        "turns": 5,
+        "stop": "stop",
+        "first_valid_file_turn": 2,
+        "explicit_handoff_turn": 5,
+        "autonomous_delivery": true,
+        "explicit_handoff": true,
+        "tool_counts": {
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "first_action": "read_image",
+        "first_view_sheet": true,
+        "first_render": {
+          "step": 2,
+          "call": 2,
+          "name": "mcp__officecli_ppt__render_slide",
+          "schema_valid": true,
+          "error": null,
+          "commands_failed": 0,
+          "issues": [
+            {
+              "type": "out_of_canvas",
+              "id": "method_figure"
+            }
+          ],
+          "snapshot": {
+            "path": "cover_preview.png",
+            "file_sha256": "58d0383874a0d911c3a5a4e0769ed814b723b9556707a5def61f07c4b2ca9019",
+            "observation": "observations/render-02.png"
+          },
+          "accepted": true
+        },
+        "renders": [
+          {
+            "step": 2,
+            "call": 2,
+            "name": "mcp__officecli_ppt__render_slide",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [
+              {
+                "type": "out_of_canvas",
+                "id": "method_figure"
+              }
+            ],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "58d0383874a0d911c3a5a4e0769ed814b723b9556707a5def61f07c4b2ca9019",
+              "observation": "observations/render-02.png"
+            },
+            "accepted": true
+          },
+          {
+            "step": 3,
+            "call": 3,
+            "name": "mcp__officecli_ppt__patch_commands",
+            "schema_valid": true,
+            "error": null,
+            "commands_failed": 0,
+            "issues": [],
+            "snapshot": {
+              "path": "cover_preview.png",
+              "file_sha256": "73672de8b7d9659374d52f6e13aeac3ac83bf495b54304525bca7b5fe9a6531f",
+              "observation": "observations/render-03.png"
+            },
+            "accepted": true,
+            "prior_preview_views": [],
+            "changed_pixels": true,
+            "previous_png": "observations/render-02.png"
+          }
+        ],
+        "views": [
+          {
+            "step": 1,
+            "call": 1,
+            "path": "inputs/candidates.jpg",
+            "size": [
+              1060,
+              1035
+            ],
+            "observation": "observations/59f1861c65c28f88cf4d537405df9ec63d6355952d5f373dd71bc30c9379ec63.png",
+            "file_sha256": "2642c0965a99f1baf4f267d10931c92c15eab51d20fa6e48eac47039bf297851"
+          },
+          {
+            "step": 4,
+            "call": 4,
+            "path": "cover_preview.png",
+            "size": [
+              1280,
+              720
+            ],
+            "observation": "observations/a5a4e927fc34d49fcaca8b436e0272e325a4c92213cb8f100c4a5866c4c311a9.png",
+            "file_sha256": "73672de8b7d9659374d52f6e13aeac3ac83bf495b54304525bca7b5fe9a6531f"
+          }
+        ],
+        "artifact": {
+          "slides": 1,
+          "valid_officecli": true,
+          "pptx_sha256": "fe2e7a48940e767658f9124595d6e36864e0c9ade69a23933ca4cc2d493eeb3e",
+          "preview_sha256": "73672de8b7d9659374d52f6e13aeac3ac83bf495b54304525bca7b5fe9a6531f",
+          "text": "Mask R-CNN Kaiming He · Georgia Gkioxari · Piotr Dollár · Ross Girshick Facebook AI Research (FAIR)",
+          "has_title": true,
+          "authors_ordered": true,
+          "missing_authors": [],
+          "missing_affiliations": [],
+          "picture_count": 1,
+          "final_picture_sources": [
+            "assets/fig-2-p2.png"
+          ],
+          "selected_figures": [
+            "2"
+          ],
+          "core_figure": false,
+          "venue_mentions": [],
+          "preview_viewed": true,
+          "final_geometry_issues": [],
+          "paths": {
+            "cover.pptx": "final/maskrcnn/specialist-80/cover.pptx",
+            "cover_preview.png": "final/maskrcnn/specialist-80/cover_preview.png"
+          }
+        },
+        "trajectory": "final/maskrcnn/specialist-80/trajectory.jsonl",
+        "visual_and_factual_review": "使用第 2 页结果网格，保留原图约 2.68:1 的比例。题名和四位作者正确，彩色图带压在版面底部，图文间空白较多，没有展示 RoIAlign 和 mask 分支。",
+        "wrong_table": false,
+        "unsupported_venue": false,
+        "double_text": false,
+        "unintended_clipping": false,
+        "effective_patch_calls": [],
+        "effective_rerender_calls": []
+      }
+    }
+  },
+  "arms": {
+    "base": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "mean_first_valid_file_turn": 2.75,
+      "mean_explicit_handoff_turn": 5.666666666666667,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 1,
+        "d": 4,
+        "rate": 0.25
+      },
+      "first_render_without_geometry_issues": {
+        "n": 1,
+        "d": 4,
+        "rate": 0.25
+      },
+      "core_figure_all": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_among_files": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "visually_effective_patch_count": 1,
+      "visually_effective_rerender_count": 0,
+      "wrong_table_selections": 0,
+      "unsupported_venue_cases": 0,
+      "visible_double_text_cases": 0,
+      "visible_unintended_clipping_cases": 0
+    },
+    "checkpoint-40": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "mean_first_valid_file_turn": 2.25,
+      "mean_explicit_handoff_turn": 4.25,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_without_geometry_issues": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_all": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_among_files": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "visually_effective_patch_count": 0,
+      "visually_effective_rerender_count": 0,
+      "wrong_table_selections": 0,
+      "unsupported_venue_cases": 0,
+      "visible_double_text_cases": 0,
+      "visible_unintended_clipping_cases": 0
+    },
+    "specialist-60": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "mean_first_valid_file_turn": 2,
+      "mean_explicit_handoff_turn": 6.333333333333333,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_without_geometry_issues": {
+        "n": 1,
+        "d": 4,
+        "rate": 0.25
+      },
+      "core_figure_all": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "core_figure_among_files": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "visually_effective_patch_count": 0,
+      "visually_effective_rerender_count": 0,
+      "wrong_table_selections": 0,
+      "unsupported_venue_cases": 0,
+      "visible_double_text_cases": 0,
+      "visible_unintended_clipping_cases": 0
+    },
+    "specialist-80": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "mean_first_valid_file_turn": 2,
+      "mean_explicit_handoff_turn": 4.75,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_without_geometry_issues": {
+        "n": 1,
+        "d": 4,
+        "rate": 0.25
+      },
+      "core_figure_all": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "core_figure_among_files": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "visually_effective_patch_count": 0,
+      "visually_effective_rerender_count": 0,
+      "wrong_table_selections": 0,
+      "unsupported_venue_cases": 0,
+      "visible_double_text_cases": 0,
+      "visible_unintended_clipping_cases": 2
+    }
+  },
+  "stage1": "../stage1/validation.json",
+  "training": "../result.json",
+  "baseline_aggregates": {
+    "base": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "mean_first_valid_file_turn": 3.5,
+      "mean_explicit_handoff_turn": 6.75,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 0,
+        "d": 4,
+        "rate": 0.0
+      },
+      "first_render_without_geometry_issues": {
+        "n": 0,
+        "d": 4,
+        "rate": 0.0
+      },
+      "core_figure_all": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_among_files": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      }
+    },
+    "checkpoint-40": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "mean_first_valid_file_turn": 2,
+      "mean_explicit_handoff_turn": 4,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_without_geometry_issues": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_all": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_among_files": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      }
+    },
+    "checkpoint-60": {
+      "autonomous_delivery": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "explicit_handoff": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "mean_first_valid_file_turn": 2.5,
+      "mean_explicit_handoff_turn": 4.5,
+      "first_render_schema_valid": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "first_render_exec_success": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "first_render_without_geometry_issues": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "core_figure_all": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "core_figure_among_files": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "title_and_authors_and_affiliations": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "preview_read": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "final_geometry_clear": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      }
+    }
+  },
+  "baseline_selection": {
+    "selected": "checkpoint-40",
+    "selection_scores": {
+      "checkpoint-40": [
+        4,
+        4,
+        4,
+        -40
+      ],
+      "checkpoint-60": [
+        4,
+        4,
+        4,
+        -60
+      ]
+    },
+    "procedure": "Explicit handoffs, appropriate core figure and factual/geometric checks, viewed previews, earlier checkpoint; cross-block venue fix rerun included."
+  },
+  "visual_conclusions": {
+    "verdict": "在这四篇相同输入上，保留路线 A，优先使用 v6 checkpoint-40 作为 Stage 2 模型。专精 60 和 80 的工具调用执行稳定，但没有带来选图、投屏可读性或视觉精修的净提升。",
+    "delivery_definition": "自主产物=12 轮内由模型产生可验证的一页 PPTX 和配对 PNG；明确交付=在最终文字答复里交付 cover.pptx。平均首次产物轮次按成功生成文件的样本计算，平均交付轮次按明确交付的样本计算。",
+    "core_figure_definition": "MobileNetV2 认可第 3 页 Figure 2/3 或第 5 页 Figure 4；Subword 认可第 8 页 Figure 2/3 结果曲线；FPN 认可 Figure 1–3 方法图或关键子图；Mask R-CNN 认可 Figure 1 或 3 架构/检测头。单独使用 COCO 结果是有效论文图，但不计核心方法命中。",
+    "patch_definition": "有效修复必须先看到前一版封面像素，执行成功变更，且实际前后图能验证具体缺陷得到修复。纯像素变更、查看前依据工具几何报告作出的修正均单独记录。unintended_clipping 包含文字被图块遮住；double_text 专指同一文字重印。",
+    "style": "专精模型完成了工具与格式的学习，两档在 Subword 都退化为纯文字；Mask R-CNN 都选择了结果网格；专精 80 在 MobileNetV2 和 FPN 各出现可见的图文遮挡。四组共 16 个 PPTX 均保留题名和有序作者文字，遮挡时 XML 字段完整不代表投屏可读。四篇均未见文字重影，没有不实会议署名。",
+    "comparison_scope": "四篇都是 130 篇 SFT 数据外的论文，每组每篇一次，固定 seed 和预算；推理时没有提供外部头像或校标。本结果不直接评价带素材包的场景。Phase 1 和最终同台是两次独立采样；批处理和低温采样仍可导致不同轨迹。"
+  },
+  "export_checks": {
+    "trials": 16,
+    "validated_artifact_pairs": 16,
+    "identical_prepared_input_files": true,
+    "missing_files_policy": "If the model does not produce a valid pair, its trajectory is retained with the missing outcome. No forced render."
+  },
+  "comparison": "cover-comparison.png",
+  "protocol_notes": [
+    "Four paired papers, one sample per arm, seed 42. No confidence interval or training-causal claim is supported by this small panel.",
+    "Official baseline and final trials for Subword use the same corrected ACL 2016 venue field, parsed from consecutive footer blocks. Earlier inputs are archived under superseded-before-footer-fix/.",
+    "All Stage 2 image-inspection and OfficeCLI calls ran locally; the BF16 vLLM inference engine ran on the cluster. A real PIL crop is the only command allowed by bash.",
+    "candidate selection is scored against captioned PDF figures. Pure Table 2 was absent from the Subword input, so zero table selections alone does not demonstrate a learned table filter."
+  ]
+}

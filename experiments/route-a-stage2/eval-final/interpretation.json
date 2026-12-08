@@ -1,0 +1,16 @@
+{
+  "deployment": "默认使用 v6 checkpoint-40 与纯 PDF 输入。需要有依据的会标或单位标识时启用 --fetch-web。",
+  "pure_pdf": "早停模型恢复了 Subword 曲线，两者均在 Mask R-CNN 选择 Figure 2 结果拼图；两者均在 FPN 耗尽 12 轮。v6 checkpoint-40 在四篇都首轮成功、零几何冲突，保留核心图并明确交付。",
+  "web_fetch": "四篇取得四种清晰标识，MobileNetV2 有 Google，Subword 有 ACL 2016 与爱丁堡大学，FPN 有 Cornell 校印。未找到与原署名精确匹配的 FAIR 标识，Mask R-CNN 自动降级。",
+  "web_layout": "胜者在三篇有标识的论文中均实际使用标识。其主要构图仍是白底左文右图，MobileNetV2 增加分隔线和标识页脚，FPN 放右下校印，Subword 将会标置于右上。四篇均未产生宽左灰栏或顶部色条。Base 多用细蓝色左竖条，部分页面密度较高。",
+  "web_core": "两组在联网 Subword 上都选择含 Algorithm 1 的 Figure 1，均未保留预注册目标 Figure 2/3 曲线。胜者的核心图命中由纯 PDF 的 4/4 降到 3/4，Subword 发生一次真实的脚注重叠修复。该结果不支持默认开启联网就能提高版式与方法图保留率。",
+  "quality_checks": "3 个有标识的工作区与 1 个纯 PDF 降级工作区均冻结复用。逐文件核验论文首页和原始 Figure 裁图。测试过离线返回、无效文档来源和低对比度过滤；PNG 人工视觉复核区分模型读取、真实修复与几何指标。",
+  "cli_smoke": {
+    "command": "python3 make_cover.py papers/subword.pdf -o eval-final/cli-smoke/cover.pptx --fetch-web --work-dir eval-final/cli-smoke/trace",
+    "turns": 6,
+    "default_served_model": "checkpoint-40",
+    "preview_consumed": true,
+    "included_in_comparison": false,
+    "output": "cli-smoke/cover.pptx"
+  }
+}

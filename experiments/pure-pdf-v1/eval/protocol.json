@@ -1,0 +1,44 @@
+{
+  "source_commit": "337a254f507a5a89612ad349e00c9f6399291b64",
+  "corpus_sha256": "98647a9f67a318d77c14bcc9dd7f19cfef76a25ca6ce707ab5a1623f971e4c51",
+  "training_papers_checked": 265,
+  "cases": {
+    "mobilenet": {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "prompt": "请根据 paper.pdf 做一页英文论文封面，保留完整题名、作者与机构，放一张最能说明方法的核心图，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "subword": {
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "prompt": "请根据 paper.pdf 做一页适合组会展示的英文封面，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "fpn": {
+      "title": "Feature Pyramid Networks for Object Detection",
+      "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "prompt": "请根据 paper.pdf 做一页英文论文封面，保留完整题名、作者与机构，放一张最能说明方法的核心图，交付可编辑的 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    },
+    "maskrcnn": {
+      "title": "Mask R-CNN",
+      "pdf_sha256": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "prompt": "请根据 paper.pdf 做一页英文报告封面，保留题名、作者与机构，放一张核心示意图，如能核实会议或机构标识也请合理排入，交付 cover.pptx。",
+      "title_matches": [],
+      "sha256_matches": []
+    }
+  },
+  "seed": 42,
+  "temperature": 0.2,
+  "presence_penalty": 0.2,
+  "enable_thinking": false,
+  "max_turns": 18,
+  "max_calls": 36,
+  "max_tokens_per_turn": 6144,
+  "max_completion_tokens": 32768,
+  "arm_rule": "Base + ep2/ep3; substitute ep1/ep2 when epoch-2 mean step loss is below 0.15."
+}

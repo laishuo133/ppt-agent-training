@@ -1,0 +1,31 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.task-python/
+.venv/
+venv/
+
+# OS & temporary artifacts
+.DS_Store
+*.log
+*.lock
+.resume.lock
+tmp/
+
+# Large weights, caches & non-repo binaries
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.so
+*.dylib
+checkpoint-*/
+encoded/*.parquet
+encoded/*.arrow
+
+# Raw PDFs, generated decks & local secrets
+*.pdf
+*.pptx
+api-key
+.env

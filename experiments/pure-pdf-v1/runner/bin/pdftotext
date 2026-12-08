@@ -1,0 +1,5 @@
+#!/private/tmp/ppt-eval-ab7583/env/bin/python3
+import sys,os,json
+name=os.path.basename(sys.argv[0])
+print('@@OBS@@'+json.dumps(dict(kind=name,cwd=os.getcwd(),argv=sys.argv[1:])),file=sys.stderr,flush=True)
+os.execv('/opt/homebrew/bin/'+name,[name,*sys.argv[1:]])

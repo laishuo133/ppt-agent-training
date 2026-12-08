@@ -1,0 +1,603 @@
+{
+  "system": "你可以读取论文、查询来源，用 OfficeCLI 制作可编辑的 PowerPoint。根据用户要求选择内容，题名、署名和机构以论文或已核实来源为准。在当前工作目录中处理文件。制作单页时先用 set 配置画布，再 add slide，然后按绘制顺序添加 shape 和 picture。用可辨识的英文 name 命名各元素，坐标以左上角为原点，长度用 pt，图片使用实际取得的文件。打开渲染的预览图，核对图文和布局后交付；需要修改时再次渲染并看图。",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "bash",
+        "description": "Run a shell command in the current workspace and return its output.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "command": {
+              "type": "string",
+              "description": "Shell command."
+            },
+            "description": {
+              "type": "string",
+              "description": "Brief description of the action."
+            },
+            "timeoutMs": {
+              "type": "number"
+            },
+            "workdir": {
+              "type": "string",
+              "description": "Workspace-relative working directory."
+            }
+          },
+          "required": [
+            "command",
+            "description"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "web_search",
+        "description": "Search the web with one or more queries.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "queries": {
+              "type": "array",
+              "description": "1–10 search queries; their results are merged.",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "queries"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "web_fetch",
+        "description": "Fetch the content of a URL.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "description": "The HTTP(S) URL to fetch."
+            }
+          },
+          "required": [
+            "url"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "read_image",
+        "description": "Open a workspace image and return its pixels to the model.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string",
+              "description": "Path to the image file, resolved by the filesystem backend."
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__officecli_ppt__render_slide",
+        "description": "Create an editable single-slide PPTX and PNG preview from ordered OfficeCLI commands. Start with set at / and add slide at /. Add named pictures and shapes under /slide[1]. Use text or inline runs for editable text. Dimensions are pt; verify the preview visually.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "output_path": {
+              "type": "string",
+              "description": "Workspace-relative .pptx output, e.g. cover.pptx."
+            },
+            "workspace_dir": {
+              "type": "string",
+              "default": "."
+            },
+            "commands": {
+              "type": "array",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "command": {
+                        "type": "string",
+                        "enum": [
+                          "set"
+                        ]
+                      },
+                      "path": {
+                        "type": "string",
+                        "enum": [
+                          "/"
+                        ]
+                      },
+                      "props": {
+                        "type": "object",
+                        "properties": {
+                          "slideWidth": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "slideHeight": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          }
+                        },
+                        "required": [
+                          "slideWidth",
+                          "slideHeight"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "command",
+                      "path",
+                      "props"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "command": {
+                        "type": "string",
+                        "enum": [
+                          "add"
+                        ]
+                      },
+                      "parent": {
+                        "type": "string",
+                        "enum": [
+                          "/"
+                        ]
+                      },
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "slide"
+                        ]
+                      },
+                      "props": {
+                        "type": "object",
+                        "properties": {
+                          "background": {
+                            "type": "string",
+                            "description": "Page color such as #FFFFFF."
+                          }
+                        },
+                        "required": [],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "command",
+                      "parent",
+                      "type",
+                      "props"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "command": {
+                        "type": "string",
+                        "enum": [
+                          "add"
+                        ]
+                      },
+                      "parent": {
+                        "type": "string",
+                        "enum": [
+                          "/slide[1]"
+                        ]
+                      },
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "shape"
+                        ]
+                      },
+                      "props": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string",
+                            "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+                            "description": "Unique element ID on this slide."
+                          },
+                          "x": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "y": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "width": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "height": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "text": {
+                            "type": "string"
+                          },
+                          "font": {
+                            "type": "string"
+                          },
+                          "color": {
+                            "type": "string"
+                          },
+                          "bold": {
+                            "type": "string"
+                          },
+                          "italic": {
+                            "type": "string"
+                          },
+                          "geometry": {
+                            "type": "string"
+                          },
+                          "fill": {
+                            "type": "string"
+                          },
+                          "line": {
+                            "type": "string"
+                          },
+                          "wrap": {
+                            "type": "string"
+                          },
+                          "valign": {
+                            "type": "string"
+                          },
+                          "align": {
+                            "type": "string"
+                          },
+                          "opacity": {
+                            "type": "string"
+                          },
+                          "margin": {
+                            "type": "string"
+                          },
+                          "radius": {
+                            "type": "string"
+                          },
+                          "rotation": {
+                            "type": "string"
+                          },
+                          "size": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "runs": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "text": {
+                                  "type": "string"
+                                },
+                                "font": {
+                                  "type": "string"
+                                },
+                                "color": {
+                                  "type": "string"
+                                },
+                                "bold": {
+                                  "type": "string"
+                                },
+                                "italic": {
+                                  "type": "string"
+                                },
+                                "baseline": {
+                                  "type": "string"
+                                },
+                                "underline": {
+                                  "type": "string"
+                                },
+                                "strike": {
+                                  "type": "string"
+                                },
+                                "size": {
+                                  "type": "string",
+                                  "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                                }
+                              },
+                              "required": [
+                                "text"
+                              ],
+                              "additionalProperties": false
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "x",
+                          "y",
+                          "width",
+                          "height"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "command",
+                      "parent",
+                      "type",
+                      "props"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "command": {
+                        "type": "string",
+                        "enum": [
+                          "add"
+                        ]
+                      },
+                      "parent": {
+                        "type": "string",
+                        "enum": [
+                          "/slide[1]"
+                        ]
+                      },
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "picture"
+                        ]
+                      },
+                      "props": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string",
+                            "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+                            "description": "Unique element ID on this slide."
+                          },
+                          "x": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "y": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "width": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "height": {
+                            "type": "string",
+                            "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                          },
+                          "src": {
+                            "type": "string",
+                            "description": "Existing image path relative to workspace_dir."
+                          },
+                          "crop": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "x",
+                          "y",
+                          "width",
+                          "height",
+                          "src"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "command",
+                      "parent",
+                      "type",
+                      "props"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "output_path",
+            "commands"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "mcp__officecli_ppt__patch_commands",
+        "description": "Modify named elements of the existing slide. Each update merges props into the named element and re-renders the deck and preview.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "output_path": {
+              "type": "string",
+              "description": "Workspace-relative .pptx output, e.g. cover.pptx."
+            },
+            "workspace_dir": {
+              "type": "string",
+              "default": "."
+            },
+            "updates": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+                    "description": "Unique element ID on this slide."
+                  },
+                  "props": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "string",
+                        "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                      },
+                      "y": {
+                        "type": "string",
+                        "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                      },
+                      "width": {
+                        "type": "string",
+                        "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                      },
+                      "height": {
+                        "type": "string",
+                        "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                      },
+                      "text": {
+                        "type": "string"
+                      },
+                      "font": {
+                        "type": "string"
+                      },
+                      "color": {
+                        "type": "string"
+                      },
+                      "bold": {
+                        "type": "string"
+                      },
+                      "italic": {
+                        "type": "string"
+                      },
+                      "geometry": {
+                        "type": "string"
+                      },
+                      "fill": {
+                        "type": "string"
+                      },
+                      "line": {
+                        "type": "string"
+                      },
+                      "wrap": {
+                        "type": "string"
+                      },
+                      "valign": {
+                        "type": "string"
+                      },
+                      "align": {
+                        "type": "string"
+                      },
+                      "opacity": {
+                        "type": "string"
+                      },
+                      "margin": {
+                        "type": "string"
+                      },
+                      "radius": {
+                        "type": "string"
+                      },
+                      "rotation": {
+                        "type": "string"
+                      },
+                      "size": {
+                        "type": "string",
+                        "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                      },
+                      "runs": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string"
+                            },
+                            "font": {
+                              "type": "string"
+                            },
+                            "color": {
+                              "type": "string"
+                            },
+                            "bold": {
+                              "type": "string"
+                            },
+                            "italic": {
+                              "type": "string"
+                            },
+                            "baseline": {
+                              "type": "string"
+                            },
+                            "underline": {
+                              "type": "string"
+                            },
+                            "strike": {
+                              "type": "string"
+                            },
+                            "size": {
+                              "type": "string",
+                              "pattern": "^-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)pt$"
+                            }
+                          },
+                          "required": [
+                            "text"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1
+                      },
+                      "src": {
+                        "type": "string",
+                        "description": "Existing image path relative to workspace_dir."
+                      },
+                      "crop": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [],
+                    "additionalProperties": false,
+                    "minProperties": 1
+                  }
+                },
+                "required": [
+                  "name",
+                  "props"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "output_path",
+            "updates"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

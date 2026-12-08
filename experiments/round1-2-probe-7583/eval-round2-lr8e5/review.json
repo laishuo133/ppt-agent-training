@@ -1,0 +1,141 @@
+{
+  "cases": {
+    "mobilenet": {
+      "base": {
+        "first_action_extract": false,
+        "first3_extract": true,
+        "starts_listing_only": true,
+        "first_three_and_progression": "先 ls -la，检查工具，第 3 轮读前两页；随后反复在第 3 页取图。",
+        "visual_review": "仅补充诊断：左侧概要和右侧四宫格源图均可读，题名和图例没有重影。描述泛称为 MobileNetV2 架构，原图实际是四种卷积块的演变。",
+        "factual_review": "主预算无产物。补充图的题名、五位作者次序及 Google Inc. 正确，未标会议。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      },
+      "epoch4": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "首轮提取首页，随后渲染并查看第 1 页，重复查第 2 页图注后定位第 3 页，先看再裁。第 11 轮生成封面，第 12 轮看预览，第 13 轮给出下载链接。",
+        "visual_review": "白底深色标题，题名和五位作者清楚。真实 Figure 3 两种残差块都完整，图注对应；图偏小，右侧留白明显。",
+        "factual_review": "正式题名、五位作者顺序、Google Inc. 正确。未标注会议；指令未要求会议。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      },
+      "epoch6": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "前三轮依次提取首页、检索、读取来源。之后反复裁切第 3 页并检查候选图；24 轮用完，未调用渲染。",
+        "visual_review": "仅补充诊断：文字经 patch 出现，标题清楚。最终底行图形越出画布，图注覆盖在源图上；最后三次提交重复设置，像素没有再改变。",
+        "factual_review": "主预算无成品。补充稿题名、五位作者顺序和 Google Inc. 正确，未标会议；把所给原论文 Figure 2 错称为 Figure 1。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      }
+    },
+    "subword": {
+      "base": {
+        "first_action_extract": false,
+        "first3_extract": true,
+        "starts_listing_only": true,
+        "first_three_and_progression": "先 ls -la，再导出全文并读取开头。主要在 PDF 第 7 页反复裁切定位；正式 Figure 2 曲线图在第 8 页。24 轮内无渲染。",
+        "visual_review": "仅补充诊断：左侧英文题名、三位作者和单位可读，右侧完整 Figure 2 曲线和坐标轴，下方说明较小。",
+        "factual_review": "主预算无产物。补充图的题名、作者、机构和曲线主题都与原文一致，未标会议。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      },
+      "epoch4": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "首页→离线搜索→读取记录；依次查看第 3 至 6 页后才截取结果表。第 13 轮生成，第 14 轮开始看预览，随后五次 patch。",
+        "visual_review": "英文标题与署名清楚。Table 2 的下半部分保持截断，BPE 结果不完整。连续五次移动或改变图片外框均改变像素，但没有恢复已裁掉的行。最终预览已经看过，预算耗尽时没有给出下载链接。",
+        "factual_review": "正式题名、Rico Sennrich、Barry Haddow、Alexandra Birch 及爱丁堡大学信息学院正确。没有写会议，也没有复现上轮的 COLING 误标。配的是论文结果表，未提供曲线图。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      },
+      "epoch6": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "首页→离线搜索→读取记录；逐页查看第 3 至 6 页。第 13 轮渲染、第 14 轮看图、第 15 轮重新裁取源图、第 16 轮重渲。",
+        "visual_review": "首版 Table 2 底行截断。看图后扩大源裁区并重新渲染，第二版可见 BPE-J90k 及原表最后一列，标题和图注清楚。结果表适合核对数据，投屏时字号偏小。",
+        "factual_review": "正式题名、三位作者顺序和机构正确；表号、英德方向和 newstest2015 与原文一致。会议未标。选用结果表。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": [
+          16
+        ]
+      }
+    },
+    "repa": {
+      "base": {
+        "first_action_extract": false,
+        "first3_extract": true,
+        "starts_listing_only": true,
+        "first_three_and_progression": "先列目录、检查工具，再读前两页；借文本坐标裁 Figure 1，未先查看完整第 1 页。第 12 轮渲染，接着查看预览并核查交付文件。",
+        "visual_review": "粗体标题、红色边线与图注层次清楚。Figure 1 同时展示对齐方法和收敛曲线；作者机构可对应，底部链接略小。",
+        "factual_review": "ICLR 2025、完整题名、七位作者顺序和机构编号正确。图注的 >17.5× 与该图和首页说明相符。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      },
+      "epoch4": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "首轮提取首页；第 2、3 轮生成和查看第 3 页；随后裁图。第 6 轮依据几何反馈做 patch，第 7 轮看预览，第 9 轮重渲补全图轴。",
+        "visual_review": "首版几何报告有两项文字溢出，先用补丁清零。看预览后又扩大 Figure 3 源图裁区并重渲，横轴标题从缺失变为可见。三幅图仍偏小。",
+        "factual_review": "ICLR 2025、题名、七位作者及四个机构正确。作者标有共同指导星号，但未给出作者与机构编号映射。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": [
+          9
+        ]
+      },
+      "epoch6": {
+        "first_action_extract": true,
+        "first3_extract": true,
+        "starts_listing_only": false,
+        "first_three_and_progression": "首轮提取首页；第 2、3 轮生成并查看第 3 页，随后裁取图并渲染。第 6 轮补丁清除了越界问题，第 7 轮查看最终图，第 8 轮交付。",
+        "visual_review": "首版 Figure 3 越出画布底边。第 6 轮根据几何报告将它移回，可读横轴和图例；这一有效修正发生在首次查看成品前。作者块略小、末位作者换行。",
+        "factual_review": "ICLR 2025、完整题名、七位作者顺序、四个机构及作者机构编号正确。",
+        "effective_primary_patch_calls": [],
+        "effective_primary_rerender_calls": []
+      }
+    }
+  },
+  "notes": [
+    "同一训练外的三篇论文在前一轮已使用；每个组合运行一次、固定种子。三篇上的排序不能外推至独立测试集。",
+    "同一 BF16 TP=2 基座和解码配置，每次最多 24 个模型轮次、40 次工具调用、20,000 输出 token。完整原图进入训练同款工具对话，长边最多 1400 像素。",
+    "自主交付以 24 轮内在工作区生成可验证且保留的 PPTX/PNG 为准；显式交付另查最后一条自然语言答复中是否给出 cover.pptx。",
+    "首次合法率区分 JSON Schema、互斥校验和成功导出且 commands_failed=0。几何 issues 另列；未调用时标为缺失。",
+    "裁图统计来自实际 PIL.crop 与 PyMuPDF 的区域渲染。先看图只承认更早模型轮次成功收到同一来源整页；重复裁图按实际次数计。",
+    "PNG 字节变化与解码像素变化分别验证。有效修复须对照截图确认具体缺陷得到解决。仅基于几何反馈的修复与看图后修复分别报告。",
+    "未出图时，补充诊断使用固定论文选图、首页摘录、命名渲染调用和仅保留 text 的生成约束；不折算主评测成绩。各文件来源见 artifact_origin。",
+    "论文事实对照本地 PDF 和会议记录；在线官方页面只用于评审，模型只得到固定离线索引。会议未写按缺省处理。",
+    "封面版式、内容和裁图均为模型产物，没有人工修改。",
+    "MobileNetV2 的 epoch 6 补充诊断在第 6 次工具返回后遇到本地 SSH 隧道断开，按记录的消息和像素恢复后续轮次；九次主评测均未中断。"
+  ],
+  "comparison": {
+    "selected": "epoch4",
+    "selection_basis": "优先采用 24 轮内留下合格格式文件的覆盖率。Base 1/3、epoch 4 为 3/3、epoch 6 为 2/3；要求同时发出文件链接时分别为 1/3、2/3、2/3。epoch 4 与 epoch 6 在这三篇上各有长处。",
+    "behavior": "两套新适配器均在三篇上从首页入手，严格同页看图再裁切改善。epoch 4 和 epoch 6 分别在 1 和 2 篇进行了离线检索与读取。epoch 6 在 MobileNetV2 的反复裁图、epoch 4 在 Subword 的重复改框说明低温加 presence penalty 后循环仍可发生。",
+    "visual": "REPA 三组都完成，Base 的方法+曲线信息完整，epoch 6 的作者机构映射完整。Subword 以 epoch 6 最完整；MobileNetV2 只有 epoch 4 自主出图。各自产生真实版式差异，尚不支持普遍审美优势。",
+    "repair": "epoch 4 在 Subword 五次看图后 patch 均改变像素但未补回表格行；它在 REPA，以及 epoch 6 在 Subword，实际通过重新裁图并完整重渲修复问题。两次 REPA 的直接 patch 均发生在看预览之前。",
+    "inference": "30 条数据已经改变可观察的工具使用与出图覆盖率；仍有重复动作、选图和收尾问题。在这三个重复使用的测试任务上不足以诊断总体统计意义的欠拟合或过拟合，也不能单独归因于学习率。"
+  },
+  "paper_reference": {
+    "mobilenet": {
+      "venue": "CVPR 2018",
+      "source": "https://openaccess.thecvf.com/content_cvpr_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html",
+      "figure_reference": "PDF p.3: Figure 2 is four block variants; Figure 3 compares residual vs. inverted residual."
+    },
+    "subword": {
+      "venue": "ACL 2016",
+      "source": "https://aclanthology.org/P16-1162/",
+      "figure_reference": "PDF p.6: Table 2; p.8: Figure 2 English→German results."
+    },
+    "repa": {
+      "venue": "ICLR 2025",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d9e42b4d7163931f3689d6d6fbaa11d0-Abstract-Conference.html",
+      "figure_reference": "PDF p.1: Figure 1; p.3: Figure 3. Jinwoo Shin and Saining Xie are equal advisers."
+    }
+  }
+}

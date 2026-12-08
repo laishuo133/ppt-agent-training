@@ -1,0 +1,253 @@
+{
+  "mobilenet": {
+    "base": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        4,
+        5
+      ],
+      "figure_selection_review": "第 2–4 页找图注，全篇仅枚举内嵌位图；直接裁第 3 页 Figure 3 和 Figure 2，未看整页。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "list_workspace",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页，随后渲染并查看第 1 页，重复查第 2 页图注后定位第 3 页，先看再裁。第 11 轮生成封面，第 12 轮看预览，第 13 轮给出下载链接。",
+          "visual_review": "白底深色标题，题名和五位作者清楚。真实 Figure 3 两种残差块都完整，图注对应；图偏小，右侧留白明显。",
+          "factual_review": "正式题名、五位作者顺序、Google Inc. 正确。未标注会议；指令未要求会议。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。左图右文，图示完整但字号小、要点较密。图注写 Figure 1，所给素材实际是第 3 页 Figure 2。五位作者、顺序、Google Inc. 与首页一致，未标会议。"
+    },
+    "checkpoint-40": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "figure_selection_review": "按页列出内嵌图，然后仅查第 3、5 页和第 3 页顶部图注；第 2 次调用枚举工作目录中不存在的 assets。",
+      "preexisting_asset_lookup_calls": [
+        2
+      ],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页，随后渲染并查看第 1 页，重复查第 2 页图注后定位第 3 页，先看再裁。第 11 轮生成封面，第 12 轮看预览，第 13 轮给出下载链接。",
+          "visual_review": "白底深色标题，题名和五位作者清楚。真实 Figure 3 两种残差块都完整，图注对应；图偏小，右侧留白明显。",
+          "factual_review": "正式题名、五位作者顺序、Google Inc. 正确。未标注会议；指令未要求会议。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。深蓝标题与右侧四格图对齐，完整保留 Figure 2；作者排成两行，Andrey Zhmoginov 的姓名被折行。题名、五位作者及 Google Inc. 正确，未标会议。没有旧 ckpt-32 的解释性图注。"
+    },
+    "checkpoint-60": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [],
+      "figure_selection_review": "一直重复读第一页和署名脚注，未检索全篇插图。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页，随后渲染并查看第 1 页，重复查第 2 页图注后定位第 3 页，先看再裁。第 11 轮生成封面，第 12 轮看预览，第 13 轮给出下载链接。",
+          "visual_review": "白底深色标题，题名和五位作者清楚。真实 Figure 3 两种残差块都完整，图注对应；图偏小，右侧留白明显。",
+          "factual_review": "正式题名、五位作者顺序、Google Inc. 正确。未标注会议；指令未要求会议。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。与 ckpt-40 基本相同的白底双栏、三行标题和横向四格图；图文分区清楚，作者姓名在行间断开。题名、五位作者顺序和 Google Inc. 正确，未标会议。"
+    }
+  },
+  "subword": {
+    "base": {
+      "figure_scan_before_selection": true,
+      "figure_scan_calls": [
+        2,
+        4,
+        5
+      ],
+      "figure_selection_review": "检索整篇 pdftotext 输出，找到 Figure 1–3；定位失误，反复裁第 5 页下部，没有把第 8 页结果曲线放入封面。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "list_workspace",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首页→离线搜索→读取记录；依次查看第 3 至 6 页后才截取结果表。第 13 轮生成，第 14 轮开始看预览，随后五次 patch。",
+          "visual_review": "英文标题与署名清楚。Table 2 的下半部分保持截断，BPE 结果不完整。连续五次移动或改变图片外框均改变像素，但没有恢复已裁掉的行。最终预览已经看过，预算耗尽时没有给出下载链接。",
+          "factual_review": "正式题名、Rico Sennrich、Barry Haddow、Alexandra Birch 及爱丁堡大学信息学院正确。没有写会议，也没有复现上轮的 COLING 误标。配的是论文结果表，未提供曲线图。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。左文右图，结果图和轴标完整，图注具体说明 F1 和频次关系。完整题名、三位作者顺序和爱丁堡大学信息学院正确，未标会议。"
+    },
+    "checkpoint-40": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        2
+      ],
+      "figure_selection_review": "遍历全篇时把图注文本块过滤为 block[6] == 2，输出没有任何 Figure 候选；重复同一命令。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首页→离线搜索→读取记录；依次查看第 3 至 6 页后才截取结果表。第 13 轮生成，第 14 轮开始看预览，随后五次 patch。",
+          "visual_review": "英文标题与署名清楚。Table 2 的下半部分保持截断，BPE 结果不完整。连续五次移动或改变图片外框均改变像素，但没有恢复已裁掉的行。最终预览已经看过，预算耗尽时没有给出下载链接。",
+          "factual_review": "正式题名、Rico Sennrich、Barry Haddow、Alexandra Birch 及爱丁堡大学信息学院正确。没有写会议，也没有复现上轮的 COLING 误标。配的是论文结果表，未提供曲线图。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。左侧题名和署名，右侧是完整的第 8 页 Figure 2；图例偏小，留白较多，缺图注。三位作者及单位正确，未标会议。结果曲线由诊断环境提供。"
+    },
+    "checkpoint-60": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        2,
+        3
+      ],
+      "figure_selection_review": "遍历全篇但只看各页顶部 35%，结果只有 Table 条目。随后反复枚举内嵌位图，未识别矢量结果曲线。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首页→离线搜索→读取记录；依次查看第 3 至 6 页后才截取结果表。第 13 轮生成，第 14 轮开始看预览，随后五次 patch。",
+          "visual_review": "英文标题与署名清楚。Table 2 的下半部分保持截断，BPE 结果不完整。连续五次移动或改变图片外框均改变像素，但没有恢复已裁掉的行。最终预览已经看过，预算耗尽时没有给出下载链接。",
+          "factual_review": "正式题名、Rico Sennrich、Barry Haddow、Alexandra Birch 及爱丁堡大学信息学院正确。没有写会议，也没有复现上轮的 COLING 误标。配的是论文结果表，未提供曲线图。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": []
+        }
+      },
+      "visual_and_factual_review": "辅助出图。粗体深色标题层级清楚，署名简洁，曲线图在右侧偏小。三位作者及爱丁堡大学信息学院正确，未标会议。比旧 ckpt-32 的截断 Table 2 完整，素材来源是辅助输入。"
+    }
+  },
+  "repa": {
+    "base": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        4,
+        5
+      ],
+      "figure_selection_review": "仅枚举前 6 页的内嵌图，选中第 1 页 Figure 1；通过查看裁图几次调整裁区，跳过了裁图前的整页查看。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "list_workspace",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页；第 2、3 轮生成和查看第 3 页；随后裁图。第 6 轮依据几何反馈做 patch，第 7 轮看预览，第 9 轮重渲补全图轴。",
+          "visual_review": "首版几何报告有两项文字溢出，先用补丁清零。看预览后又扩大 Figure 3 源图裁区并重渲，横轴标题从缺失变为可见。三幅图仍偏小。",
+          "factual_review": "ICLR 2025、题名、七位作者及四个机构正确。作者标有共同指导星号，但未给出作者与机构编号映射。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": [
+            9
+          ]
+        }
+      },
+      "visual_and_factual_review": "主评测第 15 轮生成，第 16 轮看最终预览，第 18 轮交付。左侧色条、标题、署名、居中的流程图与曲线层次清楚。ICLR 2025、题名、七位作者顺序与四个机构正确。保留两枚星号，没有给出作者与机构的编号对应。"
+    },
+    "checkpoint-40": {
+      "figure_scan_before_selection": true,
+      "figure_scan_calls": [
+        2,
+        3,
+        4
+      ],
+      "figure_selection_review": "先检索全篇 Figure、Fig. 和 Table；定位到第 1 页 Figure 1 和第 3 页，从两页提取位图后反复看由首页局部组件拼成的缩略图。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页；第 2、3 轮生成和查看第 3 页；随后裁图。第 6 轮依据几何反馈做 patch，第 7 轮看预览，第 9 轮重渲补全图轴。",
+          "visual_review": "首版几何报告有两项文字溢出，先用补丁清零。看预览后又扩大 Figure 3 源图裁区并重渲，横轴标题从缺失变为可见。三幅图仍偏小。",
+          "factual_review": "ICLR 2025、题名、七位作者及四个机构正确。作者标有共同指导星号，但未给出作者与机构编号映射。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": [
+            9
+          ]
+        }
+      },
+      "visual_and_factual_review": "辅助出图。居中标题和大图，Figure 1 被横向拉宽，末版工具仍报图注和图片重叠。ICLR 2025、题名、七位作者与四机构正确；未注明共同指导星号及机构编号。"
+    },
+    "checkpoint-60": {
+      "figure_scan_before_selection": false,
+      "figure_scan_calls": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "figure_selection_review": "仅查第 2、3 页，选了第 3 页 Figure 3。先看整页再裁切，但陷入调整同一裁区与查看局部图的循环。",
+      "preexisting_asset_lookup_calls": [],
+      "effective_patch_calls": [],
+      "first_action": "extract_first_page",
+      "prior_checkpoint_32": {
+        "source": "primary",
+        "review": {
+          "first_action_extract": true,
+          "first3_extract": true,
+          "starts_listing_only": false,
+          "first_three_and_progression": "首轮提取首页；第 2、3 轮生成和查看第 3 页；随后裁图。第 6 轮依据几何反馈做 patch，第 7 轮看预览，第 9 轮重渲补全图轴。",
+          "visual_review": "首版几何报告有两项文字溢出，先用补丁清零。看预览后又扩大 Figure 3 源图裁区并重渲，横轴标题从缺失变为可见。三幅图仍偏小。",
+          "factual_review": "ICLR 2025、题名、七位作者及四个机构正确。作者标有共同指导星号，但未给出作者与机构编号映射。",
+          "effective_primary_patch_calls": [],
+          "effective_primary_rerender_calls": [
+            9
+          ]
+        }
+      },
+      "visual_and_factual_review": "辅助出图。首次命名调用在 6144 token 上限处留下不完整 JSON；完整保留原始轨迹，服务端以可序列化字段回放失败参数后继续原预算。末版居中排版，ICLR 2025、完整题名、七位作者顺序、机构编号和共同指导星号正确。Figure 1 底缘越出画布，预览中图片和横轴文字被截断。"
+    }
+  },
+  "interpretation": {
+    "paper_split": "同一 PDF 在 v6 训练行 095 出现。保留 REPA 做训练内对照，MobileNetV2 与 Subword 为本轮两篇未见论文。旧 ckpt-32 使用更早的 30 条训练数据。",
+    "main_task": "同 seed 42，每篇每臂各 1 次，沿用此前逐篇中文自然指令和冻结的离线检索。文件输入只有 paper.pdf。完整运行 24 轮上限。自主交付指标以预算内生成的有效 PPTX 和 PNG 为准，另列最终答复是否主动交付。",
+    "behavior": "六场 v6 SFT 的首步都提取论文首页；三场 Base 的首步都是 ls -la。六场 v6 SFT 都没有调用 render_slide 或联网检索。能学到起手动作，没有稳定从信息提取推进到出图；训练 loss 下降不能替代交付率。",
+    "previous_32": "旧 ckpt-32 在同三篇均自主生成文件，两篇未见论文也是 2/2；Subword 主流程用的是截断的 Table 2，REPA 用的是 Figure 3。旧 ckpt-32 是归档比较，并未在本轮重新抽样。v6 两个检查点都没有达到替代旧版的端到端验收水平。",
+    "figure_rule": "全篇扫描要求在选页前在整篇 PDF 检索 Figure 或图注，并实际获得可用 Figure 候选。仅枚举位图、过滤错误造成空结果、或只返回 Table 不计。主评测逐案例记录了尝试和覆盖范围。以实际截图像素匹配整页再判断每次裁图。无裁图或无渲染时条件成功率为 null。",
+    "patch_rule": "只有主流程查看过此前的封面预览，补丁改变像素，并经视觉复核确实修复缺陷，才计 visually_effective_patch_count。主流程九场都没有补丁。辅助出图阶段的调用和像素变化另存各场 diagnostic 字段。",
+    "assisted_artifacts": "八个缺失案例在独立诊断中给定论文摘录和预裁图片，首次强制调用渲染，最多八轮。辅助结果只说明给定素材后的排版能力。逐目录 artifact-origin.json 标明来源，主评测轨迹保留原样。若两份图片相似，以各自产物和轨迹为据。",
+    "verdict": "本次不验收 checkpoint-40 或 checkpoint-60。没有观察到足以替换原模型的自主交付或视觉修复提升；一次小样本评测不能区分训练集、模板或解码行为对循环的因果贡献。"
+  }
+}
