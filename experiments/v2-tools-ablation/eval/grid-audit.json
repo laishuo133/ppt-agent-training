@@ -1,0 +1,136 @@
+{
+  "trials": {
+    "normal/base-tools-think/mobilenet": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "normal/v2-step78-tools-think/mobilenet": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "normal/base-tools-think/subword": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    "normal/v2-step78-tools-think/subword": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "normal/base-tools-think/fpn": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "normal/v2-step78-tools-think/fpn": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    "normal/base-tools-think/maskrcnn": {
+      "image_reads": 4,
+      "grid_observations": 0,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "normal/v2-step78-tools-think/maskrcnn": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/base-tools-think/mobilenet": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/v2-step78-tools-think/mobilenet": {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/base-tools-think/subword": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/v2-step78-tools-think/subword": {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/base-tools-think/fpn": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/v2-step78-tools-think/fpn": {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/base-tools-think/maskrcnn": {
+      "image_reads": 5,
+      "grid_observations": 0,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    "stress/v2-step78-tools-think/maskrcnn": {
+      "image_reads": 1,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    }
+  },
+  "grid_observations": 14,
+  "preview_reads": 18,
+  "independent_deck_replays": 13,
+  "grid_leaks": 0
+}
