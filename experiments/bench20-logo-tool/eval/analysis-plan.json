@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "mode": "normal",
+  "primary": "Explicit delivery with valid editable single slide, paired by paper",
+  "test": "two-sided exact McNemar, alpha=0.05",
+  "sensitivity": "16 non-anchor papers",
+  "secondary": "descriptive strata and paired bootstrap percentiles; paired sign test on untied visual comparisons",
+  "fidelity": "All title characters, full ordered names and all organization groups in editable text. NFKD and case-folded alphanumerics. Departments and locations excluded. Short organization names must be independent tokens.",
+  "judge": "qwen3.5:35b-a3b-q4_K_M",
+  "temperature": 0,
+  "judge_rule": "Two independent stateless calls per valid pair in reverse orders. Each dimension and overall require concordant preference across swaps, otherwise tie. Each call overall = higher sum across three dimensions.",
+  "files": {
+    "contract.json": "1a1442213676efdf483d5aab26add4888142db723dcabdc7d22602eb7c3fcdb2",
+    "protocol.json": "ff2e1cce82952d0bc9435465ce0e92557f9d6e79e530944990c1bede337f1577",
+    "benchmark-20.json": "080b1900bdfb53d1afac63d71057fbe4c54de3e1a7b8effa1567260d6775d2a7",
+    "training-index.json": "af4c81822ad28861983576e09c89b6c7445e5943f996b3da0dd7d57cc9cd1d39",
+    "paper-truth.json": "fac68e33ebbbfda6b7210b828934c9dfddce801a961cb5fe918ced00eb6769b3"
+  },
+  "phase1": [
+    "maskrcnn",
+    "paper211",
+    "paper333",
+    "paper370",
+    "fpn"
+  ],
+  "gate": "V2 explicit delivery with valid files >= 3 of 4 logo prompts, zero grid leaks and zero ungrounded URL executions across all 10 trials",
+  "comparison": "Within each arm compare the same prompts to the archived benchmark. Intervention includes CLI, prompt sentence and 3-crop threshold."
+}

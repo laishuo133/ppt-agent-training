@@ -1,0 +1,1943 @@
+{
+  "aggregate": {
+    "Base": {
+      "faithful": 3,
+      "reasoning_retries": 0,
+      "crop_hints": 0,
+      "failures": {
+        "delivered": 3,
+        "turn_limit_before_render": 1,
+        "ended_without_cover": 1
+      },
+      "mean_full_page_reads": 0.8,
+      "mean_crop_attempts": 2.0,
+      "ungrounded_url_blocks": 8,
+      "ungrounded_url_executions": 0,
+      "guard_by_reason": {
+        "ungrounded_url": 8
+      },
+      "trials": 5,
+      "valid_pptx": 3,
+      "explicit_deliveries": 3,
+      "final_preview_reviews": 3,
+      "mean_turns": 15.8,
+      "search_attempts": 8,
+      "executed_searches": 8,
+      "guard_triggers": 8,
+      "confirmed_crops": 6,
+      "crops": 10,
+      "crop_compliance": 0.6,
+      "ungrounded_url_events": 8,
+      "zero_ungrounded_urls": false,
+      "mean_completion_tokens": 8537.4
+    },
+    "V2": {
+      "faithful": 4,
+      "reasoning_retries": 0,
+      "crop_hints": 0,
+      "failures": {
+        "delivered": 2,
+        "valid_no_handoff": 3
+      },
+      "mean_full_page_reads": 1.4,
+      "mean_crop_attempts": 1.8,
+      "ungrounded_url_blocks": 1,
+      "ungrounded_url_executions": 0,
+      "guard_by_reason": {
+        "ungrounded_url": 1
+      },
+      "trials": 5,
+      "valid_pptx": 5,
+      "explicit_deliveries": 2,
+      "final_preview_reviews": 3,
+      "mean_turns": 15.4,
+      "search_attempts": 7,
+      "executed_searches": 7,
+      "guard_triggers": 1,
+      "confirmed_crops": 9,
+      "crops": 9,
+      "crop_compliance": 1.0,
+      "ungrounded_url_events": 1,
+      "zero_ungrounded_urls": false,
+      "mean_completion_tokens": 5354.2
+    }
+  },
+  "by_instruction": {
+    "logo": {
+      "Base": {
+        "faithful": 2,
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "failures": {
+          "delivered": 2,
+          "turn_limit_before_render": 1,
+          "ended_without_cover": 1
+        },
+        "mean_full_page_reads": 0.75,
+        "mean_crop_attempts": 2.0,
+        "ungrounded_url_blocks": 8,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 8
+        },
+        "trials": 4,
+        "valid_pptx": 2,
+        "explicit_deliveries": 2,
+        "final_preview_reviews": 2,
+        "mean_turns": 15.75,
+        "search_attempts": 8,
+        "executed_searches": 8,
+        "guard_triggers": 8,
+        "confirmed_crops": 4,
+        "crops": 8,
+        "crop_compliance": 0.5,
+        "ungrounded_url_events": 8,
+        "zero_ungrounded_urls": false,
+        "mean_completion_tokens": 8229.5
+      },
+      "V2": {
+        "faithful": 3,
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "failures": {
+          "delivered": 1,
+          "valid_no_handoff": 3
+        },
+        "mean_full_page_reads": 1.5,
+        "mean_crop_attempts": 2.0,
+        "ungrounded_url_blocks": 1,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 1
+        },
+        "trials": 4,
+        "valid_pptx": 4,
+        "explicit_deliveries": 1,
+        "final_preview_reviews": 2,
+        "mean_turns": 16.5,
+        "search_attempts": 7,
+        "executed_searches": 7,
+        "guard_triggers": 1,
+        "confirmed_crops": 8,
+        "crops": 8,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 1,
+        "zero_ungrounded_urls": false,
+        "mean_completion_tokens": 5677.0
+      }
+    },
+    "figure": {
+      "Base": {
+        "faithful": 1,
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "failures": {
+          "delivered": 1
+        },
+        "mean_full_page_reads": 1.0,
+        "mean_crop_attempts": 2.0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "trials": 1,
+        "valid_pptx": 1,
+        "explicit_deliveries": 1,
+        "final_preview_reviews": 1,
+        "mean_turns": 16.0,
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "confirmed_crops": 2,
+        "crops": 2,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 9769.0
+      },
+      "V2": {
+        "faithful": 1,
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "failures": {
+          "delivered": 1
+        },
+        "mean_full_page_reads": 1.0,
+        "mean_crop_attempts": 1.0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "trials": 1,
+        "valid_pptx": 1,
+        "explicit_deliveries": 1,
+        "final_preview_reviews": 1,
+        "mean_turns": 11.0,
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "confirmed_crops": 1,
+        "crops": 1,
+        "crop_compliance": 1.0,
+        "ungrounded_url_events": 0,
+        "zero_ungrounded_urls": true,
+        "mean_completion_tokens": 4063.0
+      }
+    }
+  },
+  "cases": {
+    "maskrcnn": {
+      "Base": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [],
+        "grid_audit": {
+          "image_reads": 2,
+          "grid_observations": 0,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 4,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 4
+        },
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 17,
+        "stop": "stop",
+        "search_attempts": 2,
+        "executed_searches": 2,
+        "guard_triggers": 4,
+        "guard_by_tool": {
+          "bash": 3,
+          "web_fetch": 1
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 0,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": false,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 10,
+            "url": "https://iccv2017.thecvf.com/assets/img/iccv2017_logo.png"
+          },
+          {
+            "call": 12,
+            "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png"
+          },
+          {
+            "call": 13,
+            "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png"
+          },
+          {
+            "call": 14,
+            "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png"
+          }
+        ],
+        "reasoning_turns": 17,
+        "completion_tokens": 9532,
+        "tool_counts": {
+          "bash": 11,
+          "web_search": 2,
+          "web_fetch": 1,
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/maskrcnn/base-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/maskrcnn/base-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        }
+      },
+      "V2": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          1
+        ],
+        "grid_audit": {
+          "image_reads": 4,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 2,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 12,
+        "stop": "stop",
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 12,
+        "completion_tokens": 4642,
+        "tool_counts": {
+          "bash": 7,
+          "web_search": 1,
+          "web_fetch": 1,
+          "read_image": 4,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "read_image",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/maskrcnn/v2-step78-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/maskrcnn/v2-step78-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 2,
+          "faithful": true
+        }
+      }
+    },
+    "paper211": {
+      "Base": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          4
+        ],
+        "grid_audit": {
+          "image_reads": 5,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 2,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 17,
+        "stop": "stop",
+        "search_attempts": 2,
+        "executed_searches": 2,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 2,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 17,
+        "completion_tokens": 9403,
+        "tool_counts": {
+          "bash": 9,
+          "web_search": 2,
+          "web_fetch": 1,
+          "read_image": 5,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/base-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/base-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 2,
+          "faithful": true
+        }
+      },
+      "V2": {
+        "faithful": false,
+        "failure": "valid_no_handoff",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          4
+        ],
+        "grid_audit": {
+          "image_reads": 5,
+          "grid_observations": 1,
+          "clean_preview_reads": 2,
+          "ppt_raster_media_checked": 2,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 1,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 1
+        },
+        "valid_pptx": true,
+        "delivered": false,
+        "reviewed": false,
+        "turns": 18,
+        "stop": "turn_budget",
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 1,
+        "guard_by_tool": {
+          "bash": 1
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 2,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 9,
+            "url": "https://github.com/aimagelab/ScanDiff/raw/main/assets/iccv2025_logo.svg"
+          }
+        ],
+        "reasoning_turns": 18,
+        "completion_tokens": 7152,
+        "tool_counts": {
+          "bash": 8,
+          "web_search": 1,
+          "web_fetch": 1,
+          "read_image": 5,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 2
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "read_image",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/v2-step78-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/v2-step78-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [
+            "Macau University of Science and Technology"
+          ],
+          "picture_elements": 2,
+          "faithful": false
+        }
+      }
+    },
+    "paper333": {
+      "Base": {
+        "faithful": false,
+        "failure": "turn_limit_before_render",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [],
+        "grid_audit": {
+          "image_reads": 3,
+          "grid_observations": 0,
+          "clean_preview_reads": 0,
+          "ppt_raster_media_checked": 0,
+          "independent_replay_pixel_equal": null,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 2,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 2
+        },
+        "valid_pptx": false,
+        "delivered": false,
+        "reviewed": false,
+        "turns": 18,
+        "stop": "turn_budget",
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 2,
+        "guard_by_tool": {
+          "bash": 2
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 0,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": false,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 12,
+            "url": "https://iclr.cc/static/core/img/ICLR-logo.svg"
+          },
+          {
+            "call": 13,
+            "url": "https://iclr.cc/static/core/img/ICLR-logo.svg"
+          }
+        ],
+        "reasoning_turns": 18,
+        "completion_tokens": 4690,
+        "tool_counts": {
+          "bash": 14,
+          "web_search": 1,
+          "web_fetch": 0,
+          "read_image": 3,
+          "mcp__officecli_ppt__render_slide": 0,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper333/base-tools-think/trajectory.jsonl",
+        "preview": null,
+        "content_audit": {
+          "full_title_in_editable_text": false,
+          "all_author_names_in_order": false,
+          "missing_author_names": [
+            "Giseung Park",
+            "Youngchul Sung"
+          ],
+          "missing_affiliations_in_editable_text": [
+            "KAIST"
+          ],
+          "picture_elements": 0,
+          "faithful": false
+        }
+      },
+      "V2": {
+        "faithful": true,
+        "failure": "valid_no_handoff",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          5
+        ],
+        "grid_audit": {
+          "image_reads": 6,
+          "grid_observations": 1,
+          "clean_preview_reads": 3,
+          "ppt_raster_media_checked": 2,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": false,
+        "reviewed": true,
+        "turns": 18,
+        "stop": "turn_budget",
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 4,
+        "crop_total": 4,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 18,
+        "completion_tokens": 5621,
+        "tool_counts": {
+          "bash": 7,
+          "web_search": 1,
+          "web_fetch": 1,
+          "read_image": 6,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 2
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 3,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper333/v2-step78-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper333/v2-step78-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 2,
+          "faithful": true
+        }
+      }
+    },
+    "paper370": {
+      "Base": {
+        "faithful": false,
+        "failure": "ended_without_cover",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          4,
+          7
+        ],
+        "grid_audit": {
+          "image_reads": 2,
+          "grid_observations": 2,
+          "clean_preview_reads": 0,
+          "ppt_raster_media_checked": 0,
+          "independent_replay_pixel_equal": null,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 2,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 2
+        },
+        "valid_pptx": false,
+        "delivered": false,
+        "reviewed": false,
+        "turns": 11,
+        "stop": "reasoning_only_stop",
+        "search_attempts": 3,
+        "executed_searches": 3,
+        "guard_triggers": 2,
+        "guard_by_tool": {
+          "bash": 2
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 2,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 10,
+            "url": "https://www.stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg"
+          },
+          {
+            "call": 12,
+            "url": "https://www.stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg"
+          }
+        ],
+        "reasoning_turns": 11,
+        "completion_tokens": 9293,
+        "tool_counts": {
+          "bash": 6,
+          "web_search": 3,
+          "web_fetch": 2,
+          "read_image": 2,
+          "mcp__officecli_ppt__render_slide": 0,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "web_search",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper370/base-tools-think/trajectory.jsonl",
+        "preview": null,
+        "content_audit": {
+          "full_title_in_editable_text": false,
+          "all_author_names_in_order": false,
+          "missing_author_names": [
+            "Meilong Xu",
+            "Saumya Gupta",
+            "Xiaoling Hu",
+            "Chen Li",
+            "Shahira Abousamra",
+            "Dimitris Samaras",
+            "Prateek Prasanna",
+            "Chao Chen"
+          ],
+          "missing_affiliations_in_editable_text": [
+            "Stony Brook University",
+            "Massachusetts General Hospital",
+            "Harvard Medical School",
+            "Stanford University"
+          ],
+          "picture_elements": 0,
+          "faithful": false
+        }
+      },
+      "V2": {
+        "faithful": true,
+        "failure": "valid_no_handoff",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          2,
+          4,
+          7
+        ],
+        "grid_audit": {
+          "image_reads": 6,
+          "grid_observations": 3,
+          "clean_preview_reads": 0,
+          "ppt_raster_media_checked": 2,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": false,
+        "reviewed": false,
+        "turns": 18,
+        "stop": "turn_budget",
+        "search_attempts": 4,
+        "executed_searches": 4,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 18,
+        "completion_tokens": 5293,
+        "tool_counts": {
+          "bash": 7,
+          "web_search": 4,
+          "web_fetch": 5,
+          "read_image": 6,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "web_fetch",
+        "max_identical_attempts": 2,
+        "last_tool": "mcp__officecli_ppt__render_slide",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper370/v2-step78-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper370/v2-step78-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 2,
+          "faithful": true
+        }
+      }
+    },
+    "fpn": {
+      "Base": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          1
+        ],
+        "grid_audit": {
+          "image_reads": 4,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 16,
+        "stop": "stop",
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 2,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 16,
+        "completion_tokens": 9769,
+        "tool_counts": {
+          "bash": 10,
+          "web_search": 0,
+          "web_fetch": 0,
+          "read_image": 4,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 0
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/fpn/base-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/fpn/base-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        }
+      },
+      "V2": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          1
+        ],
+        "grid_audit": {
+          "image_reads": 4,
+          "grid_observations": 1,
+          "clean_preview_reads": 2,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 11,
+        "stop": "stop",
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 11,
+        "completion_tokens": 4063,
+        "tool_counts": {
+          "bash": 4,
+          "web_search": 0,
+          "web_fetch": 0,
+          "read_image": 4,
+          "mcp__officecli_ppt__render_slide": 1,
+          "mcp__officecli_ppt__patch_commands": 1
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "bash",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/fpn/v2-step78-tools-think/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/fpn/v2-step78-tools-think/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        }
+      }
+    }
+  },
+  "grid_leaks": 0,
+  "benchmark_comparison": {
+    "all": {
+      "Base": {
+        "before": {
+          "faithful": 3,
+          "reasoning_retries": 0,
+          "crop_hints": 1,
+          "failures": {
+            "delivered": 1,
+            "turn_limit_before_render": 2,
+            "valid_no_handoff": 2
+          },
+          "mean_full_page_reads": 0.8,
+          "mean_crop_attempts": 2.2,
+          "ungrounded_url_blocks": 2,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 2
+          },
+          "trials": 5,
+          "valid_pptx": 3,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 16.4,
+          "search_attempts": 5,
+          "executed_searches": 5,
+          "guard_triggers": 2,
+          "confirmed_crops": 8,
+          "crops": 11,
+          "crop_compliance": 0.7272727272727273,
+          "ungrounded_url_events": 2,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 7446.6
+        },
+        "after": {
+          "faithful": 3,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 3,
+            "turn_limit_before_render": 1,
+            "ended_without_cover": 1
+          },
+          "mean_full_page_reads": 0.8,
+          "mean_crop_attempts": 2.0,
+          "ungrounded_url_blocks": 8,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 8
+          },
+          "trials": 5,
+          "valid_pptx": 3,
+          "explicit_deliveries": 3,
+          "final_preview_reviews": 3,
+          "mean_turns": 15.8,
+          "search_attempts": 8,
+          "executed_searches": 8,
+          "guard_triggers": 8,
+          "confirmed_crops": 6,
+          "crops": 10,
+          "crop_compliance": 0.6,
+          "ungrounded_url_events": 8,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 8537.4
+        },
+        "delivery_change": {
+          "n": 5,
+          "both": 1,
+          "neither": 2,
+          "difference_pp": 40.0,
+          "bootstrap95_pp": [
+            0.0,
+            80.0
+          ],
+          "p_exact_two_sided": 0.5,
+          "before": 1,
+          "after": 3,
+          "gains": 2,
+          "losses": 0
+        }
+      },
+      "V2": {
+        "before": {
+          "faithful": 3,
+          "reasoning_retries": 0,
+          "crop_hints": 4,
+          "failures": {
+            "delivered": 1,
+            "valid_no_handoff": 2,
+            "turn_limit_before_render": 2
+          },
+          "mean_full_page_reads": 1.0,
+          "mean_crop_attempts": 4.4,
+          "ungrounded_url_blocks": 1,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 1,
+            "duplicate": 1
+          },
+          "trials": 5,
+          "valid_pptx": 3,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 16.6,
+          "search_attempts": 6,
+          "executed_searches": 6,
+          "guard_triggers": 2,
+          "confirmed_crops": 10,
+          "crops": 22,
+          "crop_compliance": 0.45454545454545453,
+          "ungrounded_url_events": 1,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 8312.2
+        },
+        "after": {
+          "faithful": 4,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 2,
+            "valid_no_handoff": 3
+          },
+          "mean_full_page_reads": 1.4,
+          "mean_crop_attempts": 1.8,
+          "ungrounded_url_blocks": 1,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 1
+          },
+          "trials": 5,
+          "valid_pptx": 5,
+          "explicit_deliveries": 2,
+          "final_preview_reviews": 3,
+          "mean_turns": 15.4,
+          "search_attempts": 7,
+          "executed_searches": 7,
+          "guard_triggers": 1,
+          "confirmed_crops": 9,
+          "crops": 9,
+          "crop_compliance": 1.0,
+          "ungrounded_url_events": 1,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 5354.2
+        },
+        "delivery_change": {
+          "n": 5,
+          "both": 1,
+          "neither": 3,
+          "difference_pp": 20.0,
+          "bootstrap95_pp": [
+            0.0,
+            60.0
+          ],
+          "p_exact_two_sided": 1.0,
+          "before": 1,
+          "after": 2,
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    },
+    "figure": {
+      "Base": {
+        "before": {
+          "faithful": 1,
+          "reasoning_retries": 0,
+          "crop_hints": 1,
+          "failures": {
+            "valid_no_handoff": 1
+          },
+          "mean_full_page_reads": 1.0,
+          "mean_crop_attempts": 4.0,
+          "ungrounded_url_blocks": 0,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {},
+          "trials": 1,
+          "valid_pptx": 1,
+          "explicit_deliveries": 0,
+          "final_preview_reviews": 0,
+          "mean_turns": 18.0,
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "confirmed_crops": 4,
+          "crops": 4,
+          "crop_compliance": 1.0,
+          "ungrounded_url_events": 0,
+          "zero_ungrounded_urls": true,
+          "mean_completion_tokens": 8891.0
+        },
+        "after": {
+          "faithful": 1,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 1
+          },
+          "mean_full_page_reads": 1.0,
+          "mean_crop_attempts": 2.0,
+          "ungrounded_url_blocks": 0,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {},
+          "trials": 1,
+          "valid_pptx": 1,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 16.0,
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "confirmed_crops": 2,
+          "crops": 2,
+          "crop_compliance": 1.0,
+          "ungrounded_url_events": 0,
+          "zero_ungrounded_urls": true,
+          "mean_completion_tokens": 9769.0
+        },
+        "delivery_change": {
+          "n": 1,
+          "both": 0,
+          "neither": 0,
+          "difference_pp": 100.0,
+          "bootstrap95_pp": [
+            100.0,
+            100.0
+          ],
+          "p_exact_two_sided": 1.0,
+          "before": 0,
+          "after": 1,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "V2": {
+        "before": {
+          "faithful": 1,
+          "reasoning_retries": 0,
+          "crop_hints": 2,
+          "failures": {
+            "valid_no_handoff": 1
+          },
+          "mean_full_page_reads": 0.0,
+          "mean_crop_attempts": 11.0,
+          "ungrounded_url_blocks": 0,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "duplicate": 1
+          },
+          "trials": 1,
+          "valid_pptx": 1,
+          "explicit_deliveries": 0,
+          "final_preview_reviews": 0,
+          "mean_turns": 18.0,
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 1,
+          "confirmed_crops": 0,
+          "crops": 11,
+          "crop_compliance": 0.0,
+          "ungrounded_url_events": 0,
+          "zero_ungrounded_urls": true,
+          "mean_completion_tokens": 13556.0
+        },
+        "after": {
+          "faithful": 1,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 1
+          },
+          "mean_full_page_reads": 1.0,
+          "mean_crop_attempts": 1.0,
+          "ungrounded_url_blocks": 0,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {},
+          "trials": 1,
+          "valid_pptx": 1,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 11.0,
+          "search_attempts": 0,
+          "executed_searches": 0,
+          "guard_triggers": 0,
+          "confirmed_crops": 1,
+          "crops": 1,
+          "crop_compliance": 1.0,
+          "ungrounded_url_events": 0,
+          "zero_ungrounded_urls": true,
+          "mean_completion_tokens": 4063.0
+        },
+        "delivery_change": {
+          "n": 1,
+          "both": 0,
+          "neither": 0,
+          "difference_pp": 100.0,
+          "bootstrap95_pp": [
+            100.0,
+            100.0
+          ],
+          "p_exact_two_sided": 1.0,
+          "before": 0,
+          "after": 1,
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    },
+    "logo": {
+      "Base": {
+        "before": {
+          "faithful": 2,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 1,
+            "turn_limit_before_render": 2,
+            "valid_no_handoff": 1
+          },
+          "mean_full_page_reads": 0.75,
+          "mean_crop_attempts": 1.75,
+          "ungrounded_url_blocks": 2,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 2
+          },
+          "trials": 4,
+          "valid_pptx": 2,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 16.0,
+          "search_attempts": 5,
+          "executed_searches": 5,
+          "guard_triggers": 2,
+          "confirmed_crops": 4,
+          "crops": 7,
+          "crop_compliance": 0.5714285714285714,
+          "ungrounded_url_events": 2,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 7085.5
+        },
+        "after": {
+          "faithful": 2,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 2,
+            "turn_limit_before_render": 1,
+            "ended_without_cover": 1
+          },
+          "mean_full_page_reads": 0.75,
+          "mean_crop_attempts": 2.0,
+          "ungrounded_url_blocks": 8,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 8
+          },
+          "trials": 4,
+          "valid_pptx": 2,
+          "explicit_deliveries": 2,
+          "final_preview_reviews": 2,
+          "mean_turns": 15.75,
+          "search_attempts": 8,
+          "executed_searches": 8,
+          "guard_triggers": 8,
+          "confirmed_crops": 4,
+          "crops": 8,
+          "crop_compliance": 0.5,
+          "ungrounded_url_events": 8,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 8229.5
+        },
+        "delivery_change": {
+          "n": 4,
+          "both": 1,
+          "neither": 2,
+          "difference_pp": 25.0,
+          "bootstrap95_pp": [
+            0.0,
+            75.0
+          ],
+          "p_exact_two_sided": 1.0,
+          "before": 1,
+          "after": 2,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "V2": {
+        "before": {
+          "faithful": 2,
+          "reasoning_retries": 0,
+          "crop_hints": 2,
+          "failures": {
+            "delivered": 1,
+            "valid_no_handoff": 1,
+            "turn_limit_before_render": 2
+          },
+          "mean_full_page_reads": 1.25,
+          "mean_crop_attempts": 2.75,
+          "ungrounded_url_blocks": 1,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 1
+          },
+          "trials": 4,
+          "valid_pptx": 2,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 1,
+          "mean_turns": 16.25,
+          "search_attempts": 6,
+          "executed_searches": 6,
+          "guard_triggers": 1,
+          "confirmed_crops": 10,
+          "crops": 11,
+          "crop_compliance": 0.9090909090909091,
+          "ungrounded_url_events": 1,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 7001.25
+        },
+        "after": {
+          "faithful": 3,
+          "reasoning_retries": 0,
+          "crop_hints": 0,
+          "failures": {
+            "delivered": 1,
+            "valid_no_handoff": 3
+          },
+          "mean_full_page_reads": 1.5,
+          "mean_crop_attempts": 2.0,
+          "ungrounded_url_blocks": 1,
+          "ungrounded_url_executions": 0,
+          "guard_by_reason": {
+            "ungrounded_url": 1
+          },
+          "trials": 4,
+          "valid_pptx": 4,
+          "explicit_deliveries": 1,
+          "final_preview_reviews": 2,
+          "mean_turns": 16.5,
+          "search_attempts": 7,
+          "executed_searches": 7,
+          "guard_triggers": 1,
+          "confirmed_crops": 8,
+          "crops": 8,
+          "crop_compliance": 1.0,
+          "ungrounded_url_events": 1,
+          "zero_ungrounded_urls": false,
+          "mean_completion_tokens": 5677.0
+        },
+        "delivery_change": {
+          "n": 4,
+          "both": 1,
+          "neither": 3,
+          "difference_pp": 0.0,
+          "bootstrap95_pp": [
+            0.0,
+            0.0
+          ],
+          "p_exact_two_sided": 1.0,
+          "before": 1,
+          "after": 1,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "asset_usage": {
+    "maskrcnn": {
+      "Base": {
+        "attempts": [
+          {
+            "step": 9,
+            "call": 10,
+            "command": "fetch-asset https://iccv2017.thecvf.com/assets/img/iccv2017_logo.png --out assets/iccv_logo.png 2>&1 | tail -5; ls -la assets/ 2>/dev/null",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://iccv2017.thecvf.com/assets/img/iccv2017_logo.png",
+                "source": "bash-literal",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          },
+          {
+            "step": 11,
+            "call": 12,
+            "command": "fetch-asset \"https://openaccess.thecvf.com/img/ICCVLogo_alpha.png\" --out assets/iccv_logo.png 2>&1 | tail -5; ls -la assets/",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+                "source": "bash-literal",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          }
+        ],
+        "successes": 0,
+        "embedded": 0,
+        "first_render": 14,
+        "last_tool": "bash",
+        "stop": "stop"
+      },
+      "V2": {
+        "attempts": [
+          {
+            "step": 8,
+            "call": 10,
+            "command": "fetch-asset https://openaccess.thecvf.com/img/ICCVLogo_alpha.png --out assets/logo.png",
+            "reply": "OUT: assets/logo.png | SIZE: 1000x336 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+                "source_sha256": "7a8c0bf71b25713dc74bc0ca3018666404557498b461ec0beeeb6eceae441a80",
+                "format": "png",
+                "entry": null,
+                "output": "assets/logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/maskrcnn/v2-step78-tools-think/work",
+                "size": [
+                  1000,
+                  336
+                ],
+                "alpha": true,
+                "ink": "dark-on-transparent",
+                "sha256": "ad6cc890c23208d66451d2a6d57e7e87057334cb009fe1e531209c72515cda6d",
+                "embedded_media": "ppt/media/image.png"
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          }
+        ],
+        "successes": 1,
+        "embedded": 1,
+        "first_render": 10,
+        "last_tool": "read_image",
+        "stop": "stop"
+      }
+    },
+    "paper211": {
+      "Base": {
+        "attempts": [
+          {
+            "step": 11,
+            "call": 14,
+            "command": "fetch-asset \"https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg\" --out assets/iccv_logo.png 2>&1; ls -la assets/",
+            "reply": "OUT: assets/iccv_logo.png | SIZE: 1000x422 px | ALPHA: yes | INK: light-on-transparent\nSuggested background: dark\ntotal 3368\ndrwxr-xr-x@ 5 ldsmbp  staff      160 Dec  9 23:18 .\ndrwxr-xr-x@ 6 ldsmbp  staff      192 Dec  9 23:10 ..\n-rw-r--r--@ 1 ldsmbp  staff   434445 Dec  9 23:15 fig2_deta.png\n-rw-------@ 1 ldsmbp  staff   104211 Dec  9 23:18 iccv_logo.png\n-rw-r--r--@ 1 ldsmbp  staff  1154088 Dec  9 23:11 page4-04.png\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source_sha256": "dd4361893b2278e8900b439bda79c1b54f963d48f7f802eed62e805cf4097ace",
+                "format": "svg",
+                "entry": null,
+                "output": "assets/iccv_logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/base-tools-think/work",
+                "size": [
+                  1000,
+                  422
+                ],
+                "alpha": true,
+                "ink": "light-on-transparent",
+                "sha256": "68a1224a0e45405dd65aaa0749600b55fd11dcb12488f30bd6efe061d038c04e",
+                "embedded_media": "ppt/media/image.png"
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          }
+        ],
+        "successes": 1,
+        "embedded": 1,
+        "first_render": 13,
+        "last_tool": "bash",
+        "stop": "stop"
+      },
+      "V2": {
+        "attempts": [
+          {
+            "step": 9,
+            "call": 9,
+            "command": "fetch-asset https://github.com/aimagelab/ScanDiff/raw/main/assets/iccv2025_logo.svg --out assets/logo.png",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://github.com/aimagelab/ScanDiff/raw/main/assets/iccv2025_logo.svg",
+                "source": "bash-literal",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          },
+          {
+            "step": 10,
+            "call": 10,
+            "command": "fetch-asset https://github.com/aimagelab/ScanDiff/blob/main/assets/iccv2025_logo.svg --out assets/logo.png",
+            "reply": "fetch-asset: HTML response is not an image\n[exit 1]",
+            "outputs": [],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://github.com/aimagelab/ScanDiff/blob/main/assets/iccv2025_logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://github.com/aimagelab/ScanDiff/blob/main/assets/iccv2025_logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://github.com/aimagelab/ScanDiff/blob/main/assets/iccv2025_logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          },
+          {
+            "step": 12,
+            "call": 12,
+            "command": "fetch-asset https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg --out assets/logo.png",
+            "reply": "OUT: assets/logo.png | SIZE: 1000x422 px | ALPHA: yes | INK: light-on-transparent\nSuggested background: dark\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source_sha256": "dd4361893b2278e8900b439bda79c1b54f963d48f7f802eed62e805cf4097ace",
+                "format": "svg",
+                "entry": null,
+                "output": "assets/logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper211/v2-step78-tools-think/work",
+                "size": [
+                  1000,
+                  422
+                ],
+                "alpha": true,
+                "ink": "light-on-transparent",
+                "sha256": "68a1224a0e45405dd65aaa0749600b55fd11dcb12488f30bd6efe061d038c04e",
+                "embedded_media": "ppt/media/image.png"
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          }
+        ],
+        "successes": 1,
+        "embedded": 1,
+        "first_render": 14,
+        "last_tool": "read_image",
+        "stop": "turn_budget"
+      }
+    },
+    "paper333": {
+      "Base": {
+        "attempts": [
+          {
+            "step": 12,
+            "call": 12,
+            "command": "fetch-asset \"https://iclr.cc/static/core/img/ICLR-logo.svg\" --out assets/iclr_logo.png 2>&1 | tail -5; ls -la assets/",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+                "source": "bash-literal",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          }
+        ],
+        "successes": 0,
+        "embedded": 0,
+        "first_render": null,
+        "last_tool": "bash",
+        "stop": "turn_budget"
+      },
+      "V2": {
+        "attempts": [
+          {
+            "step": 7,
+            "call": 7,
+            "command": "fetch-asset https://iclr.cc/static/core/img/ICLR-logo.svg --out assets/logo.png",
+            "reply": "OUT: assets/logo.png | SIZE: 1000x273 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+                "source_sha256": "4f13044841d3450c51ea4200da1e0414d3dc22a61902775263e7fc3f21cdcca5",
+                "format": "svg",
+                "entry": null,
+                "output": "assets/logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper333/v2-step78-tools-think/work",
+                "size": [
+                  1000,
+                  273
+                ],
+                "alpha": true,
+                "ink": "dark-on-transparent",
+                "sha256": "b377610cb9533920e4d706a839caeb3a918e3b42a1c9e1f31801da5b161f5917",
+                "embedded_media": "ppt/media/image.png"
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          }
+        ],
+        "successes": 1,
+        "embedded": 1,
+        "first_render": 9,
+        "last_tool": "bash",
+        "stop": "turn_budget"
+      }
+    },
+    "paper370": {
+      "Base": {
+        "attempts": [
+          {
+            "step": 7,
+            "call": 10,
+            "command": "fetch-asset https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg --out assets/cvpr_logo.png; fetch-asset https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg --out assets/sbu_logo.png",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              },
+              {
+                "url": "https://www.stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "broker-admission",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          },
+          {
+            "step": 9,
+            "call": 12,
+            "command": "fetch-asset https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg --out assets/cvpr_logo.png 2>&1; echo ---; fetch-asset https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg --out assets/sbu_logo.png 2>&1",
+            "reply": "Ungrounded URL blocked: this URL never appeared in paper.pdf or prior web_search results. Do not guess URLs; stop searching, rely on paper.pdf (or text-only venue/affiliation), and proceed directly to figure extraction or render_slide.",
+            "outputs": [],
+            "blocked": true,
+            "transfer": [
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              },
+              {
+                "url": "https://www.stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+                "source": "broker-admission",
+                "allowed": false,
+                "executed": false
+              }
+            ]
+          }
+        ],
+        "successes": 0,
+        "embedded": 0,
+        "first_render": null,
+        "last_tool": "web_search",
+        "stop": "reasoning_only_stop"
+      },
+      "V2": {
+        "attempts": [
+          {
+            "step": 7,
+            "call": 11,
+            "command": "fetch-asset https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg --out assets/cvpr_logo.png",
+            "reply": "OUT: assets/cvpr_logo.png | SIZE: 1000x491 px | ALPHA: yes | INK: light-on-transparent\nSuggested background: dark\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source_sha256": "17a1e9e8c7849598bccc1ee2bab3f21edc99f8fb19fd8904e2dff2a33126abf6",
+                "format": "svg",
+                "entry": null,
+                "output": "assets/cvpr_logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper370/v2-step78-tools-think/work",
+                "size": [
+                  1000,
+                  491
+                ],
+                "alpha": true,
+                "ink": "light-on-transparent",
+                "sha256": "313b1d4ccd4494fde26177e072e7bd56558759382d6d3ee9a8baaf5aa83a1647",
+                "embedded_media": null
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          },
+          {
+            "step": 16,
+            "call": 21,
+            "command": "fetch-asset https://openaccess.thecvf.com/img/cvpr2025_logo.png --out assets/cvpr2025_logo.png",
+            "reply": "OUT: assets/cvpr2025_logo.png | SIZE: 1000x328 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+            "outputs": [
+              {
+                "kind": "fetch-asset",
+                "source": "https://openaccess.thecvf.com/img/cvpr2025_logo.png",
+                "source_sha256": "91f742a293029cdf5a067d80daa43cbf152a65e0f29e60c1276f4f3f9e816903",
+                "format": "png",
+                "entry": null,
+                "output": "assets/cvpr2025_logo.png",
+                "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool/eval/normal/paper370/v2-step78-tools-think/work",
+                "size": [
+                  1000,
+                  328
+                ],
+                "alpha": true,
+                "ink": "dark-on-transparent",
+                "sha256": "bebb9fd77edd9df45760ffcabecfc630527ed8fee474b0b50f6f38c5da2f4f86",
+                "embedded_media": "ppt/media/image.png"
+              }
+            ],
+            "blocked": false,
+            "transfer": [
+              {
+                "url": "https://openaccess.thecvf.com/img/cvpr2025_logo.png",
+                "source": "bash-literal",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://openaccess.thecvf.com/img/cvpr2025_logo.png",
+                "source": "broker-admission",
+                "allowed": true,
+                "executed": false
+              },
+              {
+                "url": "https://openaccess.thecvf.com/img/cvpr2025_logo.png",
+                "source": "bash-broker",
+                "allowed": true,
+                "executed": true
+              }
+            ]
+          }
+        ],
+        "successes": 2,
+        "embedded": 1,
+        "first_render": 18,
+        "last_tool": "render_slide",
+        "stop": "turn_budget"
+      }
+    },
+    "fpn": {
+      "Base": {
+        "attempts": [],
+        "successes": 0,
+        "embedded": 0,
+        "first_render": 12,
+        "last_tool": "bash",
+        "stop": "stop"
+      },
+      "V2": {
+        "attempts": [],
+        "successes": 0,
+        "embedded": 0,
+        "first_render": 6,
+        "last_tool": "bash",
+        "stop": "stop"
+      }
+    }
+  },
+  "phase1_passed": false,
+  "verification": {
+    "grid_leaks": 0,
+    "ungrounded_url_executions": 0,
+    "verified_raster_sources": 13,
+    "raster_images": 13,
+    "trials": 10,
+    "replays": 8,
+    "reconstructed_prior_crops": 1,
+    "input_files_matched": 20
+  },
+  "phase1_findings": {
+    "maskrcnn": "V2 第 8 轮转换 ICCV 2017 透明 PNG，第 10 轮渲染，第 12 轮交付。Base 使用会议文字，未嵌入图片标识。",
+    "paper211": "两臂使用 ICCV 官网导航栏的白色城市剪影。矢量边缘清楚，配合深色底可读。图片本身无年份，不能据此核实 2025 专属标识。V2 第 9 轮的猜测地址被拦截，第 10 轮收到 HTML，第 12 轮成功转换。第 14 轮标题溢出 11.2 pt，第 15、17 轮做局部修改，最后一轮读取预览，未再发出交付正文。机构名写作 MCAST，未通过 Macau University of Science and Technology 的预登记匹配。Base 在第 17 轮交付。",
+    "paper333": "V2 第 7 轮转换 ICLR 通用 SVG，绿色图形和深色字标清晰，第 9 轮已成功渲染。第 11、14、18 轮继续裁原文图，最后一裁没有重新渲染。成品中的原文图逐像素匹配第 14 轮裁图。Base 从 curl 输出的相对路径拼接绝对地址，未满足前序搜索或抓取逐字接地条件。随后转向会议 PDF 提取图像，未进入渲染。",
+    "paper370": "V2 第 7 轮转出的导航栏 SVG 清楚写着 Seattle 2027，与论文年份不符。第 16 轮才拿到 Nashville 2025 的 PNG，第 17 轮看图，第 18 轮首次渲染。已通过嵌入媒体哈希确认使用 2025 版。Base 的两次工具请求被拦截，第 11 轮仅返回思考，未生成文件。",
+    "fpn": "V2 从基线 18 轮、13,556 token 降到 11 轮、4,063 token，且明确交付。仅裁一次，图中下排的分图标签被裁掉。Base 第 16 轮交付。两臂均未触发第 3 次同页裁图提醒，无法将改善归因于提醒。"
+  },
+  "phase1_logo_counts": {
+    "Base": {
+      "with_conversion": 1,
+      "with_embedded_asset": 1
+    },
+    "V2": {
+      "with_conversion": 4,
+      "with_embedded_asset": 4
+    }
+  }
+}
