@@ -1,0 +1,447 @@
+{
+  "mobilenet": {
+    "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+    "authors": [
+      "Mark Sandler",
+      "Andrew Howard",
+      "Menglong Zhu",
+      "Andrey Zhmoginov",
+      "Liang-Chieh Chen"
+    ],
+    "affiliations": [
+      [
+        "Google"
+      ]
+    ]
+  },
+  "subword": {
+    "title": "Neural Machine Translation of Rare Words with Subword Units",
+    "authors": [
+      "Rico Sennrich",
+      "Barry Haddow",
+      "Alexandra Birch"
+    ],
+    "affiliations": [
+      [
+        "University of Edinburgh"
+      ]
+    ]
+  },
+  "fpn": {
+    "title": "Feature Pyramid Networks for Object Detection",
+    "authors": [
+      "Tsung-Yi Lin",
+      "Piotr Dollár",
+      "Ross Girshick",
+      "Kaiming He",
+      "Bharath Hariharan",
+      "Serge Belongie"
+    ],
+    "affiliations": [
+      [
+        "Facebook AI Research",
+        "FAIR"
+      ],
+      [
+        "Cornell University"
+      ],
+      [
+        "Cornell Tech"
+      ]
+    ]
+  },
+  "maskrcnn": {
+    "title": "Mask R-CNN",
+    "authors": [
+      "Kaiming He",
+      "Georgia Gkioxari",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "affiliations": [
+      [
+        "Facebook AI Research",
+        "FAIR"
+      ]
+    ]
+  },
+  "paper280": {
+    "title": "Deep Correlated Prompting for Visual Recognition with Missing Modalities",
+    "authors": [
+      "lianyu hu",
+      "Tongkai Shi",
+      "Wei Feng",
+      "Fanhua Shang",
+      "Liang Wan"
+    ],
+    "affiliations": [
+      [
+        "Tianjin University"
+      ]
+    ]
+  },
+  "paper213": {
+    "title": "MIRAGE: Evaluating and Explaining Inductive Reasoning Process in Language Models",
+    "authors": [
+      "Jiachun Li",
+      "Pengfei Cao",
+      "Zhuoran Jin",
+      "Yubo Chen",
+      "Kang Liu",
+      "Jun Zhao"
+    ],
+    "affiliations": [
+      [
+        "University of Chinese Academy of Sciences",
+        "UCAS"
+      ],
+      [
+        "Institute of Automation Chinese Academy of Sciences",
+        "Institute of Automation CAS",
+        "CASIA"
+      ]
+    ]
+  },
+  "paper211": {
+    "title": "Graph Domain Adaptation with Dual-branch Encoder and Two-level Alignment for Whole Slide Image-based Survival Prediction",
+    "authors": [
+      "Yuntao Shou",
+      "Xiangyong Cao",
+      "Peiqiang Yan",
+      "Qiaohui",
+      "Qian Zhao",
+      "Deyu Meng"
+    ],
+    "affiliations": [
+      [
+        "Xi’an Jiaotong University",
+        "XJTU"
+      ],
+      [
+        "China Telecom"
+      ],
+      [
+        "Macau University of Science and Technology",
+        "Macao University of Science and Technology",
+        "MUST"
+      ],
+      [
+        "Pazhou Lab"
+      ]
+    ]
+  },
+  "paper194": {
+    "title": "FedCS: Coreset Selection for Federated Learning",
+    "authors": [
+      "Chenhe Hao",
+      "Weiying Xie",
+      "Daixun Li",
+      "Haonan Qin",
+      "Hangyu Ye",
+      "Leyuan Fang",
+      "Yunsong Li"
+    ],
+    "affiliations": [
+      [
+        "Xidian University"
+      ],
+      [
+        "Hunan University"
+      ]
+    ]
+  },
+  "paper458": {
+    "title": "Periodic Materials Generation using Text-Guided Joint Diffusion Model",
+    "authors": [
+      "KISHALAY DAS",
+      "Subhojyoti Khastagir",
+      "Pawan Goyal",
+      "Seung-Cheol Lee",
+      "Satadeep Bhattacharjee",
+      "Niloy Ganguly"
+    ],
+    "affiliations": [
+      [
+        "Indian Institute of Technology Kharagpur",
+        "IIT Kharagpur",
+        "IIT KGP"
+      ],
+      [
+        "Indo Korea Science and Technology Center",
+        "IKST"
+      ]
+    ]
+  },
+  "paper107": {
+    "title": "Superposition Yields Robust Neural Scaling",
+    "authors": [
+      "Yizhou Liu",
+      "Ziming Liu",
+      "Jeff Gore"
+    ],
+    "affiliations": [
+      [
+        "Massachusetts Institute of Technology",
+        "MIT"
+      ]
+    ]
+  },
+  "paper246": {
+    "title": "ExCP: Extreme LLM Checkpoint Compression via Weight-Momentum Joint Shrinking",
+    "authors": [
+      "Wenshuo Li",
+      "Xinghao Chen",
+      "Han Shu",
+      "Yehui Tang",
+      "Yunhe Wang"
+    ],
+    "affiliations": [
+      [
+        "Huawei"
+      ],
+      [
+        "University of Science and Technology of China",
+        "USTC"
+      ]
+    ]
+  },
+  "paper370": {
+    "title": "TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model",
+    "authors": [
+      "Meilong Xu",
+      "Saumya Gupta",
+      "Xiaoling Hu",
+      "Chen Li",
+      "Shahira Abousamra",
+      "Dimitris Samaras",
+      "Prateek Prasanna",
+      "Chao Chen"
+    ],
+    "affiliations": [
+      [
+        "Stony Brook University",
+        "Stony Brook"
+      ],
+      [
+        "Massachusetts General Hospital",
+        "MGH"
+      ],
+      [
+        "Harvard Medical School",
+        "HMS"
+      ],
+      [
+        "Stanford University",
+        "Stanford"
+      ]
+    ]
+  },
+  "paper314": {
+    "title": "Temporal Graph Benchmark for Machine Learning on Temporal Graphs",
+    "authors": [
+      "Shenyang Huang",
+      "Farimah Poursafaei",
+      "Jacob Danovitch",
+      "Matthias Fey",
+      "Weihua Hu",
+      "Emanuele Rossi",
+      "Jure Leskovec",
+      "Michael Bronstein",
+      "Guillaume Rabusseau",
+      "Reihaneh Rabbany"
+    ],
+    "affiliations": [
+      [
+        "Mila"
+      ],
+      [
+        "McGill University",
+        "McGill"
+      ],
+      [
+        "Kumo AI"
+      ],
+      [
+        "Imperial College London",
+        "Imperial College"
+      ],
+      [
+        "Université de Montréal",
+        "University of Montreal",
+        "UdeM"
+      ],
+      [
+        "CIFAR"
+      ],
+      [
+        "Stanford University",
+        "Stanford"
+      ],
+      [
+        "University of Oxford",
+        "Oxford"
+      ]
+    ]
+  },
+  "paper297": {
+    "title": "Depth Prompting for Sensor-Agnostic Depth Estimation",
+    "authors": [
+      "Jin-Hwi Park",
+      "Chanhwi Jeong",
+      "Junoh Lee",
+      "Hae-Gon Jeon"
+    ],
+    "affiliations": [
+      [
+        "GIST",
+        "Gwangju Institute of Science and Technology"
+      ]
+    ]
+  },
+  "paper333": {
+    "title": "Reward Dimension Reduction for Scalable Multi-Objective Reinforcement Learning",
+    "authors": [
+      "Giseung Park",
+      "Youngchul Sung"
+    ],
+    "affiliations": [
+      [
+        "KAIST",
+        "Korea Advanced Institute of Science and Technology"
+      ]
+    ]
+  },
+  "paper235": {
+    "title": "LATINO-PRO: LAtent consisTency INverse sOlver with PRompt Optimization",
+    "authors": [
+      "Alessio Spagnoletti",
+      "Jean Prost",
+      "Andres Almansa",
+      "Nicolas Papadakis",
+      "Marcelo Pereyra"
+    ],
+    "affiliations": [
+      [
+        "Université Paris Cité",
+        "University of Paris Cité",
+        "Paris Cité"
+      ],
+      [
+        "CNRS"
+      ],
+      [
+        "Université de Lille",
+        "University of Lille"
+      ],
+      [
+        "Univ Bordeaux",
+        "Université de Bordeaux",
+        "University of Bordeaux"
+      ],
+      [
+        "INRIA"
+      ],
+      [
+        "Bordeaux INP"
+      ],
+      [
+        "Heriot-Watt University",
+        "Heriot-Watt"
+      ]
+    ]
+  },
+  "paper112": {
+    "title": "Learning stochastic dynamics from snapshots through regularized unbalanced optimal transport",
+    "authors": [
+      "Zhenyi Zhang",
+      "Tiejun Li",
+      "Peijie Zhou"
+    ],
+    "affiliations": [
+      [
+        "Peking University",
+        "PKU"
+      ],
+      [
+        "AI for Science Institute",
+        "AISI"
+      ]
+    ]
+  },
+  "paper436": {
+    "title": "Pursuing Overall Welfare in Federated Learning through Sequential Decision Making",
+    "authors": [
+      "Seok-Ju Hahn",
+      "Gi-Soo Kim",
+      "Junghye Lee"
+    ],
+    "affiliations": [
+      [
+        "UNIST",
+        "Ulsan National Institute of Science and Technology"
+      ],
+      [
+        "Seoul National University",
+        "SNU"
+      ]
+    ]
+  },
+  "paper396": {
+    "title": "Riemannian Multinomial Logistics Regression for SPD Neural Networks",
+    "authors": [
+      "Ziheng Chen",
+      "Yue Song",
+      "Gaowen Liu",
+      "Ramana Rao Kompella",
+      "Xiao-Jun Wu",
+      "Nicu Sebe"
+    ],
+    "affiliations": [
+      [
+        "University of Trento",
+        "UniTrento"
+      ],
+      [
+        "Cisco"
+      ],
+      [
+        "Jiangnan University"
+      ]
+    ]
+  },
+  "paper466": {
+    "title": "DC-Gaussian: Improving 3D Gaussian Splatting for Reflective Dash Cam Videos",
+    "authors": [
+      "Linhan Wang",
+      "Kai Cheng",
+      "Shuo Lei",
+      "Shengkun Wang",
+      "Wei Yin",
+      "Chenyang Lei",
+      "Xiaoxiao Long",
+      "Chang-Tien Lu"
+    ],
+    "affiliations": [
+      [
+        "Virginia Tech"
+      ],
+      [
+        "Hong Kong University",
+        "University of Hong Kong",
+        "HKU"
+      ],
+      [
+        "USTC",
+        "University of Science and Technology of China"
+      ],
+      [
+        "CAIR",
+        "HKISI",
+        "Hong Kong Institute of Science and Innovation"
+      ],
+      [
+        "University of Adelaide"
+      ]
+    ]
+  }
+}

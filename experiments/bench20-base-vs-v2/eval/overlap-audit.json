@@ -1,0 +1,213 @@
+{
+  "training_rows": 305,
+  "sha256": "af4c81822ad28861983576e09c89b6c7445e5943f996b3da0dd7d57cc9cd1d39",
+  "training_jsonl_sha256": "f2ab95f5a7992a314d7b50d16eda5d8a590b7110a5b8879add608014ac424940",
+  "eligible": 153,
+  "normalization": "NFKD, casefold, keep alphanumeric",
+  "hash_overlap": 0,
+  "title_overlap": 0,
+  "unique_hashes": 20,
+  "unique_titles": 20,
+  "benchmark": [
+    {
+      "key": "mobilenet",
+      "normalized": "mobilenetv2invertedresidualsandlinearbottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 1091942
+    },
+    {
+      "key": "subword",
+      "normalized": "neuralmachinetranslationofrarewordswithsubwordunits",
+      "pdf_sha256": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 332371
+    },
+    {
+      "key": "fpn",
+      "normalized": "featurepyramidnetworksforobjectdetection",
+      "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 9,
+      "bytes": 528997
+    },
+    {
+      "key": "maskrcnn",
+      "normalized": "maskrcnn",
+      "pdf_sha256": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 9,
+      "bytes": 1959595
+    },
+    {
+      "key": "paper280",
+      "normalized": "deepcorrelatedpromptingforvisualrecognitionwithmissingmodalities",
+      "pdf_sha256": "7d43eec25b971e1cd4f89eecdcb354ac20365eac233b7644bebcd971509f6fe8",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 21,
+      "bytes": 784749
+    },
+    {
+      "key": "paper213",
+      "normalized": "mirageevaluatingandexplaininginductivereasoningprocessinlanguagemodels",
+      "pdf_sha256": "bd25703a9e3e846f3b549fb5a390f42aed120fb5f2f11980f47a8ad37c9acea5",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 26,
+      "bytes": 635715
+    },
+    {
+      "key": "paper211",
+      "normalized": "graphdomainadaptationwithdualbranchencoderandtwolevelalignmentforwholeslideimagebasedsurvivalprediction",
+      "pdf_sha256": "df6c23f3ec8d77fe5f0c2fbf8a397eb1b212e8d522840ea072ab8dc2c91419fd",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 4753143
+    },
+    {
+      "key": "paper194",
+      "normalized": "fedcscoresetselectionforfederatedlearning",
+      "pdf_sha256": "6a7ab738189610427712dd044010b357de8be2e16d732f8b40373d4cac61e7c0",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 10,
+      "bytes": 8205936
+    },
+    {
+      "key": "paper458",
+      "normalized": "periodicmaterialsgenerationusingtextguidedjointdiffusionmodel",
+      "pdf_sha256": "52843b7293ce275f45a258674ba8de638af204519e04ce16aec4ecd4aef8b523",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 31,
+      "bytes": 3475264
+    },
+    {
+      "key": "paper107",
+      "normalized": "superpositionyieldsrobustneuralscaling",
+      "pdf_sha256": "96722800d31917705ca6ba1fc35b9695fa980c71ab32b551a181289971aec951",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 37,
+      "bytes": 2528877
+    },
+    {
+      "key": "paper246",
+      "normalized": "excpextremellmcheckpointcompressionviaweightmomentumjointshrinking",
+      "pdf_sha256": "085e0b10460018ee36f1f494e8e8d83e03a6a879f07eef601b3c7e8ddc68956f",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 14,
+      "bytes": 1589724
+    },
+    {
+      "key": "paper370",
+      "normalized": "topocellgengeneratinghistopathologycelltopologywithadiffusionmodel",
+      "pdf_sha256": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 3297760
+    },
+    {
+      "key": "paper314",
+      "normalized": "temporalgraphbenchmarkformachinelearningontemporalgraphs",
+      "pdf_sha256": "0db6678701b4c64dc97e464708f46c4190df5202c2aa0d85b2814d109d2cf039",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 18,
+      "bytes": 534957
+    },
+    {
+      "key": "paper297",
+      "normalized": "depthpromptingforsensoragnosticdepthestimation",
+      "pdf_sha256": "95627ff2fa7d64cd3ab6c09f92aa60fac9e2ba14a02ec927deec266cf0dc039a",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 2655089
+    },
+    {
+      "key": "paper333",
+      "normalized": "rewarddimensionreductionforscalablemultiobjectivereinforcementlearning",
+      "pdf_sha256": "5859bdcc81baf32380cadf073e1a334306616b1b839654a6c3ffd0cfc793b948",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 19,
+      "bytes": 594332
+    },
+    {
+      "key": "paper235",
+      "normalized": "latinoprolatentconsistencyinversesolverwithpromptoptimization",
+      "pdf_sha256": "df3245ac4279508fa6bfec17dfcb56b2018cd41867a8023a45435a1dde260207",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 3820892
+    },
+    {
+      "key": "paper112",
+      "normalized": "learningstochasticdynamicsfromsnapshotsthroughregularizedunbalancedoptimaltransport",
+      "pdf_sha256": "a443561bdc050890f40c7a993dd656fec2d8acbd8af2330af258787192f74002",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 32,
+      "bytes": 15775395
+    },
+    {
+      "key": "paper436",
+      "normalized": "pursuingoverallwelfareinfederatedlearningthroughsequentialdecisionmaking",
+      "pdf_sha256": "497691a4d2a2328005a8fcb7290857165e090aba9ba6979447b155d9a650a95b",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 33,
+      "bytes": 1089660
+    },
+    {
+      "key": "paper396",
+      "normalized": "riemannianmultinomiallogisticsregressionforspdneuralnetworks",
+      "pdf_sha256": "ed89fdf1bb69f3e1bfa6c2c7ec73d90dc8030995da1ae391b42dd6dfcc5a0931",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 11,
+      "bytes": 1094058
+    },
+    {
+      "key": "paper466",
+      "normalized": "dcgaussianimproving3dgaussiansplattingforreflectivedashcamvideos",
+      "pdf_sha256": "db9a45499febe3fa204efe8a065c2fbc7585c5bbe564b91eb6dc7a048c247be0",
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true,
+      "pages": 23,
+      "bytes": 13290236
+    }
+  ]
+}

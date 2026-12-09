@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "mode": "normal",
+  "primary": "Explicit delivery with valid editable single slide, paired by paper",
+  "test": "two-sided exact McNemar, alpha=0.05",
+  "sensitivity": "16 non-anchor papers",
+  "secondary": "descriptive strata and paired bootstrap percentiles; paired sign test on untied visual comparisons",
+  "fidelity": "All title characters, full ordered names and all organization groups in editable text. NFKD and case-folded alphanumerics. Departments and locations excluded. Short organization names must be independent tokens.",
+  "judge": "qwen3.5:35b-a3b-q4_K_M",
+  "temperature": 0,
+  "judge_rule": "Two independent stateless calls per valid pair in reverse orders. Each dimension and overall require concordant preference across swaps, otherwise tie. Each call overall = higher sum across three dimensions.",
+  "files": {
+    "contract.json": "28d09c9e94fee3f88aeabe30dbda0934304e13fadb2254b1602a2159ccec1531",
+    "protocol.json": "920d21976da3a25516c3ae452e0ab4c75fae5f732506a62cab268b9333dac162",
+    "benchmark-20.json": "080b1900bdfb53d1afac63d71057fbe4c54de3e1a7b8effa1567260d6775d2a7",
+    "training-index.json": "af4c81822ad28861983576e09c89b6c7445e5943f996b3da0dd7d57cc9cd1d39",
+    "paper-truth.json": "fac68e33ebbbfda6b7210b828934c9dfddce801a961cb5fe918ced00eb6769b3"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "full_page_and_all_captions": true,
+  "render_dimensions": [
+    1190,
+    1684
+  ],
+  "grid_source_unchanged": true,
+  "preview_grid": false,
+  "crop_grid": false,
+  "grounded_clients": [
+    "curl",
+    "requests",
+    "urllib"
+  ],
+  "blocked_clients": [
+    "web_fetch",
+    "curl",
+    "requests",
+    "urllib"
+  ],
+  "no_ungrounded_transfers": true,
+  "cycles": [
+    2,
+    3
+  ],
+  "empty_search_limit": 2,
+  "network_audit": [
+    {
+      "url": "https://example.invalid/guess",
+      "source": "web_fetch",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://example.invalid/guess",
+      "source": "bash-literal",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://example.invalid/guess",
+      "source": "bash-literal",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://madeup.invalid/",
+      "source": "broker-admission",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://madeup.invalid/",
+      "source": "broker-admission",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-literal",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "broker-admission",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-broker",
+      "allowed": true,
+      "executed": true
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-literal",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "broker-admission",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-broker",
+      "allowed": true,
+      "executed": true
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-literal",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "broker-admission",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://example.org/",
+      "source": "bash-broker",
+      "allowed": true,
+      "executed": true
+    }
+  ]
+}
