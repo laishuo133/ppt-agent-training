@@ -1,0 +1,295 @@
+{
+  "passed": true,
+  "unexpected_errors": 0,
+  "renderer": "resvg-py 0.5.0",
+  "checks": {
+    "dark": {
+      "reply": "OUT: out/dark.png | SIZE: 1000x365 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "dark.svg",
+        "source_sha256": "60ebeb24aff6e338e7bb4dbbdc76a02fb3d48e5f5a5aac450557ce985fb88a08",
+        "format": "svg",
+        "entry": null,
+        "output": "out/dark.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          365
+        ],
+        "alpha": true,
+        "ink": "dark-on-transparent",
+        "sha256": "e158b254f834e599ab58935c8859bbb3c6adaff62456a5e36ac831f28ef92687"
+      }
+    },
+    "light": {
+      "reply": "OUT: out/light.png | SIZE: 1000x365 px | ALPHA: yes | INK: light-on-transparent\nSuggested background: dark\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "light.svg",
+        "source_sha256": "9ddab7867bf76b7f47783e50d9cc461568a29fc542d9ed28506b38a861c49568",
+        "format": "svg",
+        "entry": null,
+        "output": "out/light.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          365
+        ],
+        "alpha": true,
+        "ink": "light-on-transparent",
+        "sha256": "0384eebf220eb5793f4beefcaf7d4762f87b17eb5b7eaa197b09e35a2da90a98"
+      }
+    },
+    "png": {
+      "reply": "OUT: out/png.png | SIZE: 1000x400 px | ALPHA: no | INK: opaque-dark\nSuggested background: dark\n[exit 0]",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "mark.png",
+        "source_sha256": "a38f186a256cd7f93e8159c4242c798b2ec6701f834489b7b741d47775cf2ac1",
+        "format": "png",
+        "entry": null,
+        "output": "out/png.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          400
+        ],
+        "alpha": false,
+        "ink": "opaque-dark",
+        "sha256": "5d3905f337405a6289d219a8d087f5efeda8745fdc86275ab1cc4b63eb7ad108"
+      }
+    },
+    "jpg": {
+      "reply": "OUT: out/jpg.png | SIZE: 1000x426 px | ALPHA: no | INK: opaque-light\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "mark.jpg",
+        "source_sha256": "4a467fed74f2ba3c470ef51db73867b00b9560320b90721823de78cafb2d2c59",
+        "format": "jpeg",
+        "entry": null,
+        "output": "out/jpg.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          426
+        ],
+        "alpha": false,
+        "ink": "opaque-light",
+        "sha256": "a4acc8c1560bc80f896fd7ebb598a537e8bb972012635ccabca74b004512049c"
+      }
+    },
+    "webp": {
+      "reply": "OUT: out/webp.png | SIZE: 1000x431 px | ALPHA: no | INK: opaque-light\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "mark.webp",
+        "source_sha256": "889bc930fa9ffdf8c7535e9de66ebe73d759dc6eaa9d36302676929ab316f0ac",
+        "format": "webp",
+        "entry": null,
+        "output": "out/webp.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          431
+        ],
+        "alpha": false,
+        "ink": "opaque-light",
+        "sha256": "f61749e6d815837c6b7d5205ca8ed820247f82a0a91716cce12c734a82e83e3a"
+      }
+    },
+    "auto": {
+      "reply": "IMAGES: [\"mark.png\", \"brand/logo-color.svg\"]\nENTRY: \"brand/logo-color.svg\"\nOUT: out/auto.png | SIZE: 1000x365 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "set.zip",
+        "source_sha256": "10e6d56ed8eb980ed81ef0af0aa85e9fe1ba5dbefe2c717d0c5f1c9caa31ff5b",
+        "format": "svg",
+        "entry": "brand/logo-color.svg",
+        "output": "out/auto.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          365
+        ],
+        "alpha": true,
+        "ink": "dark-on-transparent",
+        "sha256": "e158b254f834e599ab58935c8859bbb3c6adaff62456a5e36ac831f28ef92687"
+      }
+    },
+    "manual": {
+      "reply": "IMAGES: [\"mark.png\", \"brand/logo-color.svg\"]\nENTRY: \"mark.png\"\nOUT: out/manual.png | SIZE: 1000x400 px | ALPHA: no | INK: opaque-dark\nSuggested background: dark\n[exit 0]",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "set.zip",
+        "source_sha256": "10e6d56ed8eb980ed81ef0af0aa85e9fe1ba5dbefe2c717d0c5f1c9caa31ff5b",
+        "format": "png",
+        "entry": "mark.png",
+        "output": "out/manual.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          400
+        ],
+        "alpha": false,
+        "ink": "opaque-dark",
+        "sha256": "5d3905f337405a6289d219a8d087f5efeda8745fdc86275ab1cc4b63eb7ad108"
+      }
+    },
+    "html_rejected": "fetch-asset: HTML error page is not an image\n[exit 1]",
+    "literal_denied": true,
+    "dynamic_denied": true,
+    "grounded": {
+      "reply": "OUT: out/grounded.png | SIZE: 1000x299 px | ALPHA: no | INK: opaque-light\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "https://www.python.org/static/community_logos/python-logo.png",
+        "source_sha256": "ea0e73137c1c8561e91241771e3c81e5b3e8f5ab2cbfdad1a00d8eea524815fa",
+        "format": "png",
+        "entry": null,
+        "output": "out/grounded.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          299
+        ],
+        "alpha": false,
+        "ink": "opaque-light",
+        "sha256": "e5367f23d1e57f12d218dc96e9d6c1457e3a32c71b8577e9d0a1ffe8933d8517"
+      }
+    },
+    "fixture0": {
+      "reply": "OUT: out/fixture0.png | SIZE: 1000x276 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "fixture.svg",
+        "source_sha256": "5f33886997037ad17e581b059ac71f754cb9158e677896c786a4902d088505d7",
+        "format": "svg",
+        "entry": null,
+        "output": "out/fixture0.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          276
+        ],
+        "alpha": true,
+        "ink": "dark-on-transparent",
+        "sha256": "8a9b1c02caf106dfc9977d97d30d626d1e8409e4ec47d734942fa388a07a4591"
+      }
+    },
+    "fixture1": {
+      "reply": "OUT: out/fixture1.png | SIZE: 1000x273 px | ALPHA: yes | INK: dark-on-transparent\nSuggested background: light\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "fixture.svg",
+        "source_sha256": "4f13044841d3450c51ea4200da1e0414d3dc22a61902775263e7fc3f21cdcca5",
+        "format": "svg",
+        "entry": null,
+        "output": "out/fixture1.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          273
+        ],
+        "alpha": true,
+        "ink": "dark-on-transparent",
+        "sha256": "b377610cb9533920e4d706a839caeb3a918e3b42a1c9e1f31801da5b161f5917"
+      }
+    },
+    "fixture2": {
+      "reply": "OUT: out/fixture2.png | SIZE: 1000x491 px | ALPHA: yes | INK: light-on-transparent\nSuggested background: dark\n[exit 0]",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "op": {
+        "kind": "fetch-asset",
+        "source": "fixture.svg",
+        "source_sha256": "17a1e9e8c7849598bccc1ee2bab3f21edc99f8fb19fd8904e2dff2a33126abf6",
+        "format": "svg",
+        "entry": null,
+        "output": "out/fixture2.png",
+        "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-compat/tmprmgk8kfe",
+        "size": [
+          1000,
+          491
+        ],
+        "alpha": true,
+        "ink": "light-on-transparent",
+        "sha256": "313b1d4ccd4494fde26177e072e7bd56558759382d6d3ee9a8baaf5aa83a1647"
+      }
+    }
+  },
+  "audit": [
+    {
+      "url": "https://example.invalid/a.svg",
+      "source": "bash-literal",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://example.invalid/a.svg",
+      "source": "broker-admission",
+      "allowed": false,
+      "executed": false
+    },
+    {
+      "url": "https://www.python.org/static/community_logos/python-logo.png",
+      "source": "bash-literal",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://www.python.org/static/community_logos/python-logo.png",
+      "source": "broker-admission",
+      "allowed": true,
+      "executed": false
+    },
+    {
+      "url": "https://www.python.org/static/community_logos/python-logo.png",
+      "source": "bash-broker",
+      "allowed": true,
+      "executed": true
+    }
+  ]
+}

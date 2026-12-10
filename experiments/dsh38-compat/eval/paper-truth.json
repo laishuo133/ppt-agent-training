@@ -1,0 +1,99 @@
+{
+  "mobilenet": {
+    "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+    "authors": [
+      "Mark Sandler",
+      "Andrew Howard",
+      "Menglong Zhu",
+      "Andrey Zhmoginov",
+      "Liang-Chieh Chen"
+    ],
+    "affiliations": [
+      [
+        "Google"
+      ]
+    ]
+  },
+  "subword": {
+    "title": "Neural Machine Translation of Rare Words with Subword Units",
+    "authors": [
+      "Rico Sennrich",
+      "Barry Haddow",
+      "Alexandra Birch"
+    ],
+    "affiliations": [
+      [
+        "University of Edinburgh"
+      ]
+    ]
+  },
+  "fpn": {
+    "title": "Feature Pyramid Networks for Object Detection",
+    "authors": [
+      "Tsung-Yi Lin",
+      "Piotr Dollár",
+      "Ross Girshick",
+      "Kaiming He",
+      "Bharath Hariharan",
+      "Serge Belongie"
+    ],
+    "affiliations": [
+      [
+        "Facebook AI Research",
+        "FAIR"
+      ],
+      [
+        "Cornell University"
+      ],
+      [
+        "Cornell Tech"
+      ]
+    ]
+  },
+  "maskrcnn": {
+    "title": "Mask R-CNN",
+    "authors": [
+      "Kaiming He",
+      "Georgia Gkioxari",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "affiliations": [
+      [
+        "Facebook AI Research",
+        "FAIR"
+      ]
+    ]
+  },
+  "paper370": {
+    "title": "TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model",
+    "authors": [
+      "Meilong Xu",
+      "Saumya Gupta",
+      "Xiaoling Hu",
+      "Chen Li",
+      "Shahira Abousamra",
+      "Dimitris Samaras",
+      "Prateek Prasanna",
+      "Chao Chen"
+    ],
+    "affiliations": [
+      [
+        "Stony Brook University",
+        "Stony Brook"
+      ],
+      [
+        "Massachusetts General Hospital",
+        "MGH"
+      ],
+      [
+        "Harvard Medical School",
+        "HMS"
+      ],
+      [
+        "Stanford University",
+        "Stanford"
+      ]
+    ]
+  }
+}

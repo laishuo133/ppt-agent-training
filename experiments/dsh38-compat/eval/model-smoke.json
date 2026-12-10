@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "by_model": {
+    "base": {
+      "tools": 38,
+      "parsed_calls": [
+        {
+          "id": "chatcmpl-tool-bb866d3a3c605154",
+          "type": "function",
+          "function": {
+            "name": "bash",
+            "arguments": "{\"description\": \"Print a short diagnostic string\", \"command\": \"printf ok\"}"
+          }
+        }
+      ],
+      "prompt_tokens_6": 3080,
+      "prompt_tokens_38": 9077,
+      "delta": 5997,
+      "finish": "tool_calls",
+      "request_id": "chatcmpl-bd8e15eaffbd626d"
+    },
+    "v2-step78": {
+      "tools": 38,
+      "parsed_calls": [
+        {
+          "id": "chatcmpl-tool-966b843eacd0076e",
+          "type": "function",
+          "function": {
+            "name": "bash",
+            "arguments": "{\"description\": \"Print a short diagnostic string\", \"command\": \"printf ok\"}"
+          }
+        }
+      ],
+      "prompt_tokens_6": 3080,
+      "prompt_tokens_38": 9077,
+      "delta": 5997,
+      "finish": "tool_calls",
+      "request_id": "chatcmpl-afd9f1ce51e72efa"
+    }
+  }
+}

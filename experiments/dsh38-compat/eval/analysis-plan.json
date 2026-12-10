@@ -1,0 +1,11 @@
+{
+  "files": {
+    "schema-source.json": "3a14c2ef96e3f462c643d2b251d1bc482f6cb1bb57d0a3e6064e48c81325b980",
+    "contract-38tools.json": "ae74868b06168691e8897e3914e3fb4644f3a1116a7ae221cb25c28143989554",
+    "protocol.json": "97af72d0e71226bd166ad22ca4637bedf109683f6c454282009d6f672d1e6438",
+    "paper-truth.json": "9683e96248faaf44344daed1e8ace078a1f45f9bbde12adeebab4efc84165d61"
+  },
+  "primary": "valid PPTX + explicit final cover.pptx handoff",
+  "extra": "Count every requested non-core call, including invalid calls, and classify its purpose separately.",
+  "baseline": "Latest available 6-tool 18-turn trial for each paper. Paired prompt cost measured separately at identical first turns."
+}

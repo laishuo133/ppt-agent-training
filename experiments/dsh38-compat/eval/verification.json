@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "grid_leaks": 0,
+    "ungrounded_url_executions": 0,
+    "verified_raster_sources": 8,
+    "raster_images": 8,
+    "api_errors": 0,
+    "schema_count_verified": 10,
+    "trials": 10,
+    "replays": 8,
+    "matched_papers": 5,
+    "training_overlap": 0,
+    "tools_per_trial": 38
+  },
+  "embedded_raster_source": {
+    "mobilenet/Base/ppt/media/image.png": "work/assets/fig3_inverted_residual.png",
+    "mobilenet/V2/ppt/media/image.png": "work/assets/fig3_inverted_residual.png",
+    "subword/Base/ppt/media/image.png": "work/assets/fig1_bpe.png",
+    "fpn/Base/ppt/media/image.png": "work/assets/fig1_fpn.png",
+    "fpn/V2/ppt/media/image.png": "work/assets/fig1.png",
+    "maskrcnn/V2/ppt/media/image.png": "work/assets/cvf_raw.png",
+    "maskrcnn/V2/ppt/media/image2.png": "work/assets/fig1.png",
+    "paper370/V2/ppt/media/image.png": "work/assets/fig1.png"
+  }
+}
