@@ -1,0 +1,100 @@
+{
+  "image_reads": 47,
+  "grid_observations": 12,
+  "clean_preview_reads": 8,
+  "grid_leaks": 0,
+  "ppt_raster_media_checked": 11,
+  "trials": {
+    "mobilenet": {
+      "Base": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "V2": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      }
+    },
+    "subword": {
+      "Base": {
+        "image_reads": 5,
+        "grid_observations": 1,
+        "clean_preview_reads": 0,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "V2": {
+        "image_reads": 5,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      }
+    },
+    "fpn": {
+      "Base": {
+        "image_reads": 4,
+        "grid_observations": 0,
+        "clean_preview_reads": 0,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "V2": {
+        "image_reads": 7,
+        "grid_observations": 1,
+        "clean_preview_reads": 2,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      }
+    },
+    "maskrcnn": {
+      "Base": {
+        "image_reads": 5,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 2,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "V2": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      }
+    },
+    "paper370": {
+      "Base": {
+        "image_reads": 6,
+        "grid_observations": 2,
+        "clean_preview_reads": 0,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "V2": {
+        "image_reads": 6,
+        "grid_observations": 3,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      }
+    }
+  },
+  "independent_pixel_matches": 10
+}

@@ -1,0 +1,14 @@
+{
+  "job": "8191",
+  "node": "gpu1",
+  "job_released": true,
+  "tunnel_closed": true,
+  "port": 18988,
+  "active_slurm_jobs": [],
+  "local_listener_18988": false,
+  "verified_by": [
+    "squeue -u lss",
+    "lsof -iTCP:18988 -sTCP:LISTEN"
+  ],
+  "accounting_available": false
+}

@@ -1,0 +1,83 @@
+{
+  "stage1": {
+    "grid_leaks": 0,
+    "ungrounded_url_executions": 0,
+    "verified_raster_sources": 11,
+    "raster_images": 11,
+    "api_errors": 0,
+    "schema_count_verified": 10,
+    "trials": 10,
+    "replays": 10,
+    "recovered_transport_errors": 2,
+    "matched_papers": 5,
+    "training_overlap": 0,
+    "tools_per_trial": 38
+  },
+  "stage2": {
+    "base-deck-dsh38": {
+      "complete": 0,
+      "delivered": 0,
+      "faithful": 2,
+      "overview_reviewed": 0,
+      "pages": 6,
+      "editable": 6,
+      "reviewed": 3,
+      "avg_turns": 35.333333333333336,
+      "peak_context": 65536,
+      "issues_per_page": 0.16666666666666666,
+      "validated": 2,
+      "crops": 23,
+      "crops_confirmed": 23,
+      "overview_requested": 0,
+      "review_loop": 0,
+      "url_violations_executed": 0,
+      "transport_errors": 0,
+      "extra_calls": {
+        "todo_write": 3,
+        "write": 2,
+        "read": 6
+      },
+      "prompt_peak": 65195,
+      "media_checked": 5,
+      "grid_leaks": 0,
+      "full_index_delivery_review": 0,
+      "geometry": {
+        "text_overflow": 1
+      }
+    },
+    "v2-step78-deck-dsh38": {
+      "complete": 3,
+      "delivered": 2,
+      "faithful": 3,
+      "overview_reviewed": 2,
+      "pages": 18,
+      "editable": 18,
+      "reviewed": 14,
+      "avg_turns": 39.666666666666664,
+      "peak_context": 62739,
+      "issues_per_page": 0,
+      "validated": 3,
+      "crops": 19,
+      "crops_confirmed": 19,
+      "overview_requested": 3,
+      "review_loop": 1,
+      "url_violations_executed": 0,
+      "transport_errors": 1,
+      "extra_calls": {
+        "load_workspace_dependencies": 2,
+        "present": 2,
+        "read": 5
+      },
+      "prompt_peak": 62233,
+      "media_checked": 14,
+      "grid_leaks": 0,
+      "full_index_delivery_review": 0,
+      "geometry": {}
+    }
+  },
+  "matched_page_replays": 24,
+  "stage2_decks_validated": 5,
+  "stage2_raster_sources": 19,
+  "stage2_grid_leaks": 0,
+  "stage2_ungrounded_executions": 0
+}

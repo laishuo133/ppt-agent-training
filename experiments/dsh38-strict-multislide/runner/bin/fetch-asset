@@ -1,0 +1,162 @@
+#!/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-strict-multislide/runner/.task-python/bin/python3 -I
+"""Convert a local or task-broker-authorized logo to PNG."""
+import argparse
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+import re
+import sys
+import tempfile
+import urllib.request
+from urllib.parse import quote, urlsplit
+from xml.etree import ElementTree
+from zipfile import ZipFile, is_zipfile
+from PIL import Image, ImageOps, ImageChops, ImageStat
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'lib'))
+import resvg_py
+
+LIMIT = 48 << 20
+Image.MAX_IMAGE_PIXELS = 40_000_000
+
+def load(source):
+    if urlsplit(source).scheme in ('http','https'):
+        broker = os.environ.get('TASK_WEB_BROKER')
+        if not broker:
+            raise ValueError('URL input requires a grounded task network context')
+        request = broker + '?url=' + quote(source, safe='')
+        with urllib.request.urlopen(request, timeout=45) as response:
+            if response.headers.get_content_type() == 'text/html':
+                raise ValueError('HTML response is not an image')
+            data = response.read(LIMIT+1)
+    else:
+        with open(source,'rb') as f:
+            data = f.read(LIMIT+1)
+    if not data or len(data)>LIMIT:
+        raise ValueError('Empty or oversized file')
+    return data
+
+def decode(data, width):
+    head = data[:4096].lstrip(b'\xef\xbb\xbf \t\r\n').lower()
+    if re.match(b'<(?:!doctype +html|html|head|body)\\b',head):
+        raise ValueError('HTML error page is not an image')
+    if head.startswith(b'<'):
+        if b'<!entity' in data.lower():
+            raise ValueError('Unsupported XML entity')
+        root = ElementTree.fromstring(data)
+        if root.tag.split('}')[-1].lower()!='svg':
+            raise ValueError('Expected an SVG image')
+        for node in root.iter():
+            if node.tag.split('}')[-1] not in ('image','use','feImage'):continue
+            for attr,ref in node.attrib.items():
+                if attr.split('}')[-1]=='href' and not ref.strip().startswith(('#','data:')):
+                    raise ValueError('SVG references an external resource')
+        view = re.split(r'[,\s]+',root.get('viewBox','').strip())
+        if len(view)==4:
+            ratio=float(view[3])/float(view[2])
+            if ratio<=0 or ratio>100:
+                raise ValueError('Invalid SVG aspect ratio')
+        else:
+            def dimension(k):
+                found=re.match(r'[.0-9]+',root.get(k,''))
+                return float(found[0]) if found else 1
+            ratio=dimension('height')/dimension('width') if all(root.get(k) for k in ('width','height')) else 1
+        scale=min(max(1600,width*2),int((32_000_000/max(ratio,0.01))**0.5))
+        data=resvg_py.svg_to_bytes(svg_string=data.decode('utf-8-sig'),width=scale,font_family='Arial',sans_serif_family='Arial')
+        kind='svg'
+    else:
+        kind=None
+    with Image.open(io.BytesIO(data)) as im:
+        if im.width*im.height>Image.MAX_IMAGE_PIXELS:
+            raise ValueError('Excessive raster dimensions')
+        im.load()
+        return ImageOps.exif_transpose(im).convert('RGBA'),kind or im.format.lower()
+
+def select(data, args):
+    if not is_zipfile(io.BytesIO(data)):
+        if args.entry:raise ValueError('--entry requires ZIP')
+        return (*decode(data,args.width),None)
+    with ZipFile(io.BytesIO(data)) as archive:
+        files=[f for f in archive.infolist() if not f.is_dir() and not f.filename.startswith('__MACOSX/') and Path(f.filename).suffix.lower() in ('.svg','.webp','.png','.jpg','.jpeg','.gif','.tiff','.bmp')]
+        if len(files)>250 or sum(f.file_size for f in files)>128<<20:
+            raise ValueError('Excessive archive size')
+        print('IMAGES:',json.dumps([f.filename for f in files],ensure_ascii=False))
+        choices=[]
+        for f in files:
+            if args.entry and f.filename!=args.entry:continue
+            if not 0<f.file_size<=LIMIT:continue
+            name=Path(f.filename).name.lower()
+            vector=name.endswith('.svg')
+            area=0
+            if not vector:
+                try:
+                    with archive.open(f) as stream,Image.open(stream) as im:
+                        area=im.width*im.height
+                except (OSError,ValueError):continue
+            score=(int('logo' in name)+int('color' in name or 'colour' in name), vector, area)
+            choices.append((score,f))
+        for _,f in sorted(choices,key=lambda x:x[0],reverse=True):
+            try:
+                im,kind=decode(archive.read(f),args.width)
+                if not im.getchannel('A').getbbox():continue
+            except Exception:
+                if args.entry:raise
+                continue
+            print('ENTRY:',json.dumps(f.filename,ensure_ascii=False))
+            return im,kind,f.filename
+    raise ValueError('No usable image entry in archive')
+
+def normalize(im,width):
+    alpha=im.getchannel('A')
+    box=alpha.getbbox()
+    if not box:raise ValueError('Fully transparent image')
+    if alpha.getextrema()[0]==255:
+        diff=ImageChops.difference(im.convert('RGB'),Image.new('RGB',im.size,'white'))
+        ink=diff.getbbox()
+        if ink and all((ink[0],ink[1],im.width-ink[2],im.height-ink[3])):
+            box=ink
+    im=im.crop(box)
+    height=max(1,round(im.height*width/im.width))
+    if height*width>Image.MAX_IMAGE_PIXELS or height>30000:raise ValueError('Excessive output dimensions')
+    im=im.resize((width,height),Image.Resampling.LANCZOS)
+    alpha=im.getchannel('A')
+    transparent=alpha.getextrema()[0]<255
+    gray=im.convert('L')
+    if transparent:
+        level=ImageStat.Stat(gray,mask=alpha).mean[0]
+        ink='dark-on-transparent' if level<155 else 'light-on-transparent'
+    else:
+        edges=[gray.crop(box) for box in [(0,0,width,1),(0,height-1,width,height),(0,0,1,height),(width-1,0,width,height)]]
+        ink='opaque-light' if sum(ImageStat.Stat(row).mean[0] for row in edges)/4>=155 else 'opaque-dark'
+    return im,transparent,ink
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source')
+    parser.add_argument('--out',type=Path,required=True)
+    parser.add_argument('--width',type=int,default=1000)
+    parser.add_argument('--entry')
+    args=parser.parse_args()
+    if not 1<=args.width<=8192 or args.out.suffix.lower()!='.png':
+        parser.error('Choose a PNG output and a width from 1 to 8192')
+    data=load(args.source)
+    image,kind,entry=select(data,args)
+    out,alpha,ink=normalize(image,args.width)
+    args.out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=args.out.parent,delete=False) as f:
+        tmp=Path(f.name)
+    try:
+        out.save(tmp,format='PNG')
+        with Image.open(tmp) as check:check.verify()
+        tmp.replace(args.out)
+    finally:tmp.unlink(missing_ok=True)
+    print(f"OUT: {args.out} | SIZE: {out.width}x{out.height} px | ALPHA: {'yes' if alpha else 'no'} | INK: {ink}")
+    print('Suggested background:', 'light' if ink in ('dark-on-transparent','opaque-light') else 'dark')
+    audit=dict(kind='fetch-asset',source=args.source,source_sha256=hashlib.sha256(data).hexdigest(),format=kind,entry=entry,output=str(args.out),cwd=os.getcwd(),size=out.size,alpha=alpha,ink=ink,sha256=hashlib.sha256(args.out.read_bytes()).hexdigest())
+    print('@@OBS@@'+json.dumps(audit),file=sys.stderr,flush=True)
+
+if __name__=='__main__':
+    try:main()
+    except Exception as exc:
+        sys.exit('fetch-asset: '+str(exc)[:350])

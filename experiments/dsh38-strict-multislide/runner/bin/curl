@@ -1,0 +1,9 @@
+#!/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-dsh38-strict-multislide/runner/.task-python/bin/python3
+import sys,os,json
+from urllib.parse import quote
+args=sys.argv[1:]
+for i,a in enumerate(args):
+    if a.startswith(('https://','http://')):
+        print('@@OBS@@'+json.dumps(dict(kind='curl',url=a,cwd=os.getcwd())),file=sys.stderr,flush=True)
+        args[i]=os.environ['TASK_WEB_BROKER']+'?url='+quote(a,safe='')
+os.execv('/usr/bin/curl',['curl',*args])

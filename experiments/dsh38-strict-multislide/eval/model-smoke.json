@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "by_model": {
+    "base": {
+      "tools": 38,
+      "parsed_calls": [
+        {
+          "id": "chatcmpl-tool-968b09e096a60f9b",
+          "type": "function",
+          "function": {
+            "name": "mcp__officecli_ppt__render_slide",
+            "arguments": "{\"output_path\": \"smoke.pptx\", \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}]}"
+          }
+        }
+      ],
+      "strict_render_valid": true,
+      "prompt_tokens_6": 3218,
+      "prompt_tokens_38": 11031,
+      "delta": 7813,
+      "finish": "tool_calls",
+      "request_id": "chatcmpl-a0de895467800fac"
+    },
+    "v2-step78": {
+      "tools": 38,
+      "parsed_calls": [
+        {
+          "id": "chatcmpl-tool-a6f2d09ba35360a6",
+          "type": "function",
+          "function": {
+            "name": "mcp__officecli_ppt__render_slide",
+            "arguments": "{\"output_path\": \"smoke.pptx\", \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}]}"
+          }
+        }
+      ],
+      "strict_render_valid": true,
+      "prompt_tokens_6": 3218,
+      "prompt_tokens_38": 11031,
+      "delta": 7813,
+      "finish": "tool_calls",
+      "request_id": "chatcmpl-a54737a0398f16a1"
+    }
+  }
+}

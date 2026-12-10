@@ -3,17 +3,18 @@
 [![Backbone](https://img.shields.io/badge/Model-Qwen3.8--27B_NF4_QLoRA-4338CA.svg)](experiments/pure-pdf-v2/runner/run.sh)
 [![Framework](https://img.shields.io/badge/Trainer-ms--swift_4.6.1_DDP-1B365D.svg)](experiments/pure-pdf-v2/run-nf4-lr3e5/args.json)
 [![Hardware](https://img.shields.io/badge/Compute-2×NVIDIA_A40_96GB-0F766E.svg)](experiments/pure-pdf-v2/gpu-nf4-lr3e5.csv)
-[![Experiments](https://img.shields.io/badge/Rounds-12_Controlled_Experiments-B45309.svg)](docs/TRAINING_REPORT.md)
+[![Experiments](https://img.shields.io/badge/Rounds-13_Controlled_Experiments-B45309.svg)](docs/TRAINING_REPORT.md)
 [![Held-Out 20](https://img.shields.io/badge/Bench20-V2_80%25_vs_Base_70%25-16A34A.svg)](experiments/bench20-base-vs-v2/eval/comparison.md)
 [![Logo Tool](https://img.shields.io/badge/Direction_3-V2_5%2F5_Valid_(4%2F4_Logos)-0F766E.svg)](experiments/bench20-logo-tool/eval/comparison.md)
 [![DSH 38-Tool](https://img.shields.io/badge/DSH_38--Tool-V2_5%2F5_Valid_(1%2F122_Non--Core)-1D4ED8.svg)](experiments/dsh38-compat/eval/comparison.md)
+[![Multi-Slide Deck](https://img.shields.io/badge/Multi--Slide_Deck-V2_3%2F3_(18_Slides)_vs_Base_0%2F3-7C3AED.svg)](experiments/dsh38-strict-multislide/eval/stage2-multislide.md)
 [![Dataset](https://img.shields.io/badge/Dataset-ppt--sft--traces_V2_(305)-16A34A.svg)](https://github.com/laishuo133/ppt-sft-traces)
 
-本仓库专门存放 **纯 PDF 端到端学术论文封面 Agent（`Qwen3.8-27B` NF4 QLoRA）** 的多轮训练配方、Slurm/vLLM 评测框架、**12 轮完整对照实验（含 20 篇零重叠留出基准、`fetch-asset` `5/5` 官方透明标复测与完整 38 工具 DSH 兼容验证）**、Loss 曲线、视觉效果对比图及逐行轨迹故障取证报告。
+本仓库专门存放 **纯 PDF 端到端学术论文封面与多页汇报 PPT Agent（`Qwen3.8-27B` NF4 QLoRA）** 的多轮训练配方、Slurm/vLLM 评测框架、**13 轮完整对照实验（含 20 篇零重叠留出基准、`fetch-asset` `5/5` 官方透明标复测、完整 38 工具严 Schema 回归与 5–6 页多页 Deck MVP）**、Loss 曲线、视觉效果对比图及逐行轨迹故障取证报告。
 
 > **配套数据集仓库**：纯 PDF 轨迹数据本体（305 条 V2 轨迹 / 549 张观察图 / 16 项自动化校验）已独立拆分至 [`laishuo133/ppt-sft-traces`](https://github.com/laishuo133/ppt-sft-traces)。
 
-[38 工具 DSH 兼容测试（V2 5/5 有效 · 0 误调）](experiments/dsh38-compat/eval/comparison.md) · [方向 3 标识工具复测（V2 5/5 有效）](experiments/bench20-logo-tool/eval/comparison.md) · [20 篇正式留出基准（V2 80% vs Base 70%）](experiments/bench20-base-vs-v2/eval/comparison.md) · [完整训练与评测复盘报告（在线图文）](docs/TRAINING_REPORT.md) · [详细复盘 Word 版](docs/训练与评测详细复盘报告.docx) · [路线 B 工具层对照](experiments/v2-tools-ablation/eval/comparison.md) · [Guard-Think 零重训对照](experiments/v2-guard-ablation/eval/comparison.md) · [V3-Think 实验档案](experiments/pure-pdf-v3-think/) · [V2 实验档案](experiments/pure-pdf-v2/) · [路线 A 对照代码](experiments/route-a-stage2/)
+[严格 38 工具回归 & 多页 MVP（V2 3/3 完整 6 页 vs Base 0/3）](experiments/dsh38-strict-multislide/eval/stage2-multislide.md) · [V4 多页错题本](experiments/dsh38-strict-multislide/eval/v4-training-findings.md) · [38 工具 DSH 兼容测试（V2 5/5 有效 · 0 误调）](experiments/dsh38-compat/eval/comparison.md) · [方向 3 标识工具复测（V2 5/5 有效）](experiments/bench20-logo-tool/eval/comparison.md) · [20 篇正式留出基准（V2 80% vs Base 70%）](experiments/bench20-base-vs-v2/eval/comparison.md) · [完整训练与评测复盘报告（在线图文）](docs/TRAINING_REPORT.md) · [详细复盘 Word 版](docs/训练与评测详细复盘报告.docx) · [路线 B 工具层对照](experiments/v2-tools-ablation/eval/comparison.md) · [Guard-Think 零重训对照](experiments/v2-guard-ablation/eval/comparison.md) · [V3-Think 实验档案](experiments/pure-pdf-v3-think/) · [V2 实验档案](experiments/pure-pdf-v2/) · [路线 A 对照代码](experiments/route-a-stage2/)
 
 ---
 
@@ -26,7 +27,7 @@
 
 ---
 
-## 二、十二轮实验与 20 篇正式留出基准全景对比
+## 二、十三轮实验与多页学术 PPT 突破全景对比
 
 | 实验轮次 | 训练集与核心配方 | Loss 与显存 | 评测设置与实测结果 | 核心科学结论 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -42,10 +43,11 @@
 | **20 篇正式留出基准**<br>(`bench20-base-vs-v2` · 零重训) | **20 篇 `0` 重叠跨会议新基准**（`4` 锚点 + `16` 新论文）<br>Route B 工具链 + 思考续推与裁图防呆（40 次试次 + 换位双盲审美） | 无需重训<br>（直接复用 V2 `step 78`） | **`V2` 交付 `16/20 (80%)` vs `Base` `14/20 (70%)`**（`+10 pp`，`p=0.5`；有效与忠实均为 `18/20`）；`V2` 均 **`11.10` 轮** vs `Base` **`14.15` 轮**（省 20.7% token）；**开放指令 `8/8 (100%)`**，**非抓标 16 篇 `15/16 (93.8%)`**；双盲审美 `11` 平、`Base 5`、`V2 1`（`p=0.22`） | **大样本精准划出能力边界**：非抓标场景 V2 已稳达 `93.8%` 且明显更快更省；核心共性瓶颈在 **「原文图 + 抓官方标识」（`1/4`）**；V2 受浅色样本分布影响风格偏保守白底速通 |
 | **方向 3 标识工具复测**<br>(`bench20-logo-tool` · Phase 1 5 篇硬骨头) | 在 Route B 上新增通用 `fetch-asset` CLI（`resvg_py` SVG/ZIP → 透明 PNG + 深浅底检测，0 预存素材），裁图提醒提前至第 3 次 | 无需重训<br>（直接复用 V2 `step 78`） | **`V2` 全部 5 篇 `5/5 (100%)` 有效**且 4 篇抓标 **`4/4` 全嵌高清官方透明标**（`fpn` 11 轮 4,063 tok 交付），均 **`5,354` tok**（较 `Base` `3/5` 有效、均 `8,537` tok **省 37% token**）；0 网格泄漏、0 未接地 URL | **彻底打穿 SVG→PNG 瓶颈**：3 篇抓标未记“交付”仅因 18 轮上限卡在最后 1–2 步（如 `paper211` 刚复查完、`paper370` 主动将 `Seattle 2027` 标纠错为 `Nashville 2025` 后刚渲染） |
 | **DSH 38 工具兼容测试**<br>(`dsh38-compat` · 24 轮 · 作业 `8190`) | 5 篇代表论文 × 全量 38 项真实 DSH 工具定义（保留 `pdf-inspect` + `fetch-asset`，24 轮 / 48 调用） | 无需重训<br>（直接复用 V2 `step 78`） | **`V2` 有效 `5/5`、忠实 `4/5`、显式交付 `1/5`**（`fpn` 23 轮深色双栏成稿）vs `Base` 有效 `3/5`、忠实 `2/5`、交付 `0/5`；非核心 32 工具调用 V2 仅 **`1/122`**、Base `5/122`（偏离任务均为 `0`）；Prompt 增量 `+5,997` tok（最高单轮 `33,460`，`0` 超限）；**渲染/修改报错 Base `23/30`、V2 `26/42`** | **32 个额外 DSH 工具几乎零干扰；交付下降 100% 归因于原始 DSH 的 `render_slide`/`patch_commands` 参数 Schema 过于宽松**（10/10 首渲过外层校验但全被 OfficeCLI 拒收），修复 MCP 严格 Schema 是上线与多页前置必做项 |
+| **严格 38 工具回归 & 多页 Deck MVP**<br>(`dsh38-strict-multislide` · 作业 `8191`) | 升级真实 MCP `server.py`（严格 Pydantic Schema + `slide_index` 多页支持）；Stage 1 测 5 篇单页（24 轮），Stage 2 测 3 篇 5–6 页完整学术汇报 PPT（42 轮） | 无需重训<br>（直接复用 V2 `step 78`） | **Stage 1**：`V2` 有效 **`5/5`**、忠实 **`5/5`**、交付 **`4/5`**、**首渲错 `0/5`**（Base `5/5` / `5/5` / `5/5` / 首渲错 `1/5`）；**Stage 2（5–6 页多页）**：**`V2` `3/3 (100%)` 完整建成 6 页（18 页全可编辑、0 几何告警、交付 `2/3`、峰值 `62.7K`）vs `Base` `0/3`（`mobilenet` 2 页、`fpn` 0 页、`paper370` 4 页撞爆 `65,536` 上限）**；`0` 网格泄漏、`0` 假链接、`19/19` 看页再裁 | **100% 证实严 Schema 彻底修复 38 工具单页；且零重训 V2 凭借 305 条纯 PDF SFT 效率复利在多页长程任务上全面碾压 Base（`3/3` vs `0/3`）**，并沉淀 5 项 V4 多页错题清单 |
 
 ---
 
-## 三、九条核心实证发现
+## 三、十条核心实证发现
 
 1. **早停黄金区间律**：`Qwen3.8-27B` NF4 QLoRA 在 `200–350` 条多模态轨迹规模下，最佳权重稳定落在 **`loss ≈ 0.18 – 0.25`**；压低到 `≤ 0.10` 会导致状态机僵化与过拟合，而卡在 `> 0.40`（如 V3 `0.44`）则明显欠拟合。
 2. **入口分布严格隔离律**：「预喂 `assets/`」与「纯 `paper.pdf` 端到端」混训会直接破坏自主探索能力；全面剥离 `assets/` 并通过物理溯源重构纯 PDF 数据集后，模型恢复自主扫图与高美学排版。
@@ -56,6 +58,7 @@
 7. **工具层设计实现 `1/8 → 4/8 → 6/8` 跃升（路线 B 实证）**：引入 `pdf-inspect`、整页像素坐标刻度网与 URL 接地规则后，将 4 篇双模式交付直接拉升至 **`6/8 (75.0%)`**（`28/28 = 100%` 先看页后裁图、`0` 假链接、`0` 网格泄漏）。
 8. **20 篇正式留出基准揭示大样本真实边界（`bench20` 实证）**：在 20 篇严格零重叠基准（40 次试次）上，**V2 自主交付 `16/20 (80%)` > Base `14/20 (70%)`**、平均省 `3.05` 轮与 `20.7%` token（`0` 思考截断、`0` 假链接、`0` 网格泄漏），**开放指令 `8/8 (100%)`、非抓标 16 篇达 `15/16 (93.8%)`**。同时暴露两个明确改进靶点：**① 「原文图 + 抓官方标识」是两臂共同瓶颈（均仅 `1/4`）**；**② 独立双盲审美显示 `11` 对打平、`Base 5` 胜、`V2 1` 胜（`p=0.22`）**——V2 受浅色简洁样本占多数影响偏保守白底速通，而 Base 更愿意花轮次做深色与要点卡片装饰。
 9. **完整 38 工具 DSH 零误调与宽松 Schema 诊断（`dsh38-compat` 实证）**：挂载全量 38 项真实 DSH 工具后，多出的 32 个工具对 V2 几乎零干扰（非核心调用仅 **`1/122`**、Base `5/122`，偏离任务均为 **`0`**），Prompt 增量 `+5,997` tok 且 `0` 次超限；交付率降至 Base `0/5` / V2 `1/5` 的唯一真凶是原始 DSH 对 `render_slide`/`patch_commands` 暴露了宽松 `commands: object[]` Schema，导致 **10/10 首次渲染全过外层校验却全被 OfficeCLI 拒收**（报错 Base `23/30`、V2 `26/42`；反观严格 6 工具下首渲 `9/9` 零错误）。这明确了上线与多页扩展的首要前提：必须在 OfficeCLI MCP 服务端直接对外暴露严格 JSON Schema。
+10. **严格 Schema 恢复 38 工具单页且 V2 在多页长程碾压 Base（`dsh38-strict-multislide` 实证）**：在 MCP 服务端用 Pydantic 收紧 Schema 并兼容 `slide_index` 后，**Stage 1** 下 V2 首渲错误直接清零至 **`0/5`**（5/5 有效、5/5 忠实、4/5 交付）；同一 38 工具环境直接进 **Stage 2（5–6 页学术汇报 PPT）** 后，从未见过任何多页训练样本的 **V2 实现 `3/3 (100%)` 完整 6 页成稿（18 页全可编辑、页均 `0` 几何告警、`2/3` 显式交付、峰值 `62,739` 未超限）**，而 **`Base` 仅 `0/3`**（`mobilenet` 2 页、`fpn` 0 页、`paper370` 第 40 轮 4 页撞爆 `65,536` 上限）。同时沉淀出末尾留交付轮、改后重看新版、增量接口 `set /` 与单值 `margin`、实验表数字防混及裁图去残注 5 项 V4 多页训练靶点。
 
 ---
 
@@ -75,25 +78,33 @@
 
 ![DSH 38-Tool Compat](experiments/dsh38-compat/eval/cover-comparison-dsh38.png)
 
-### 4.4 路线 B 工具层对照（4 篇双模式 `6/8`）
+### 4.4 严格 38 工具单页回归（`0/5` 首渲错误）
+
+![Stage 1 Strict 38](experiments/dsh38-strict-multislide/eval/cover-comparison-stage1-strict38.png)
+
+### 4.5 38 工具 5–6 页多页学术 PPT Deck MVP（`V2 3/3` 完整 6 页 vs `Base 0/3`）
+
+![Stage 2 Multi-Slide Deck](experiments/dsh38-strict-multislide/eval/deck-comparison-stage2.png)
+
+### 4.6 路线 B 工具层对照（4 篇双模式 `6/8`）
 
 | 正常搜索模式（`mobilenet` 8 轮 / `maskrcnn` 10 轮 / `subword` 12 轮） | 空搜索压力模式（`mobilenet` 9 轮 / `fpn` 12 轮 / `subword` 13 轮） |
 | :---: | :---: |
 | ![Route B Normal](docs/assets/v2_tools_normal.png) | ![Route B Stress](docs/assets/v2_tools_stress.png) |
 
-### 4.5 V2 护栏与原生思考零重训对照（`v2-step78-guard-think`）
+### 4.7 V2 护栏与原生思考零重训对照（`v2-step78-guard-think`）
 
 | 正常搜索模式（4 篇 × 3 条件） | 差搜索压力模式（4 篇 × 3 条件） |
 | :---: | :---: |
 | ![V2 Guard Normal](docs/assets/v2_guard_normal.png) | ![V2 Guard Stress](docs/assets/v2_guard_stress.png) |
 
-### 4.6 V3-Think 合成短思考 SFT 训练与评测对照
+### 4.8 V3-Think 合成短思考 SFT 训练与评测对照
 
 | Pure-PDF V3 训练 Loss 曲线（卡死在 `0.44`） | V3 正常模式对比（`subword` 8 轮 / `fpn` 12 轮） | V3 压力模式对比（`v3-step60` `mobilenet` 16 轮） |
 | :---: | :---: | :---: |
 | ![V3 Loss](docs/assets/v3_training_loss.png) | ![V3 Normal Eval](docs/assets/v3_eval_normal.png) | ![V3 Stress Eval](docs/assets/v3_eval_stress.png) |
 
-### 4.7 历史关键轮次对照（V1 / V2 / 路线 A）
+### 4.9 历史关键轮次对照（V1 / V2 / 路线 A）
 
 | Pure-PDF V1 训练 Loss（Job 8094） | Pure-PDF V2 训练 Loss（Job 8131） | 路线 A Stage-2 对照（Job 7859） |
 | :---: | :---: | :---: |
@@ -112,7 +123,7 @@ ppt-agent-training/
 ├── README.md
 ├── .gitignore
 ├── docs/
-│   ├── TRAINING_REPORT.md                 # 11 轮实验、20 篇零重叠基准与 fetch-asset 复测完整复盘
+│   ├── TRAINING_REPORT.md                 # 13 轮实验、20 篇零重叠基准、38 工具回归与多页 MVP 完整复盘
 │   ├── 训练与评测详细复盘报告.docx          # 完整排版 Word 版阶段复盘报告
 │   └── assets/                            # Loss 曲线与各轮视觉效果对比图（13 张）
 └── experiments/
@@ -126,9 +137,10 @@ ppt-agent-training/
     ├── v2-tools-ablation/                 # 路线 B 工具层提效对照（pdf-inspect + 刻度网 + URL 接地，6/8）
     ├── bench20-base-vs-v2/                # 20 篇零重叠正式留出基准（V2 16/20 vs Base 14/20 + 换位双盲审美）
     ├── bench20-logo-tool/                 # 方向 3 fetch-asset 标识工具复测（5 篇硬骨头 V2 5/5 有效、4/4 官方标）
-    └── dsh38-compat/                      # 完整 38 工具 DSH 兼容评测（24 轮，零误调验证与宽松 Schema 诊断）
+    ├── dsh38-compat/                      # 完整 38 工具 DSH 兼容评测（24 轮，零误调验证与宽松 Schema 诊断）
+    └── dsh38-strict-multislide/           # 严格 38 工具单页回归（0/5 首渲错）+ 5–6 页多页 MVP（V2 3/3 vs Base 0/3）
 ```
 
 ### 下一步建议路线
-1. **Step 2b · 修复 OfficeCLI MCP 严格 JSON Schema 并在 38 工具 DSH 复测**：将 `render_slide` 与 `patch_commands` 的严格建页/`path`/`parent`/`props`/单位与互斥规则直接固化到 OfficeCLI MCP 服务端定义，在全量 38 工具下复测确认交付率恢复至 `4/5–5/5`。
-2. **Step 3 · 多页学术汇报 PPT Deck（5–8 页）**：在固化严格 Schema 的同时升级 OfficeCLI MCP 支持 `slide_index` 按页操作与整套缩略图 `deck_overview.png` 视觉审稿，直接在完整 DSH 下跑通单篇 `paper.pdf` 到 5–8 页组会汇报 PPT 的端到端生成。
+1. **冻结完整 PPT 38 工具最终接口**：结合 Stage 2 暴露的细节微调 MCP（明确单值 `margin` 约束与索引页 `set /` 兼容），正式锁定不再改动。
+2. **「同格式第 1 页封面 + V4 多页」一体化轨迹构建与训练**：先在冻结好的完整 PPT 38 工具接口下制作高审美多元风格（深色/分栏/卡片/官方透明标）的第 1 页封面轨迹，再按 [V4 多页错题本](experiments/dsh38-strict-multislide/eval/v4-training-findings.md) 五大靶点无缝扩充 5–6 页完整多页轨迹，一次性合体训练兼顾 **38 工具原生兼容 + 高审美封面 + 完整多页交付** 的下一代 **V4**。
