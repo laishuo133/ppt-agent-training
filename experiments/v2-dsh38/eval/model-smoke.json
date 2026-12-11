@@ -1,0 +1,77 @@
+{
+  "strict_render_valid": true,
+  "replicas": {
+    "19051": {
+      "passed": true,
+      "by_model": {
+        "v2-dsh38": {
+          "tools": 38,
+          "parsed_calls": [
+            {
+              "id": "chatcmpl-tool-86911b11a4950bd1",
+              "type": "function",
+              "function": {
+                "name": "mcp__officecli_ppt__render_slide",
+                "arguments": "{\"output_path\": \"smoke.pptx\", \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}], \"slide_index\": 1}"
+              }
+            }
+          ],
+          "strict_render_valid": true,
+          "prompt_tokens_6": 3225,
+          "prompt_tokens_38": 11166,
+          "delta": 7941,
+          "finish": "tool_calls",
+          "request_id": "chatcmpl-a85770b06c211310"
+        }
+      }
+    },
+    "19052": {
+      "passed": true,
+      "by_model": {
+        "v2-dsh38": {
+          "tools": 38,
+          "parsed_calls": [
+            {
+              "id": "chatcmpl-tool-8db8e8083f6bf2b5",
+              "type": "function",
+              "function": {
+                "name": "mcp__officecli_ppt__render_slide",
+                "arguments": "{\"output_path\": \"smoke.pptx\", \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}], \"slide_index\": 1}"
+              }
+            }
+          ],
+          "strict_render_valid": true,
+          "prompt_tokens_6": 3225,
+          "prompt_tokens_38": 11166,
+          "delta": 7941,
+          "finish": "tool_calls",
+          "request_id": "chatcmpl-8fa0aecfec1fae79"
+        }
+      }
+    },
+    "19053": {
+      "passed": true,
+      "by_model": {
+        "v2-dsh38": {
+          "tools": 38,
+          "parsed_calls": [
+            {
+              "id": "chatcmpl-tool-ab61edfbe87af7b7",
+              "type": "function",
+              "function": {
+                "name": "mcp__officecli_ppt__render_slide",
+                "arguments": "{\"output_path\": \"smoke.pptx\", \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}], \"slide_index\": 1}"
+              }
+            }
+          ],
+          "strict_render_valid": true,
+          "prompt_tokens_6": 3225,
+          "prompt_tokens_38": 11166,
+          "delta": 7941,
+          "finish": "tool_calls",
+          "request_id": "chatcmpl-8371332f18ebf0c6"
+        }
+      }
+    }
+  }
+}

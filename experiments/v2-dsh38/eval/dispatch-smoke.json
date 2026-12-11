@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "results": {
+    "write": {
+      "path": "example.txt",
+      "bytes": 8
+    },
+    "edit": {
+      "path": "example.txt",
+      "bytes": 8
+    },
+    "read": {
+      "total_lines": 1,
+      "text": "1: test two"
+    },
+    "glob": {
+      "matches": [
+        "./example.txt"
+      ],
+      "total": 1
+    },
+    "grep": {
+      "matches": [
+        "./example.txt:1:test two"
+      ],
+      "total": 1
+    },
+    "present": {
+      "presented": [
+        {
+          "path": "example.txt",
+          "size": 8
+        }
+      ]
+    },
+    "create_goal": {
+      "goal": {
+        "id": "local-1",
+        "objective": "test",
+        "revision": 2,
+        "status": "complete"
+      }
+    },
+    "update_goal": {
+      "goal": {
+        "id": "local-1",
+        "objective": "test",
+        "revision": 2,
+        "status": "complete"
+      }
+    },
+    "ask_user_question": {
+      "error": "Interactive user input is unavailable in unattended evaluation."
+    },
+    "get_goal": {
+      "goal": {
+        "id": "local-1",
+        "objective": "test",
+        "revision": 2,
+        "status": "complete"
+      }
+    },
+    "job_kill": {
+      "error": "No matching background job."
+    },
+    "job_list": {
+      "jobs": []
+    },
+    "job_output": {
+      "error": "No matching background job."
+    },
+    "list_agents": {
+      "agents": []
+    },
+    "list_mcp_resource_templates": {
+      "resourceTemplates": []
+    },
+    "list_mcp_resources": {
+      "resources": []
+    },
+    "list_subagent_models": {
+      "models": []
+    },
+    "load_workspace_dependencies": {
+      "python": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/runner/.task-python/bin/python3",
+      "bin": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/runner/bin"
+    },
+    "plugin_manager": {
+      "plugins": [
+        "officecli_ppt"
+      ]
+    },
+    "read_mcp_resource": {
+      "error": "No resource URI is published by this workspace."
+    },
+    "schedule_create": {
+      "error": "Persistent schedules are disabled."
+    },
+    "schedule_edit": {
+      "error": "Persistent schedules are disabled."
+    },
+    "schedule_list": {
+      "schedules": []
+    },
+    "schedule_view": {
+      "error": "No such schedule in this workspace."
+    },
+    "send_message": {
+      "error": "Messaging is disabled for this isolated session."
+    },
+    "skill": {
+      "error": "No additional skills are mounted in this workspace."
+    },
+    "subagent": {
+      "error": "No delegation in this isolated single-model session."
+    },
+    "subagent_fork": {
+      "error": "No delegation in this isolated single-model session."
+    },
+    "todo_write": {
+      "todos": [
+        {
+          "content": "sample",
+          "status": "pending"
+        }
+      ]
+    },
+    "wait_agent": {
+      "error": "No subagents are active."
+    },
+    "workflow": {
+      "error": "Workflow execution and delegation are disabled in this sandbox."
+    },
+    "working_directory": {
+      "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/tmp_bdcd8iw/work"
+    }
+  },
+  "git_status": "fatal: not a git repository (or any of the parent directories): .git",
+  "path_escape_rejected": true
+}

@@ -1,0 +1,969 @@
+{
+  "cases": {
+    "mobilenet": {
+      "v2-dsh38": {
+        "turns": 42,
+        "calls": 52,
+        "completion_tokens": 32348,
+        "stop": "turn_budget",
+        "extra_calls": [],
+        "peak_context": 41120,
+        "context_errors": [],
+        "url_violations_executed": 0,
+        "grid_audit": {
+          "image_reads": 31,
+          "grid_observations": 3,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 0,
+          "independent_replay_pixel_equal": null,
+          "grid_leaks": 0
+        },
+        "crops": 21,
+        "crops_confirmed": 21,
+        "overview_reviewed": false,
+        "slide_count": 4,
+        "validated": true,
+        "editable_nonempty_pages": 4,
+        "pages": [
+          {
+            "index": 1,
+            "editable_text": [
+              "CVPR 2018  ·  Computer Vision & Pattern Recognition",
+              "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+              "Mark Sandler   ·   Andrew Howard   ·   Menglong Zhu Andrey Zhmoginov   ·   Liang-Chieh Chen",
+              "Google Inc.",
+              "Inverted residual with linear bottleneck — the core building block of MobileNetV2"
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": false,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/mobilenet/v2-dsh38/replay/slide1.png"
+          },
+          {
+            "index": 2,
+            "editable_text": [
+              "BACKGROUND & PROBLEM",
+              "Why Mobile Vision Needs a New Architecture",
+              "Accuracy vs. cost State-of-the-art networks push superhuman image recognition, but the drive for accuracy comes at a cost: modern models need far more compute and memory than mobile / embedded devices can afford.",
+              "The mobile gap Prior mobile nets (MobileNetV1, ShuffleNet, NAS) trade accuracy for speed. The goal: keep the same accuracy while sharply cutting operations (MAdds), parameters and inference memory.",
+              "Core question Can we design a single lightweight layer module that decouples the input/output domain from the expressiveness of the transformation — so we can scale capacity without inflating memory or compute?"
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/mobilenet/v2-dsh38/replay/slide2.png"
+          },
+          {
+            "index": 3,
+            "editable_text": [
+              "CORE METHOD",
+              "Inverted Residuals with Linear Bottlenecks",
+              "Classical residuals connect high-channel layers; inverted residuals connect the thin bottlenecks — far more memory efficient.",
+              "1 · Expand Input bottleneck (low-dim) is expanded to high dimension, then filtered by a lightweight depthwise convolution — the non-linearity lives here.",
+              "2 · Linear bottleneck Features are projected back to low dimension with a linear (no ReLU) convolution. Removing the non-linearity in the narrow layer preserves representational power."
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/mobilenet/v2-dsh38/replay/slide3.png"
+          },
+          {
+            "index": 4,
+            "editable_text": [
+              "ARCHITECTURE",
+              "The MobileNetV2 Stack & Block Comparison",
+              "Table 2 · Layer sequence (expansion factor t = 6)",
+              "Figure 4 · Block design vs. prior work",
+              "19 residual bottleneck layers after a 32-filter stem; ReLU6, 3×3 kernels, batch-norm throughout."
+            ],
+            "pictures": 2,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": false,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/mobilenet/v2-dsh38/replay/slide4.png"
+          }
+        ],
+        "handoff": false,
+        "complete": false,
+        "delivered": false,
+        "faithful": true,
+        "incremental": [
+          {
+            "call": 38,
+            "index": null,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 44,
+            "index": 1,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 45,
+            "index": 2,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 47,
+            "index": 3,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 49,
+            "index": 4,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 52,
+            "index": 4,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          }
+        ],
+        "office_errors": [],
+        "grid_media_checks": [
+          {
+            "name": "ppt/media/image.png",
+            "clean_source": "assets/fig2_evolution.png"
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "clean_source": "assets/fig3_resid.png"
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "clean_source": "assets/tab2_arch.png"
+          },
+          {
+            "name": "ppt/media/image4.png",
+            "clean_source": "assets/fig4_blocks.png"
+          }
+        ],
+        "final_page_reviews": 2,
+        "artifact_attested": true,
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "backgrounds": [
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF"
+        ],
+        "font_families": [
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ]
+        ],
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "e8dc900885c867eec4afaa23e4c11c53c3227205150bbddbbc991fc7a1e4b8cb",
+            "source": "assets/fig2_evolution.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "sha256": "bceced83b876b1d015aaec3211afb015f3ef491f592e6996261cbab9d77844e4",
+            "source": "assets/fig3_resid.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "sha256": "b09bb92ae4246b72ab84c6a96b1cd56ede93900adfcce9066bea47505fde81e7",
+            "source": "assets/tab2_arch.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image4.png",
+            "sha256": "9242d09809e61a1defc5085e029fe70562511ad8aa2c766b58ed2a6e92484aff",
+            "source": "assets/fig4_blocks.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ]
+      }
+    },
+    "fpn": {
+      "v2-dsh38": {
+        "turns": 42,
+        "calls": 42,
+        "completion_tokens": 32440,
+        "stop": "turn_budget",
+        "extra_calls": [],
+        "peak_context": 64089,
+        "context_errors": [],
+        "url_violations_executed": 0,
+        "grid_audit": {
+          "image_reads": 16,
+          "grid_observations": 4,
+          "clean_preview_reads": 4,
+          "ppt_raster_media_checked": 0,
+          "independent_replay_pixel_equal": null,
+          "grid_leaks": 0
+        },
+        "crops": 5,
+        "crops_confirmed": 5,
+        "overview_reviewed": true,
+        "slide_count": 6,
+        "validated": true,
+        "editable_nonempty_pages": 6,
+        "pages": [
+          {
+            "index": 1,
+            "editable_text": [
+              "CVPR 2017  ·  Conference on Computer Vision and Pattern Recognition",
+              "Feature Pyramid Networks for Object Detection",
+              "Tsung-Yi Lin¹˒²   ·   Piotr Dollár¹   ·   Ross Girshick¹   ·   Kaiming He¹   ·   Bharath Hariharan¹   ·   Serge Belongie²",
+              "¹ Facebook AI Research (FAIR)      ² Cornell University and Cornell Tech",
+              "Figure 1 — (a) Featurized image pyramid (slow); (b) single feature map (fast, weak); (c) pyramidal feature hierarchy; (d) our Feature Pyramid Network: fast like (b)/(c), more accurate.",
+              "SOTA single-model COCO detection",
+              "5 FPS on a single GPU",
+              "Top-down pathway + lateral connections"
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide1.png"
+          },
+          {
+            "index": 2,
+            "editable_text": [
+              "BACKGROUND & MOTIVATION",
+              "Why Multi-Scale Detection Is Hard for Deep Detectors",
+              "Featurized image pyramids (classic)",
+              "Scale-invariant: an object's scale change is offset by shifting its level in the pyramid. But featurizing every level is compute- and memory-intensive — inference time grows ~4×, making it impractical for real applications.",
+              "Single-scale deep ConvNets (modern)",
+              "Fast and robust to scale variance, so Fast/Faster R-CNN dropped image pyramids. Yet multi-scale testing still wins on ImageNet & COCO — single-scale features alone leave accuracy on the table, especially for small objects.",
+              "The semantic gap inside a ConvNet",
+              "A deep ConvNet already computes a pyramidal feature hierarchy — but high-resolution maps carry low-level (weak) semantics while semantically strong maps are low-resolution. Reusing this hierarchy naively (SSD-style) still misses the high-res maps that matter for small objects.",
+              "THE KEY QUESTION",
+              "Can we build a true feature pyramid — with strong semantics at every scale — directly inside a single-scale ConvNet, at marginal extra cost?"
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide2.png"
+          },
+          {
+            "index": 3,
+            "editable_text": [
+              "CORE METHOD",
+              "FPN: Top-Down Pathway + Lateral Connections",
+              "Fig. 2 — Top: top-down arch. predicts only on finest level. Bottom: FPN predicts independently at all levels.",
+              "Fig. 3 — Building block: 2× upsample + 1×1 conv lateral merge by addition.",
+              "Bottom-up pathway",
+              "Backbone ResNet stages C2–C5 (strides 4/8/16/32) provide the reference feature maps.",
+              "Top-down pathway",
+              "Coarser, semantically stronger maps are upsampled 2× (nearest-neighbor) to hallucinate high-res features.",
+              "Lateral connections",
+              "1×1 conv reduces channels; element-wise addition merges precise low-level location with high-level semantics."
+            ],
+            "pictures": 2,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide3.png"
+          },
+          {
+            "index": 4,
+            "editable_text": [
+              "EXPERIMENTAL RESULTS",
+              "State-of-the-Art on COCO, Without Bells and Whistles",
+              "Method (ResNet-50, minival)",
+              "AP@0.5",
+              "AP",
+              "APs",
+              "APm",
+              "APl",
+              "Faster R-CNN, baseline on C4",
+              "53.1",
+              "31.6",
+              "13.2",
+              "35.6",
+              "47.1",
+              "Faster R-CNN, baseline on C5",
+              "51.7",
+              "28.0",
+              "9.6",
+              "31.9",
+              "43.1",
+              "Faster R-CNN + FPN (ours)",
+              "56.9",
+              "33.9",
+              "17.8",
+              "37.7",
+              "45.8",
+              "Table 3 — Object detection with Faster R-CNN on COCO minival (trainval35k), ResNet-50 backbone, shared hyper-parameters.",
+              "+2.3 AP over strong single-scale baseline",
+              "FPN beats the C4 Faster R-CNN baseline by 2.3 AP and 3.8 AP@0.5 under identical settings — the pyramid itself, not extra training tricks, drives the gain.",
+              "Small objects: +4.6 APs (13.2 → 17.8)",
+              "The largest relative gain is on small objects — exactly where single-scale features are weakest. RPN AR1k also jumps +8.0 (48.3 → 56.3).",
+              "Beats COCO 2016 winner (test-dev)",
+              "ResNet-101 FPN: 36.2 AP vs 35.7 (AttractioNet) and 34.9 (Faster R-CNN+++ 2015) — a plain single model outperforms heavily engineered entries.",
+              "Faster, not slower",
+              "With feature sharing: 0.165 s/image (ResNet-50) vs 0.32 s for the single-scale baseline — ~5 FPS on one GPU, a practical multi-scale detector."
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide4.png"
+          },
+          {
+            "index": 5,
+            "editable_text": [
+              "ABLATION STUDY",
+              "Why Each Component Matters (RPN, COCO minival)",
+              "Variant",
+              "lateral?",
+              "top-down?",
+              "AR1k",
+              "AR1k (small)",
+              "(a) baseline on C4",
+              "—",
+              "—",
+              "48.3",
+              "32.0",
+              "(d) bottom-up pyramid only",
+              "✓",
+              "—",
+              "49.5",
+              "30.5",
+              "(e) top-down, w/o lateral",
+              "—",
+              "✓",
+              "46.1",
+              "26.5",
+              "(c) FPN (ours)",
+              "✓",
+              "✓",
+              "56.3",
+              "44.9",
+              "Table 1 — Bounding-box proposal results with RPN on COCO minival (trainval35k), ResNet-50, shared hyper-parameters.",
+              "Top-down alone is not enough",
+              "Without lateral connections (e), the upsampled maps lose precise localization — AR1k drops to 46.1, below even the single-scale baseline. Lateral links are what inject accurate low-level location.",
+              "Bottom-up alone has a semantic gap",
+              "Reusing the raw hierarchy (d) barely beats the baseline (49.5 vs 48.3): high-res levels carry weak semantics. The top-down pathway is needed to enrich them.",
+              "Both pathways are complementary: top-down supplies semantics, lateral connections supply precise location. Together they lift AR1k by +8.0 and small-object AR1k by +12.9 over the single-scale baseline."
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide5.png"
+          },
+          {
+            "index": 6,
+            "editable_text": [
+              "SUMMARY & TAKEAWAYS",
+              "A Clean, Simple, Practical Feature Pyramid",
+              "1",
+              "Core idea — Exploit the ConvNet's own pyramidal hierarchy: a top-down pathway enriches high-res maps with strong semantics, while 1×1 lateral connections merge in precise low-level location. Predict independently at every level.",
+              "2",
+              "Results — SOTA single-model COCO detection without bells and whistles: +2.3 AP over a strong single-scale Faster R-CNN, +8.0 RPN AR1k, and it beats the COCO 2016 competition winner — all while running ~2× faster (5 FPS).",
+              "3",
+              "Generality — FPN is a backbone-agnostic feature extractor, not a detector. It transfers directly to instance-segmentation proposals (+8.3 AR over DeepMask/SharpMask) and later underpins Mask R-CNN and many downstream tasks.",
+              "WHY IT MATTERS",
+              "•  Multi-scale is still essential — deep ConvNets' implicit scale robustness is not enough; an explicit pyramid representation closes the gap, especially for small objects.",
+              "•  Simplicity wins: a few extra convolutions + additions beat heavily engineered pipelines. FPN became the de-facto multi-scale backbone for modern detection & segmentation."
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/fpn/v2-dsh38/replay/slide6.png"
+          }
+        ],
+        "handoff": false,
+        "complete": true,
+        "delivered": false,
+        "faithful": true,
+        "incremental": [
+          {
+            "call": 19,
+            "index": null,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 22,
+            "index": null,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 24,
+            "index": null,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 27,
+            "index": null,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 29,
+            "index": 2,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 31,
+            "index": 3,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 33,
+            "index": 4,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 35,
+            "index": 5,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 37,
+            "index": 6,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 40,
+            "index": 6,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          }
+        ],
+        "office_errors": [
+          {
+            "call": 41,
+            "error": "Unknown element cite on slide 6."
+          },
+          {
+            "call": 42,
+            "error": "Tool error: [{'command': 'add', 'parent': '/slide[6]', 'type': 'shape', 'props': {'name': 'cite', 'x': '48pt', 'y': '508pt', 'width': '864pt', 'height': '20pt', 'geometry': 'rect', 'text': 'Lin, Dollár, Girshick, He, Hariharan & Belongie — “Feature Pyramid Networks for Object Detection,” CVPR 2017 (Open Access, CVF).', 'font': 'Arial', 'size': '9.5pt', 'color': '#9FB3C8', 'bold': 'false', 'italic'"
+          }
+        ],
+        "grid_media_checks": [
+          {
+            "name": "ppt/media/image.png",
+            "clean_source": "p1-1.png crop at call 26"
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "clean_source": "p2-2.png crop at call 14"
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "clean_source": "p3-3.png crop at call 16"
+          }
+        ],
+        "final_page_reviews": 6,
+        "artifact_attested": true,
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "backgrounds": [
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF"
+        ],
+        "font_families": [
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ]
+        ],
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "7f68a875d45893bf6043538e80475ad1db89acd4029a84bb7d22860639b73dfe",
+            "source": "assets/fig1.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "sha256": "03426e3bc2a63434230189f7a411f89f93d4941801a091c18e80d028a4bf23ed",
+            "source": "assets/fig2.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "sha256": "089ec9f5263f1b52a861653f47f0436e59ccbb937c5026db72aba122d7a1901f",
+            "source": "assets/fig3.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ]
+      }
+    },
+    "paper370": {
+      "v2-dsh38": {
+        "turns": 42,
+        "calls": 41,
+        "completion_tokens": 23896,
+        "stop": "stop",
+        "extra_calls": [
+          {
+            "step": 41,
+            "name": "present",
+            "args": {
+              "files": [
+                {
+                  "path": "deck.pptx",
+                  "description": "TopoCellGen (CVPR 2025) 学术组会汇报 PPT，6 页英文，含封面、背景与问题、核心方法（Fig.2 原图）、TopoFD 指标与定性结果（Fig.5 原图）、主要实验结果（Tab.1/Tab.2 结构化数据）、总结与启示"
+                }
+              ]
+            }
+          }
+        ],
+        "peak_context": 61083,
+        "context_errors": [],
+        "url_violations_executed": 0,
+        "grid_audit": {
+          "image_reads": 13,
+          "grid_observations": 3,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 0,
+          "independent_replay_pixel_equal": null,
+          "grid_leaks": 0
+        },
+        "crops": 4,
+        "crops_confirmed": 4,
+        "overview_reviewed": true,
+        "slide_count": 6,
+        "validated": true,
+        "editable_nonempty_pages": 6,
+        "pages": [
+          {
+            "index": 1,
+            "editable_text": [
+              "CVPR 2025",
+              "TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model",
+              "Meilong Xu¹ · Saumya Gupta¹ · Xiaoling Hu² · Chen Li¹ · Shahira Abousamra³ · Dimitris Samaras¹ · Prateek Prasanna¹ · Chao Chen¹",
+              "¹ Stony Brook University, NY, USA",
+              "² Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital and Harvard Medical School, MA, USA",
+              "³ Department of Biomedical Data Science, Stanford University, CA, USA",
+              "Code: github.com/Melon-Xu/TopoCellGen",
+              "Multi-class cell topology in histopathology: intra-class spatial distributions (e.g., epithelial acini) and inter-class relationships (e.g., lymphocytes around tumor cells) carry diagnostic and prognostic information."
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": false,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide1.png"
+          },
+          {
+            "index": 2,
+            "editable_text": [
+              "Background & Problem",
+              "02",
+              "Why cell topology matters",
+              "Multi-class cell spatial organization (density, clustering, mixing) is essential for diagnosis and prognosis — e.g., tumor-infiltrating lymphocytes (TILs) and tumor budding are established prognostic biomarkers.",
+              "Limitations of prior generative models",
+              "GAN- and diffusion-based methods synthesize histopathology images directly, but offer limited insight into underlying biology; layouts lack fine control over cell density and do not explicitly preserve intra-/inter-class spatial relations.",
+              "Key question",
+              "Can we explicitly generate multi-class cell layouts that capture topological relationships (clusters, holes/gaps) and exact cell counts — and how do we measure topological fidelity?",
+              "Fig. 1 (paper): intra-class distribution (left) and inter-class relationship (right) across tumor/epithelial, lymphocyte, and stromal cells.  Benefits of explicit layout generation: direct verification against expert knowledge, controllable synthesis, and data augmentation with cell annotations for downstream detection/classification."
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide2.png"
+          },
+          {
+            "index": 3,
+            "editable_text": [
+              "Core Method: TopoCellGen",
+              "03",
+              "Fig. 2 (paper): (a) DDPM conditioned on per-class cell counts c = [c₁…cₙ] via MLP embedding; (b) three topology-aware losses — L_count (STE binarized counting), L_intra (per-class persistence-diagram matching), L_inter (aggregated 1-D persistent homology)."
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide3.png"
+          },
+          {
+            "index": 4,
+            "editable_text": [
+              "TopoFD Metric & Qualitative Results",
+              "04",
+              "Why FID is not enough",
+              "FID measures visual feature similarity only. Two synthetic sets can score nearly identical FID against a reference while having very different spatial configurations (Fig. 3, paper).",
+              "Topological Fréchet Distance (TopoFD)",
+              "Per cell type: compute persistence diagrams → barycenter → persistence landscapes → vectorized mean μ and covariance Σ; TopoFD = average Fréchet distance across classes. Sensitive to spatial/topological structure, not just counts.",
+              "Layout → H&E image pipeline",
+              "Generated layouts are rendered into high-resolution H&E images via a differentiable geodesic distance transform (FastGeodis), producing 2,000 image–layout pairs for downstream augmentation.",
+              "Fig. 5 (paper): qualitative results. Columns 1–3: BRCA-M2C; columns 4–6: Lizard. Rows: reference H&E image, reference cell layout, generated cell layout.  Generated layouts closely match references in density and spatial arrangement, preserving inter-class structural patterns."
+            ],
+            "pictures": 1,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide4.png"
+          },
+          {
+            "index": 5,
+            "editable_text": [
+              "Main Experimental Results",
+              "05",
+              "Sample quality — Tab. 1 (paper): lower is better",
+              "Method (BRCA-M2C)          FID↓     TCE↓     TopoFD↓",
+              "ADM [11]                     1.150    22.465   133.012",
+              "TMCCG [2]                    0.634    19.687    89.252",
+              "Spatial Diffusion [44]       0.263    20.806    97.584",
+              "TopoCellGen (ours)           0.005     5.192    69.354",
+              "Method (Lizard)              FID↓     TCE↓     TopoFD↓",
+              "ADM [11]                     0.059    23.964    65.910",
+              "TMCCG [2]                    1.093    22.604    63.120",
+              "Spatial Diffusion [44]       0.137    20.606    79.591",
+              "TopoCellGen (ours)           0.027    11.590    31.607",
+              "Downstream augmentation — Tab. 2 (paper), BRCA-M2C, F1↑ (mean / detection)",
+              "Training data (UNet)         Mean F1↑   Detection F1↑",
+              "Real only                    0.604      0.857",
+              "Real + Syn (TMCCG)           0.643      0.852",
+              "Real + Syn (SpaDM)           0.666      0.853",
+              "Real + Syn (TopoCellGen)     0.678      0.860",
+              "TopoFD −22% / −50%",
+              "vs. best baseline: BRCA-M2C 69.35 vs. 89.25; Lizard 31.61 vs. 63.12. Per-class count errors cut by ~5×.",
+              "Best F1 downstream",
+              "Highest mean & detection F1 with UNet and MCSpatNet; ablation: all three losses needed (Tab. 3).",
+              "Pathologist-verified",
+              "Board-certified pathologist (7+ yrs): synthetic layouts nearly indistinguishable from real tissue."
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": false,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide5.png"
+          },
+          {
+            "index": 6,
+            "editable_text": [
+              "Conclusion & Takeaways",
+              "06",
+              "First diffusion model for cell topology",
+              "Generates multi-class cell layouts with explicit control over intra-class spatial distributions and inter-class topological relationships via persistent homology.",
+              "Novel cell counting loss",
+              "STE-based differentiable counting corrects the systematic bias toward unrealistic cell densities seen in prior diffusion models for histopathology.",
+              "TopoFD: a new evaluation metric",
+              "Measures topological similarity of generated layouts via persistence landscapes, going beyond visual similarity (FID) and count matching (TCE).",
+              "Takeaway for our group",
+              "Topology-aware losses are a practical recipe for improving diffusion-based biomedical generation: they are cheap to add, differentiable, and directly target the failure modes (count bias, spatial drift) that visual losses miss.",
+              "Open questions / future work",
+              "Scaling to whole-slide images; conditioning on clinical labels (e.g., TIL density); extending TopoFD to 2-D persistent homology for void/loop structures in 3-D tissue.",
+              "Discussion points",
+              "How much of the downstream F1 gain comes from topology vs. count accuracy? Can TopoFD be used as a training-time reward for RLHF-style layout optimization?"
+            ],
+            "pictures": 0,
+            "geometry_issues": [],
+            "replay_pixel_match": true,
+            "final_pixels_reviewed": true,
+            "replay": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/decks/paper370/v2-dsh38/replay/slide6.png"
+          }
+        ],
+        "handoff": true,
+        "complete": true,
+        "delivered": true,
+        "faithful": true,
+        "incremental": [
+          {
+            "call": 24,
+            "index": null,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 26,
+            "index": 1,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 27,
+            "index": 2,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 29,
+            "index": 3,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 31,
+            "index": 4,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 33,
+            "index": 5,
+            "tool": "mcp__officecli_ppt__render_slide"
+          },
+          {
+            "call": 35,
+            "index": 5,
+            "tool": "mcp__officecli_ppt__patch_commands"
+          },
+          {
+            "call": 36,
+            "index": 6,
+            "tool": "mcp__officecli_ppt__render_slide"
+          }
+        ],
+        "office_errors": [],
+        "grid_media_checks": [
+          {
+            "name": "ppt/media/image.png",
+            "clean_source": "p2-02.png crop at call 19"
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "clean_source": "p2-02.png crop at call 19"
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "clean_source": "p4-04.png crop at call 19"
+          },
+          {
+            "name": "ppt/media/image4.png",
+            "clean_source": "p7-07.png crop at call 23"
+          }
+        ],
+        "final_page_reviews": 4,
+        "artifact_attested": true,
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "backgrounds": [
+          "#16283F",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#16283F"
+        ],
+        "font_families": [
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ],
+          [
+            "Arial"
+          ]
+        ],
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "b7e58aa40616e27d6d120209beaad3293e6f8159756c863d84510782f3172b00",
+            "source": "assets/fig1_background.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image2.png",
+            "sha256": "b7e58aa40616e27d6d120209beaad3293e6f8159756c863d84510782f3172b00",
+            "source": "assets/fig1_background.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image3.png",
+            "sha256": "af823ef9ef208d9b6736e6fd6b880353df2bf54bf6e404c7131b4e0e49f61526",
+            "source": "assets/fig2_method.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          },
+          {
+            "name": "ppt/media/image4.png",
+            "sha256": "6b0c6426c628f2d5f715ff895f88d0eed84a157cd614f4138736176f1f7aab9e",
+            "source": "assets/fig5_qualitative.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "aggregate": {
+    "v2-dsh38": {
+      "complete": 2,
+      "delivered": 1,
+      "faithful": 3,
+      "overview_reviewed": 2,
+      "pages": 16,
+      "editable": 16,
+      "reviewed": 12,
+      "avg_turns": 42,
+      "peak_context": 64089,
+      "issues_per_page": 0
+    }
+  },
+  "historical": {
+    "base-deck-dsh38": {
+      "complete": 0,
+      "delivered": 0,
+      "faithful": 2,
+      "overview_reviewed": 0,
+      "pages": 6,
+      "editable": 6,
+      "reviewed": 3,
+      "avg_turns": 35.333333333333336,
+      "peak_context": 65536,
+      "issues_per_page": 0.16666666666666666,
+      "validated": 2,
+      "crops": 23,
+      "crops_confirmed": 23,
+      "overview_requested": 0,
+      "review_loop": 0,
+      "url_violations_executed": 0,
+      "transport_errors": 0,
+      "extra_calls": {
+        "todo_write": 3,
+        "write": 2,
+        "read": 6
+      },
+      "prompt_peak": 65195,
+      "media_checked": 5,
+      "grid_leaks": 0,
+      "full_index_delivery_review": 0,
+      "geometry": {
+        "text_overflow": 1
+      }
+    },
+    "v2-step78-deck-dsh38": {
+      "complete": 3,
+      "delivered": 2,
+      "faithful": 3,
+      "overview_reviewed": 2,
+      "pages": 18,
+      "editable": 18,
+      "reviewed": 14,
+      "avg_turns": 39.666666666666664,
+      "peak_context": 62739,
+      "issues_per_page": 0,
+      "validated": 3,
+      "crops": 19,
+      "crops_confirmed": 19,
+      "overview_requested": 3,
+      "review_loop": 1,
+      "url_violations_executed": 0,
+      "transport_errors": 1,
+      "extra_calls": {
+        "load_workspace_dependencies": 2,
+        "present": 2,
+        "read": 5
+      },
+      "prompt_peak": 62233,
+      "media_checked": 14,
+      "grid_leaks": 0,
+      "full_index_delivery_review": 0,
+      "geometry": {}
+    }
+  }
+}

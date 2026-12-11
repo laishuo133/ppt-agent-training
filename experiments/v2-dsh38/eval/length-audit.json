@@ -1,0 +1,2156 @@
+{
+  "model": "/home/lss/models/Qwen3.8-27B",
+  "template": "qwen3_8",
+  "chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "processor": "Qwen3VLProcessor",
+  "max_pixels": 921600,
+  "enable_thinking": false,
+  "rows": 305,
+  "images": 549,
+  "max": 24500,
+  "p99": 21574,
+  "p95": 19216,
+  "percentile_method": "nearest-rank",
+  "min": 14013,
+  "max_length": 24576,
+  "truncated": 0,
+  "total_tokens": 5096305,
+  "supervised_tokens": 443587,
+  "samples": [
+    {
+      "row": 1,
+      "paper": "472",
+      "tokens": 14298,
+      "images": 1,
+      "targets": 1041
+    },
+    {
+      "row": 2,
+      "paper": "106",
+      "tokens": 15558,
+      "images": 1,
+      "targets": 1471
+    },
+    {
+      "row": 3,
+      "paper": "315",
+      "tokens": 19213,
+      "images": 3,
+      "targets": 1743
+    },
+    {
+      "row": 4,
+      "paper": "020",
+      "tokens": 16242,
+      "images": 2,
+      "targets": 1734
+    },
+    {
+      "row": 5,
+      "paper": "486",
+      "tokens": 14274,
+      "images": 1,
+      "targets": 885
+    },
+    {
+      "row": 6,
+      "paper": "151",
+      "tokens": 17605,
+      "images": 1,
+      "targets": 2040
+    },
+    {
+      "row": 7,
+      "paper": "042",
+      "tokens": 16468,
+      "images": 1,
+      "targets": 1866
+    },
+    {
+      "row": 8,
+      "paper": "036",
+      "tokens": 16470,
+      "images": 1,
+      "targets": 2067
+    },
+    {
+      "row": 9,
+      "paper": "279",
+      "tokens": 14166,
+      "images": 1,
+      "targets": 876
+    },
+    {
+      "row": 10,
+      "paper": "311",
+      "tokens": 17353,
+      "images": 3,
+      "targets": 882
+    },
+    {
+      "row": 11,
+      "paper": "189",
+      "tokens": 15261,
+      "images": 1,
+      "targets": 1590
+    },
+    {
+      "row": 12,
+      "paper": "195",
+      "tokens": 14662,
+      "images": 1,
+      "targets": 928
+    },
+    {
+      "row": 13,
+      "paper": "360",
+      "tokens": 14138,
+      "images": 1,
+      "targets": 870
+    },
+    {
+      "row": 14,
+      "paper": "165",
+      "tokens": 14507,
+      "images": 1,
+      "targets": 977
+    },
+    {
+      "row": 15,
+      "paper": "413",
+      "tokens": 15642,
+      "images": 2,
+      "targets": 408
+    },
+    {
+      "row": 16,
+      "paper": "065",
+      "tokens": 17225,
+      "images": 2,
+      "targets": 1874
+    },
+    {
+      "row": 17,
+      "paper": "278",
+      "tokens": 14743,
+      "images": 1,
+      "targets": 984
+    },
+    {
+      "row": 18,
+      "paper": "124",
+      "tokens": 16695,
+      "images": 2,
+      "targets": 1776
+    },
+    {
+      "row": 19,
+      "paper": "052",
+      "tokens": 17162,
+      "images": 2,
+      "targets": 1866
+    },
+    {
+      "row": 20,
+      "paper": "006",
+      "tokens": 16845,
+      "images": 2,
+      "targets": 2113
+    },
+    {
+      "row": 21,
+      "paper": "093",
+      "tokens": 18218,
+      "images": 3,
+      "targets": 929
+    },
+    {
+      "row": 22,
+      "paper": "168",
+      "tokens": 16194,
+      "images": 1,
+      "targets": 1753
+    },
+    {
+      "row": 23,
+      "paper": "407",
+      "tokens": 14574,
+      "images": 1,
+      "targets": 1074
+    },
+    {
+      "row": 24,
+      "paper": "120",
+      "tokens": 17350,
+      "images": 2,
+      "targets": 1825
+    },
+    {
+      "row": 25,
+      "paper": "473",
+      "tokens": 16576,
+      "images": 2,
+      "targets": 1762
+    },
+    {
+      "row": 26,
+      "paper": "002",
+      "tokens": 16606,
+      "images": 2,
+      "targets": 1719
+    },
+    {
+      "row": 27,
+      "paper": "054",
+      "tokens": 15681,
+      "images": 1,
+      "targets": 1606
+    },
+    {
+      "row": 28,
+      "paper": "441",
+      "tokens": 14296,
+      "images": 1,
+      "targets": 1019
+    },
+    {
+      "row": 29,
+      "paper": "205",
+      "tokens": 19016,
+      "images": 2,
+      "targets": 1686
+    },
+    {
+      "row": 30,
+      "paper": "041",
+      "tokens": 15962,
+      "images": 1,
+      "targets": 1693
+    },
+    {
+      "row": 31,
+      "paper": "166",
+      "tokens": 18485,
+      "images": 3,
+      "targets": 1541
+    },
+    {
+      "row": 32,
+      "paper": "144",
+      "tokens": 21934,
+      "images": 2,
+      "targets": 1710
+    },
+    {
+      "row": 33,
+      "paper": "340",
+      "tokens": 16769,
+      "images": 2,
+      "targets": 1551
+    },
+    {
+      "row": 34,
+      "paper": "387",
+      "tokens": 17873,
+      "images": 3,
+      "targets": 827
+    },
+    {
+      "row": 35,
+      "paper": "078",
+      "tokens": 16583,
+      "images": 1,
+      "targets": 2067
+    },
+    {
+      "row": 36,
+      "paper": "018",
+      "tokens": 16860,
+      "images": 2,
+      "targets": 2023
+    },
+    {
+      "row": 37,
+      "paper": "012",
+      "tokens": 20171,
+      "images": 4,
+      "targets": 1981
+    },
+    {
+      "row": 38,
+      "paper": "430",
+      "tokens": 14441,
+      "images": 1,
+      "targets": 1018
+    },
+    {
+      "row": 39,
+      "paper": "092",
+      "tokens": 16287,
+      "images": 2,
+      "targets": 1481
+    },
+    {
+      "row": 40,
+      "paper": "414",
+      "tokens": 18295,
+      "images": 2,
+      "targets": 1643
+    },
+    {
+      "row": 41,
+      "paper": "038",
+      "tokens": 16095,
+      "images": 1,
+      "targets": 1745
+    },
+    {
+      "row": 42,
+      "paper": "108",
+      "tokens": 15635,
+      "images": 1,
+      "targets": 1632
+    },
+    {
+      "row": 43,
+      "paper": "386",
+      "tokens": 15487,
+      "images": 2,
+      "targets": 408
+    },
+    {
+      "row": 44,
+      "paper": "150",
+      "tokens": 16272,
+      "images": 1,
+      "targets": 1906
+    },
+    {
+      "row": 45,
+      "paper": "083",
+      "tokens": 16504,
+      "images": 2,
+      "targets": 1663
+    },
+    {
+      "row": 46,
+      "paper": "158",
+      "tokens": 19030,
+      "images": 3,
+      "targets": 1245
+    },
+    {
+      "row": 47,
+      "paper": "481",
+      "tokens": 14160,
+      "images": 1,
+      "targets": 856
+    },
+    {
+      "row": 48,
+      "paper": "148",
+      "tokens": 17420,
+      "images": 2,
+      "targets": 2161
+    },
+    {
+      "row": 49,
+      "paper": "423",
+      "tokens": 15971,
+      "images": 2,
+      "targets": 1517
+    },
+    {
+      "row": 50,
+      "paper": "299",
+      "tokens": 15762,
+      "images": 2,
+      "targets": 418
+    },
+    {
+      "row": 51,
+      "paper": "145",
+      "tokens": 15649,
+      "images": 1,
+      "targets": 1461
+    },
+    {
+      "row": 52,
+      "paper": "072",
+      "tokens": 18280,
+      "images": 3,
+      "targets": 1994
+    },
+    {
+      "row": 53,
+      "paper": "133",
+      "tokens": 20757,
+      "images": 3,
+      "targets": 2138
+    },
+    {
+      "row": 54,
+      "paper": "114",
+      "tokens": 18213,
+      "images": 3,
+      "targets": 944
+    },
+    {
+      "row": 55,
+      "paper": "050",
+      "tokens": 16190,
+      "images": 1,
+      "targets": 2041
+    },
+    {
+      "row": 56,
+      "paper": "176",
+      "tokens": 17691,
+      "images": 2,
+      "targets": 2167
+    },
+    {
+      "row": 57,
+      "paper": "027",
+      "tokens": 16970,
+      "images": 2,
+      "targets": 1661
+    },
+    {
+      "row": 58,
+      "paper": "457",
+      "tokens": 14406,
+      "images": 1,
+      "targets": 1015
+    },
+    {
+      "row": 59,
+      "paper": "076",
+      "tokens": 17763,
+      "images": 3,
+      "targets": 913
+    },
+    {
+      "row": 60,
+      "paper": "152",
+      "tokens": 15515,
+      "images": 1,
+      "targets": 1680
+    },
+    {
+      "row": 61,
+      "paper": "243",
+      "tokens": 15029,
+      "images": 1,
+      "targets": 1033
+    },
+    {
+      "row": 62,
+      "paper": "130",
+      "tokens": 16718,
+      "images": 1,
+      "targets": 1745
+    },
+    {
+      "row": 63,
+      "paper": "007",
+      "tokens": 18053,
+      "images": 2,
+      "targets": 2395
+    },
+    {
+      "row": 64,
+      "paper": "025",
+      "tokens": 17632,
+      "images": 3,
+      "targets": 891
+    },
+    {
+      "row": 65,
+      "paper": "088",
+      "tokens": 16337,
+      "images": 2,
+      "targets": 1565
+    },
+    {
+      "row": 66,
+      "paper": "206",
+      "tokens": 17417,
+      "images": 2,
+      "targets": 1642
+    },
+    {
+      "row": 67,
+      "paper": "177",
+      "tokens": 24500,
+      "images": 1,
+      "targets": 1777
+    },
+    {
+      "row": 68,
+      "paper": "160",
+      "tokens": 16240,
+      "images": 1,
+      "targets": 1779
+    },
+    {
+      "row": 69,
+      "paper": "084",
+      "tokens": 17415,
+      "images": 3,
+      "targets": 888
+    },
+    {
+      "row": 70,
+      "paper": "421",
+      "tokens": 14783,
+      "images": 1,
+      "targets": 848
+    },
+    {
+      "row": 71,
+      "paper": "169",
+      "tokens": 18595,
+      "images": 3,
+      "targets": 1536
+    },
+    {
+      "row": 72,
+      "paper": "285",
+      "tokens": 17338,
+      "images": 2,
+      "targets": 1805
+    },
+    {
+      "row": 73,
+      "paper": "031",
+      "tokens": 16350,
+      "images": 1,
+      "targets": 1982
+    },
+    {
+      "row": 74,
+      "paper": "099",
+      "tokens": 15213,
+      "images": 1,
+      "targets": 1507
+    },
+    {
+      "row": 75,
+      "paper": "033",
+      "tokens": 17283,
+      "images": 2,
+      "targets": 1765
+    },
+    {
+      "row": 76,
+      "paper": "046",
+      "tokens": 18871,
+      "images": 3,
+      "targets": 1697
+    },
+    {
+      "row": 77,
+      "paper": "179",
+      "tokens": 17652,
+      "images": 3,
+      "targets": 857
+    },
+    {
+      "row": 78,
+      "paper": "425",
+      "tokens": 17662,
+      "images": 3,
+      "targets": 916
+    },
+    {
+      "row": 79,
+      "paper": "143",
+      "tokens": 15268,
+      "images": 1,
+      "targets": 1663
+    },
+    {
+      "row": 80,
+      "paper": "008",
+      "tokens": 17029,
+      "images": 2,
+      "targets": 1958
+    },
+    {
+      "row": 81,
+      "paper": "338",
+      "tokens": 14288,
+      "images": 1,
+      "targets": 872
+    },
+    {
+      "row": 82,
+      "paper": "010",
+      "tokens": 16151,
+      "images": 2,
+      "targets": 1328
+    },
+    {
+      "row": 83,
+      "paper": "212",
+      "tokens": 17120,
+      "images": 2,
+      "targets": 1538
+    },
+    {
+      "row": 84,
+      "paper": "339",
+      "tokens": 16534,
+      "images": 2,
+      "targets": 1533
+    },
+    {
+      "row": 85,
+      "paper": "209",
+      "tokens": 16973,
+      "images": 2,
+      "targets": 1659
+    },
+    {
+      "row": 86,
+      "paper": "264",
+      "tokens": 14204,
+      "images": 1,
+      "targets": 889
+    },
+    {
+      "row": 87,
+      "paper": "069",
+      "tokens": 16845,
+      "images": 2,
+      "targets": 1734
+    },
+    {
+      "row": 88,
+      "paper": "412",
+      "tokens": 16632,
+      "images": 2,
+      "targets": 1655
+    },
+    {
+      "row": 89,
+      "paper": "218",
+      "tokens": 14719,
+      "images": 1,
+      "targets": 1053
+    },
+    {
+      "row": 90,
+      "paper": "408",
+      "tokens": 16893,
+      "images": 2,
+      "targets": 1789
+    },
+    {
+      "row": 91,
+      "paper": "167",
+      "tokens": 19333,
+      "images": 3,
+      "targets": 2126
+    },
+    {
+      "row": 92,
+      "paper": "178",
+      "tokens": 15916,
+      "images": 1,
+      "targets": 1896
+    },
+    {
+      "row": 93,
+      "paper": "032",
+      "tokens": 16421,
+      "images": 1,
+      "targets": 2002
+    },
+    {
+      "row": 94,
+      "paper": "062",
+      "tokens": 17037,
+      "images": 2,
+      "targets": 1857
+    },
+    {
+      "row": 95,
+      "paper": "075",
+      "tokens": 16976,
+      "images": 2,
+      "targets": 1821
+    },
+    {
+      "row": 96,
+      "paper": "100",
+      "tokens": 16202,
+      "images": 1,
+      "targets": 2034
+    },
+    {
+      "row": 97,
+      "paper": "286",
+      "tokens": 14812,
+      "images": 1,
+      "targets": 881
+    },
+    {
+      "row": 98,
+      "paper": "086",
+      "tokens": 15958,
+      "images": 2,
+      "targets": 1744
+    },
+    {
+      "row": 99,
+      "paper": "377",
+      "tokens": 18229,
+      "images": 3,
+      "targets": 871
+    },
+    {
+      "row": 100,
+      "paper": "128",
+      "tokens": 15555,
+      "images": 1,
+      "targets": 1563
+    },
+    {
+      "row": 101,
+      "paper": "059",
+      "tokens": 16756,
+      "images": 1,
+      "targets": 2040
+    },
+    {
+      "row": 102,
+      "paper": "460",
+      "tokens": 14513,
+      "images": 1,
+      "targets": 1131
+    },
+    {
+      "row": 103,
+      "paper": "135",
+      "tokens": 15545,
+      "images": 1,
+      "targets": 1637
+    },
+    {
+      "row": 104,
+      "paper": "448",
+      "tokens": 18513,
+      "images": 3,
+      "targets": 1676
+    },
+    {
+      "row": 105,
+      "paper": "132",
+      "tokens": 16359,
+      "images": 2,
+      "targets": 1764
+    },
+    {
+      "row": 106,
+      "paper": "184",
+      "tokens": 16923,
+      "images": 2,
+      "targets": 815
+    },
+    {
+      "row": 107,
+      "paper": "140",
+      "tokens": 15540,
+      "images": 1,
+      "targets": 1709
+    },
+    {
+      "row": 108,
+      "paper": "454",
+      "tokens": 18574,
+      "images": 3,
+      "targets": 1692
+    },
+    {
+      "row": 109,
+      "paper": "191",
+      "tokens": 15730,
+      "images": 1,
+      "targets": 1555
+    },
+    {
+      "row": 110,
+      "paper": "337",
+      "tokens": 18619,
+      "images": 3,
+      "targets": 1604
+    },
+    {
+      "row": 111,
+      "paper": "117",
+      "tokens": 15648,
+      "images": 1,
+      "targets": 1532
+    },
+    {
+      "row": 112,
+      "paper": "482",
+      "tokens": 14505,
+      "images": 1,
+      "targets": 990
+    },
+    {
+      "row": 113,
+      "paper": "037",
+      "tokens": 16954,
+      "images": 2,
+      "targets": 1533
+    },
+    {
+      "row": 114,
+      "paper": "022",
+      "tokens": 16822,
+      "images": 2,
+      "targets": 1930
+    },
+    {
+      "row": 115,
+      "paper": "104",
+      "tokens": 15828,
+      "images": 1,
+      "targets": 1517
+    },
+    {
+      "row": 116,
+      "paper": "089",
+      "tokens": 16064,
+      "images": 1,
+      "targets": 1509
+    },
+    {
+      "row": 117,
+      "paper": "127",
+      "tokens": 16085,
+      "images": 1,
+      "targets": 2032
+    },
+    {
+      "row": 118,
+      "paper": "393",
+      "tokens": 16738,
+      "images": 2,
+      "targets": 1522
+    },
+    {
+      "row": 119,
+      "paper": "253",
+      "tokens": 14248,
+      "images": 1,
+      "targets": 847
+    },
+    {
+      "row": 120,
+      "paper": "250",
+      "tokens": 16041,
+      "images": 2,
+      "targets": 440
+    },
+    {
+      "row": 121,
+      "paper": "210",
+      "tokens": 14854,
+      "images": 1,
+      "targets": 1067
+    },
+    {
+      "row": 122,
+      "paper": "434",
+      "tokens": 16669,
+      "images": 2,
+      "targets": 1737
+    },
+    {
+      "row": 123,
+      "paper": "358",
+      "tokens": 16525,
+      "images": 2,
+      "targets": 1500
+    },
+    {
+      "row": 124,
+      "paper": "149",
+      "tokens": 17472,
+      "images": 1,
+      "targets": 1975
+    },
+    {
+      "row": 125,
+      "paper": "403",
+      "tokens": 17625,
+      "images": 2,
+      "targets": 1585
+    },
+    {
+      "row": 126,
+      "paper": "433",
+      "tokens": 17489,
+      "images": 2,
+      "targets": 384
+    },
+    {
+      "row": 127,
+      "paper": "011",
+      "tokens": 21574,
+      "images": 2,
+      "targets": 2721
+    },
+    {
+      "row": 128,
+      "paper": "461",
+      "tokens": 18568,
+      "images": 2,
+      "targets": 1620
+    },
+    {
+      "row": 129,
+      "paper": "418",
+      "tokens": 16346,
+      "images": 2,
+      "targets": 1571
+    },
+    {
+      "row": 130,
+      "paper": "366",
+      "tokens": 18097,
+      "images": 3,
+      "targets": 821
+    },
+    {
+      "row": 131,
+      "paper": "090",
+      "tokens": 16996,
+      "images": 2,
+      "targets": 761
+    },
+    {
+      "row": 132,
+      "paper": "118",
+      "tokens": 14417,
+      "images": 1,
+      "targets": 892
+    },
+    {
+      "row": 133,
+      "paper": "289",
+      "tokens": 14963,
+      "images": 1,
+      "targets": 1036
+    },
+    {
+      "row": 134,
+      "paper": "208",
+      "tokens": 18818,
+      "images": 3,
+      "targets": 1673
+    },
+    {
+      "row": 135,
+      "paper": "005",
+      "tokens": 19987,
+      "images": 3,
+      "targets": 2271
+    },
+    {
+      "row": 136,
+      "paper": "070",
+      "tokens": 16887,
+      "images": 2,
+      "targets": 1812
+    },
+    {
+      "row": 137,
+      "paper": "123",
+      "tokens": 15939,
+      "images": 1,
+      "targets": 1964
+    },
+    {
+      "row": 138,
+      "paper": "199",
+      "tokens": 14013,
+      "images": 1,
+      "targets": 875
+    },
+    {
+      "row": 139,
+      "paper": "324",
+      "tokens": 14243,
+      "images": 1,
+      "targets": 875
+    },
+    {
+      "row": 140,
+      "paper": "183",
+      "tokens": 17997,
+      "images": 3,
+      "targets": 1161
+    },
+    {
+      "row": 141,
+      "paper": "399",
+      "tokens": 14632,
+      "images": 1,
+      "targets": 831
+    },
+    {
+      "row": 142,
+      "paper": "139",
+      "tokens": 16966,
+      "images": 1,
+      "targets": 2495
+    },
+    {
+      "row": 143,
+      "paper": "415",
+      "tokens": 15554,
+      "images": 2,
+      "targets": 405
+    },
+    {
+      "row": 144,
+      "paper": "058",
+      "tokens": 15815,
+      "images": 1,
+      "targets": 1689
+    },
+    {
+      "row": 145,
+      "paper": "192",
+      "tokens": 16892,
+      "images": 2,
+      "targets": 1546
+    },
+    {
+      "row": 146,
+      "paper": "116",
+      "tokens": 15723,
+      "images": 2,
+      "targets": 411
+    },
+    {
+      "row": 147,
+      "paper": "028",
+      "tokens": 18772,
+      "images": 3,
+      "targets": 1162
+    },
+    {
+      "row": 148,
+      "paper": "174",
+      "tokens": 15793,
+      "images": 1,
+      "targets": 1652
+    },
+    {
+      "row": 149,
+      "paper": "049",
+      "tokens": 16822,
+      "images": 1,
+      "targets": 2284
+    },
+    {
+      "row": 150,
+      "paper": "173",
+      "tokens": 19531,
+      "images": 3,
+      "targets": 1963
+    },
+    {
+      "row": 151,
+      "paper": "308",
+      "tokens": 14544,
+      "images": 1,
+      "targets": 1036
+    },
+    {
+      "row": 152,
+      "paper": "001",
+      "tokens": 19634,
+      "images": 3,
+      "targets": 2153
+    },
+    {
+      "row": 153,
+      "paper": "439",
+      "tokens": 14436,
+      "images": 1,
+      "targets": 1038
+    },
+    {
+      "row": 154,
+      "paper": "091",
+      "tokens": 16199,
+      "images": 2,
+      "targets": 1622
+    },
+    {
+      "row": 155,
+      "paper": "057",
+      "tokens": 17491,
+      "images": 2,
+      "targets": 1792
+    },
+    {
+      "row": 156,
+      "paper": "113",
+      "tokens": 16041,
+      "images": 1,
+      "targets": 1511
+    },
+    {
+      "row": 157,
+      "paper": "109",
+      "tokens": 16997,
+      "images": 2,
+      "targets": 1651
+    },
+    {
+      "row": 158,
+      "paper": "131",
+      "tokens": 15916,
+      "images": 1,
+      "targets": 1811
+    },
+    {
+      "row": 159,
+      "paper": "349",
+      "tokens": 14229,
+      "images": 1,
+      "targets": 910
+    },
+    {
+      "row": 160,
+      "paper": "309",
+      "tokens": 16663,
+      "images": 2,
+      "targets": 1539
+    },
+    {
+      "row": 161,
+      "paper": "030",
+      "tokens": 17375,
+      "images": 2,
+      "targets": 1819
+    },
+    {
+      "row": 162,
+      "paper": "003",
+      "tokens": 18097,
+      "images": 2,
+      "targets": 1824
+    },
+    {
+      "row": 163,
+      "paper": "186",
+      "tokens": 14282,
+      "images": 1,
+      "targets": 981
+    },
+    {
+      "row": 164,
+      "paper": "096",
+      "tokens": 16276,
+      "images": 1,
+      "targets": 1725
+    },
+    {
+      "row": 165,
+      "paper": "077",
+      "tokens": 16527,
+      "images": 2,
+      "targets": 1757
+    },
+    {
+      "row": 166,
+      "paper": "055",
+      "tokens": 17123,
+      "images": 2,
+      "targets": 1810
+    },
+    {
+      "row": 167,
+      "paper": "258",
+      "tokens": 14788,
+      "images": 1,
+      "targets": 1016
+    },
+    {
+      "row": 168,
+      "paper": "390",
+      "tokens": 14859,
+      "images": 1,
+      "targets": 1060
+    },
+    {
+      "row": 169,
+      "paper": "053",
+      "tokens": 17241,
+      "images": 2,
+      "targets": 1765
+    },
+    {
+      "row": 170,
+      "paper": "345",
+      "tokens": 14751,
+      "images": 1,
+      "targets": 968
+    },
+    {
+      "row": 171,
+      "paper": "200",
+      "tokens": 17379,
+      "images": 3,
+      "targets": 874
+    },
+    {
+      "row": 172,
+      "paper": "153",
+      "tokens": 18604,
+      "images": 2,
+      "targets": 2202
+    },
+    {
+      "row": 173,
+      "paper": "483",
+      "tokens": 14292,
+      "images": 1,
+      "targets": 900
+    },
+    {
+      "row": 174,
+      "paper": "216",
+      "tokens": 14055,
+      "images": 1,
+      "targets": 891
+    },
+    {
+      "row": 175,
+      "paper": "043",
+      "tokens": 17117,
+      "images": 2,
+      "targets": 774
+    },
+    {
+      "row": 176,
+      "paper": "029",
+      "tokens": 17892,
+      "images": 3,
+      "targets": 658
+    },
+    {
+      "row": 177,
+      "paper": "074",
+      "tokens": 17635,
+      "images": 2,
+      "targets": 1774
+    },
+    {
+      "row": 178,
+      "paper": "477",
+      "tokens": 18446,
+      "images": 3,
+      "targets": 1556
+    },
+    {
+      "row": 179,
+      "paper": "171",
+      "tokens": 18223,
+      "images": 2,
+      "targets": 2575
+    },
+    {
+      "row": 180,
+      "paper": "175",
+      "tokens": 17533,
+      "images": 2,
+      "targets": 1274
+    },
+    {
+      "row": 181,
+      "paper": "317",
+      "tokens": 16523,
+      "images": 2,
+      "targets": 1631
+    },
+    {
+      "row": 182,
+      "paper": "384",
+      "tokens": 14729,
+      "images": 1,
+      "targets": 1012
+    },
+    {
+      "row": 183,
+      "paper": "136",
+      "tokens": 19861,
+      "images": 3,
+      "targets": 2008
+    },
+    {
+      "row": 184,
+      "paper": "354",
+      "tokens": 14632,
+      "images": 1,
+      "targets": 1124
+    },
+    {
+      "row": 185,
+      "paper": "406",
+      "tokens": 14152,
+      "images": 1,
+      "targets": 1014
+    },
+    {
+      "row": 186,
+      "paper": "154",
+      "tokens": 17876,
+      "images": 2,
+      "targets": 2169
+    },
+    {
+      "row": 187,
+      "paper": "197",
+      "tokens": 17974,
+      "images": 2,
+      "targets": 1757
+    },
+    {
+      "row": 188,
+      "paper": "318",
+      "tokens": 18020,
+      "images": 3,
+      "targets": 847
+    },
+    {
+      "row": 189,
+      "paper": "182",
+      "tokens": 17778,
+      "images": 2,
+      "targets": 765
+    },
+    {
+      "row": 190,
+      "paper": "188",
+      "tokens": 16848,
+      "images": 2,
+      "targets": 734
+    },
+    {
+      "row": 191,
+      "paper": "487",
+      "tokens": 14318,
+      "images": 1,
+      "targets": 929
+    },
+    {
+      "row": 192,
+      "paper": "478",
+      "tokens": 14405,
+      "images": 1,
+      "targets": 1065
+    },
+    {
+      "row": 193,
+      "paper": "101",
+      "tokens": 17269,
+      "images": 2,
+      "targets": 797
+    },
+    {
+      "row": 194,
+      "paper": "040",
+      "tokens": 16556,
+      "images": 2,
+      "targets": 751
+    },
+    {
+      "row": 195,
+      "paper": "162",
+      "tokens": 16435,
+      "images": 1,
+      "targets": 1915
+    },
+    {
+      "row": 196,
+      "paper": "226",
+      "tokens": 19216,
+      "images": 3,
+      "targets": 1734
+    },
+    {
+      "row": 197,
+      "paper": "034",
+      "tokens": 17718,
+      "images": 2,
+      "targets": 1940
+    },
+    {
+      "row": 198,
+      "paper": "172",
+      "tokens": 18669,
+      "images": 3,
+      "targets": 1292
+    },
+    {
+      "row": 199,
+      "paper": "245",
+      "tokens": 18456,
+      "images": 3,
+      "targets": 1633
+    },
+    {
+      "row": 200,
+      "paper": "341",
+      "tokens": 14115,
+      "images": 1,
+      "targets": 1014
+    },
+    {
+      "row": 201,
+      "paper": "352",
+      "tokens": 14500,
+      "images": 1,
+      "targets": 910
+    },
+    {
+      "row": 202,
+      "paper": "082",
+      "tokens": 15826,
+      "images": 2,
+      "targets": 1638
+    },
+    {
+      "row": 203,
+      "paper": "190",
+      "tokens": 17750,
+      "images": 2,
+      "targets": 2036
+    },
+    {
+      "row": 204,
+      "paper": "073",
+      "tokens": 15692,
+      "images": 1,
+      "targets": 1538
+    },
+    {
+      "row": 205,
+      "paper": "063",
+      "tokens": 17481,
+      "images": 2,
+      "targets": 1752
+    },
+    {
+      "row": 206,
+      "paper": "488",
+      "tokens": 19017,
+      "images": 3,
+      "targets": 1563
+    },
+    {
+      "row": 207,
+      "paper": "147",
+      "tokens": 15228,
+      "images": 1,
+      "targets": 1488
+    },
+    {
+      "row": 208,
+      "paper": "121",
+      "tokens": 15899,
+      "images": 1,
+      "targets": 1547
+    },
+    {
+      "row": 209,
+      "paper": "351",
+      "tokens": 16047,
+      "images": 2,
+      "targets": 1536
+    },
+    {
+      "row": 210,
+      "paper": "009",
+      "tokens": 17324,
+      "images": 3,
+      "targets": 1784
+    },
+    {
+      "row": 211,
+      "paper": "359",
+      "tokens": 17223,
+      "images": 3,
+      "targets": 908
+    },
+    {
+      "row": 212,
+      "paper": "085",
+      "tokens": 15396,
+      "images": 1,
+      "targets": 1533
+    },
+    {
+      "row": 213,
+      "paper": "015",
+      "tokens": 17226,
+      "images": 2,
+      "targets": 2182
+    },
+    {
+      "row": 214,
+      "paper": "334",
+      "tokens": 15734,
+      "images": 2,
+      "targets": 377
+    },
+    {
+      "row": 215,
+      "paper": "326",
+      "tokens": 14618,
+      "images": 1,
+      "targets": 866
+    },
+    {
+      "row": 216,
+      "paper": "126",
+      "tokens": 16944,
+      "images": 2,
+      "targets": 758
+    },
+    {
+      "row": 217,
+      "paper": "271",
+      "tokens": 18210,
+      "images": 3,
+      "targets": 1644
+    },
+    {
+      "row": 218,
+      "paper": "079",
+      "tokens": 17682,
+      "images": 2,
+      "targets": 1112
+    },
+    {
+      "row": 219,
+      "paper": "097",
+      "tokens": 16526,
+      "images": 2,
+      "targets": 1540
+    },
+    {
+      "row": 220,
+      "paper": "081",
+      "tokens": 16359,
+      "images": 2,
+      "targets": 1775
+    },
+    {
+      "row": 221,
+      "paper": "225",
+      "tokens": 14725,
+      "images": 1,
+      "targets": 1030
+    },
+    {
+      "row": 222,
+      "paper": "103",
+      "tokens": 16440,
+      "images": 2,
+      "targets": 780
+    },
+    {
+      "row": 223,
+      "paper": "446",
+      "tokens": 14603,
+      "images": 1,
+      "targets": 942
+    },
+    {
+      "row": 224,
+      "paper": "163",
+      "tokens": 17305,
+      "images": 2,
+      "targets": 1195
+    },
+    {
+      "row": 225,
+      "paper": "432",
+      "tokens": 16663,
+      "images": 2,
+      "targets": 1631
+    },
+    {
+      "row": 226,
+      "paper": "094",
+      "tokens": 15435,
+      "images": 1,
+      "targets": 1680
+    },
+    {
+      "row": 227,
+      "paper": "304",
+      "tokens": 18159,
+      "images": 3,
+      "targets": 1624
+    },
+    {
+      "row": 228,
+      "paper": "181",
+      "tokens": 17595,
+      "images": 2,
+      "targets": 2140
+    },
+    {
+      "row": 229,
+      "paper": "047",
+      "tokens": 15981,
+      "images": 1,
+      "targets": 1720
+    },
+    {
+      "row": 230,
+      "paper": "435",
+      "tokens": 15759,
+      "images": 2,
+      "targets": 415
+    },
+    {
+      "row": 231,
+      "paper": "207",
+      "tokens": 15467,
+      "images": 2,
+      "targets": 417
+    },
+    {
+      "row": 232,
+      "paper": "019",
+      "tokens": 15864,
+      "images": 2,
+      "targets": 1154
+    },
+    {
+      "row": 233,
+      "paper": "233",
+      "tokens": 14532,
+      "images": 1,
+      "targets": 1009
+    },
+    {
+      "row": 234,
+      "paper": "098",
+      "tokens": 17148,
+      "images": 2,
+      "targets": 1800
+    },
+    {
+      "row": 235,
+      "paper": "282",
+      "tokens": 16592,
+      "images": 2,
+      "targets": 1563
+    },
+    {
+      "row": 236,
+      "paper": "102",
+      "tokens": 15935,
+      "images": 1,
+      "targets": 1600
+    },
+    {
+      "row": 237,
+      "paper": "261",
+      "tokens": 16981,
+      "images": 2,
+      "targets": 1722
+    },
+    {
+      "row": 238,
+      "paper": "071",
+      "tokens": 17177,
+      "images": 1,
+      "targets": 2203
+    },
+    {
+      "row": 239,
+      "paper": "134",
+      "tokens": 16542,
+      "images": 1,
+      "targets": 2009
+    },
+    {
+      "row": 240,
+      "paper": "138",
+      "tokens": 16742,
+      "images": 2,
+      "targets": 2176
+    },
+    {
+      "row": 241,
+      "paper": "045",
+      "tokens": 17735,
+      "images": 2,
+      "targets": 801
+    },
+    {
+      "row": 242,
+      "paper": "137",
+      "tokens": 17533,
+      "images": 2,
+      "targets": 1867
+    },
+    {
+      "row": 243,
+      "paper": "368",
+      "tokens": 15639,
+      "images": 2,
+      "targets": 422
+    },
+    {
+      "row": 244,
+      "paper": "220",
+      "tokens": 15666,
+      "images": 2,
+      "targets": 403
+    },
+    {
+      "row": 245,
+      "paper": "475",
+      "tokens": 18823,
+      "images": 3,
+      "targets": 1620
+    },
+    {
+      "row": 246,
+      "paper": "068",
+      "tokens": 17738,
+      "images": 2,
+      "targets": 1824
+    },
+    {
+      "row": 247,
+      "paper": "141",
+      "tokens": 14757,
+      "images": 1,
+      "targets": 868
+    },
+    {
+      "row": 248,
+      "paper": "026",
+      "tokens": 20774,
+      "images": 5,
+      "targets": 1475
+    },
+    {
+      "row": 249,
+      "paper": "389",
+      "tokens": 18932,
+      "images": 3,
+      "targets": 1627
+    },
+    {
+      "row": 250,
+      "paper": "087",
+      "tokens": 16592,
+      "images": 1,
+      "targets": 1812
+    },
+    {
+      "row": 251,
+      "paper": "385",
+      "tokens": 14278,
+      "images": 1,
+      "targets": 865
+    },
+    {
+      "row": 252,
+      "paper": "021",
+      "tokens": 17227,
+      "images": 2,
+      "targets": 2073
+    },
+    {
+      "row": 253,
+      "paper": "463",
+      "tokens": 17997,
+      "images": 3,
+      "targets": 884
+    },
+    {
+      "row": 254,
+      "paper": "110",
+      "tokens": 16698,
+      "images": 1,
+      "targets": 1918
+    },
+    {
+      "row": 255,
+      "paper": "332",
+      "tokens": 14429,
+      "images": 1,
+      "targets": 895
+    },
+    {
+      "row": 256,
+      "paper": "161",
+      "tokens": 17140,
+      "images": 2,
+      "targets": 769
+    },
+    {
+      "row": 257,
+      "paper": "024",
+      "tokens": 17421,
+      "images": 3,
+      "targets": 1873
+    },
+    {
+      "row": 258,
+      "paper": "039",
+      "tokens": 16324,
+      "images": 1,
+      "targets": 1743
+    },
+    {
+      "row": 259,
+      "paper": "142",
+      "tokens": 18178,
+      "images": 2,
+      "targets": 2363
+    },
+    {
+      "row": 260,
+      "paper": "303",
+      "tokens": 14504,
+      "images": 1,
+      "targets": 893
+    },
+    {
+      "row": 261,
+      "paper": "198",
+      "tokens": 17874,
+      "images": 3,
+      "targets": 847
+    },
+    {
+      "row": 262,
+      "paper": "044",
+      "tokens": 16271,
+      "images": 1,
+      "targets": 1433
+    },
+    {
+      "row": 263,
+      "paper": "320",
+      "tokens": 14501,
+      "images": 1,
+      "targets": 1085
+    },
+    {
+      "row": 264,
+      "paper": "095",
+      "tokens": 16032,
+      "images": 1,
+      "targets": 1756
+    },
+    {
+      "row": 265,
+      "paper": "420",
+      "tokens": 17355,
+      "images": 2,
+      "targets": 1779
+    },
+    {
+      "row": 266,
+      "paper": "023",
+      "tokens": 16581,
+      "images": 2,
+      "targets": 1531
+    },
+    {
+      "row": 267,
+      "paper": "180",
+      "tokens": 17656,
+      "images": 1,
+      "targets": 1851
+    },
+    {
+      "row": 268,
+      "paper": "274",
+      "tokens": 14534,
+      "images": 1,
+      "targets": 1114
+    },
+    {
+      "row": 269,
+      "paper": "295",
+      "tokens": 14354,
+      "images": 1,
+      "targets": 923
+    },
+    {
+      "row": 270,
+      "paper": "056",
+      "tokens": 16917,
+      "images": 1,
+      "targets": 2173
+    },
+    {
+      "row": 271,
+      "paper": "321",
+      "tokens": 19088,
+      "images": 3,
+      "targets": 1606
+    },
+    {
+      "row": 272,
+      "paper": "061",
+      "tokens": 18366,
+      "images": 3,
+      "targets": 1993
+    },
+    {
+      "row": 273,
+      "paper": "067",
+      "tokens": 17600,
+      "images": 2,
+      "targets": 1823
+    },
+    {
+      "row": 274,
+      "paper": "263",
+      "tokens": 15800,
+      "images": 2,
+      "targets": 397
+    },
+    {
+      "row": 275,
+      "paper": "155",
+      "tokens": 17243,
+      "images": 1,
+      "targets": 1945
+    },
+    {
+      "row": 276,
+      "paper": "119",
+      "tokens": 14162,
+      "images": 1,
+      "targets": 886
+    },
+    {
+      "row": 277,
+      "paper": "115",
+      "tokens": 16578,
+      "images": 2,
+      "targets": 1804
+    },
+    {
+      "row": 278,
+      "paper": "268",
+      "tokens": 18702,
+      "images": 3,
+      "targets": 1783
+    },
+    {
+      "row": 279,
+      "paper": "064",
+      "tokens": 17275,
+      "images": 2,
+      "targets": 1881
+    },
+    {
+      "row": 280,
+      "paper": "122",
+      "tokens": 16855,
+      "images": 2,
+      "targets": 786
+    },
+    {
+      "row": 281,
+      "paper": "004",
+      "tokens": 19666,
+      "images": 4,
+      "targets": 2419
+    },
+    {
+      "row": 282,
+      "paper": "187",
+      "tokens": 19206,
+      "images": 2,
+      "targets": 1850
+    },
+    {
+      "row": 283,
+      "paper": "409",
+      "tokens": 16693,
+      "images": 2,
+      "targets": 1636
+    },
+    {
+      "row": 284,
+      "paper": "157",
+      "tokens": 17081,
+      "images": 1,
+      "targets": 1842
+    },
+    {
+      "row": 285,
+      "paper": "376",
+      "tokens": 14408,
+      "images": 1,
+      "targets": 1075
+    },
+    {
+      "row": 286,
+      "paper": "066",
+      "tokens": 18558,
+      "images": 3,
+      "targets": 1942
+    },
+    {
+      "row": 287,
+      "paper": "146",
+      "tokens": 23997,
+      "images": 3,
+      "targets": 1248
+    },
+    {
+      "row": 288,
+      "paper": "035",
+      "tokens": 19126,
+      "images": 3,
+      "targets": 2020
+    },
+    {
+      "row": 289,
+      "paper": "014",
+      "tokens": 17198,
+      "images": 2,
+      "targets": 1916
+    },
+    {
+      "row": 290,
+      "paper": "479",
+      "tokens": 14273,
+      "images": 1,
+      "targets": 890
+    },
+    {
+      "row": 291,
+      "paper": "164",
+      "tokens": 20201,
+      "images": 3,
+      "targets": 2218
+    },
+    {
+      "row": 292,
+      "paper": "156",
+      "tokens": 14263,
+      "images": 1,
+      "targets": 916
+    },
+    {
+      "row": 293,
+      "paper": "051",
+      "tokens": 17383,
+      "images": 2,
+      "targets": 1114
+    },
+    {
+      "row": 294,
+      "paper": "016",
+      "tokens": 19066,
+      "images": 3,
+      "targets": 2257
+    },
+    {
+      "row": 295,
+      "paper": "017",
+      "tokens": 16671,
+      "images": 2,
+      "targets": 1449
+    },
+    {
+      "row": 296,
+      "paper": "382",
+      "tokens": 14352,
+      "images": 1,
+      "targets": 924
+    },
+    {
+      "row": 297,
+      "paper": "048",
+      "tokens": 17598,
+      "images": 2,
+      "targets": 1112
+    },
+    {
+      "row": 298,
+      "paper": "111",
+      "tokens": 17105,
+      "images": 2,
+      "targets": 1783
+    },
+    {
+      "row": 299,
+      "paper": "060",
+      "tokens": 16582,
+      "images": 1,
+      "targets": 2134
+    },
+    {
+      "row": 300,
+      "paper": "105",
+      "tokens": 15827,
+      "images": 1,
+      "targets": 1365
+    },
+    {
+      "row": 301,
+      "paper": "159",
+      "tokens": 17473,
+      "images": 2,
+      "targets": 391
+    },
+    {
+      "row": 302,
+      "paper": "170",
+      "tokens": 21304,
+      "images": 3,
+      "targets": 1828
+    },
+    {
+      "row": 303,
+      "paper": "185",
+      "tokens": 18360,
+      "images": 2,
+      "targets": 846
+    },
+    {
+      "row": 304,
+      "paper": "013",
+      "tokens": 17039,
+      "images": 2,
+      "targets": 2034
+    },
+    {
+      "row": 305,
+      "paper": "080",
+      "tokens": 15589,
+      "images": 1,
+      "targets": 1521
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "qwen3.5:35b-a3b-q4_K_M",
+  "positions": {
+    "right": 47,
+    "left": 21,
+    "tie": 12
+  },
+  "unique_requests": 80,
+  "reversed_pairs": 40,
+  "raw_png_sha256_checked": 80,
+  "scores_verified": true
+}

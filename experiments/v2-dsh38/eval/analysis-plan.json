@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "mode": "normal",
+  "primary": "Explicit delivery with valid editable single slide, paired by paper",
+  "test": "two-sided exact McNemar, alpha=0.05",
+  "sensitivity": "16 non-anchor papers",
+  "secondary": "descriptive strata and paired bootstrap percentiles; paired sign test on untied visual comparisons",
+  "fidelity": "All title characters, full ordered names and all organization groups in editable text. NFKD and case-folded alphanumerics. Departments and locations excluded. Short organization names must be independent tokens.",
+  "judge": "qwen3.5:35b-a3b-q4_K_M",
+  "temperature": 0,
+  "judge_rule": "Two independent stateless calls per valid pair in reverse orders. Each dimension and overall require concordant preference across swaps, otherwise tie. Each call overall = higher sum across three dimensions.",
+  "files": {
+    "protocol.json": "85cae1da39c7b21047b7973d353c3e1adac2a54ac51a71e223392993b3db08d5",
+    "deck-protocol.json": "07425bf9cf3134de950f16ee74e5b96aa0ed7484a4e29e730e35d465e8acc8f6",
+    "deck-contract.json": "1a83495e7b5db91ef5a7b1c06990812f5aca93bc06a5b2d28c0380bb3a3ee861",
+    "contract-38tools-v1.json": "37d306f3762370f340e35af6466038b039c4b8ef515747138e86da1853119146",
+    "paper-truth.json": "fac68e33ebbbfda6b7210b828934c9dfddce801a961cb5fe918ced00eb6769b3",
+    "preflight.json": "394f4421a11aa7cc4e3e0bf4bca074287d847006d62c863746ed6aac39889018",
+    "benchmark-20.json": "080b1900bdfb53d1afac63d71057fbe4c54de3e1a7b8effa1567260d6775d2a7",
+    "schema-source.json": "3a14c2ef96e3f462c643d2b251d1bc482f6cb1bb57d0a3e6064e48c81325b980"
+  },
+  "partA": "All 20, only v2-dsh38. 24 turns. No retry of completed responses. Resume only transport interruptions.",
+  "checkpoint": "Before evaluation choose the five-step mean in [0.18,0.25] closest to 0.215, later step on ties. Outside range use nearest boundary, avoid loss < 0.10. Eligible steps 20,39,40,60,78.",
+  "partB": "Three 42-turn deck trials with original prompts, V2-DSH38 only.",
+  "server_sha256": "f0b880b895840757a8e9f1a1037c3e210a063758f04deafd7df833cf8cb9d85e",
+  "created": "2026-12-11 17:03:23 +0800",
+  "training_papers": 305,
+  "oversample": false,
+  "comparison": "Archive controls from qwen38-v4-slide1. Primary pair vs v2-step78. Base and V4 comparisons secondary. Swapped visual judgments vs Base and V2 only.",
+  "arm": "v2-dsh38",
+  "baseline_sha256": {
+    "summary.json": "5e37d061ae992f2a337456d8369dc80df3051e71f2d6e5cc4826ee3dd8caef94",
+    "partB.json": "2083726cdc4b1e7750ab8b78982c72c82508f22a237b5f20510bcdf8d79594b2",
+    "partC.json": "17265f14f7767ab90e95e58b60ea9b17c339b8c47680683004847bfc8871af2b",
+    "blind-judge.json": "984e3a75241207f8492f4f3482d6d705a00a17ea28f5656ed03121c5cdc285d8",
+    "verification.json": "c3cd9e38a633d2b665c121786b6457c149cb314d9dbc6fae678207f9ad44ef9d",
+    "protocol.json": "6aa018b008ec6b19ecd9404f5bd7fc37cecd0266d8bd48dea9232eebea51fe1c",
+    "deck-protocol.json": "f2446adbac9ed0be6afc37705b81f96d7eba580f525f5e7b65d1771962c7a36e",
+    "contract-38tools-v1.json": "37d306f3762370f340e35af6466038b039c4b8ef515747138e86da1853119146"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-11 21:40:33 +0800",
+  "probe_jobs": [
+    "8225",
+    "8227"
+  ],
+  "train_jobs": [
+    "8226"
+  ],
+  "eval_jobs": [
+    {
+      "id": "8228",
+      "node": "gpu1",
+      "port": 19051,
+      "step": 78,
+      "submitted": "2026-12-11 18:59:10 +0800",
+      "ready": true,
+      "physical_gpus": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "8229",
+      "node": "gpu2",
+      "port": 19052,
+      "step": 78,
+      "submitted": "2026-12-11 18:59:10 +0800",
+      "ready": true,
+      "drained": "2026-12-11 21:24:29 +0800",
+      "physical_gpus": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "8230",
+      "node": "gpu1",
+      "port": 19053,
+      "step": 78,
+      "submitted": "2026-12-11 18:59:11 +0800",
+      "ready": true,
+      "drained": "2026-12-11 20:52:47 +0800",
+      "physical_gpus": [
+        2,
+        3
+      ]
+    }
+  ],
+  "active_slurm_jobs": [],
+  "queue_empty": true,
+  "job_released": true,
+  "tunnel_closed": true,
+  "local_listeners": [],
+  "reason": "inference_complete",
+  "verification": "squeue -u lss and TCP connect checks",
+  "final_recheck": {
+    "at": "2026-12-11 21:46:02 +0800",
+    "slurm_jobs": [],
+    "ports_checked": [
+      19051,
+      19052,
+      19053
+    ],
+    "listeners": [],
+    "checkpoint_78_sha256": "13ad6afd361c7325397bdc6907655c6dfc72caf3a04c3488ffebba60294183e7"
+  },
+  "training_allocation": "8226 gpu1 0,1,2,3 4"
+}

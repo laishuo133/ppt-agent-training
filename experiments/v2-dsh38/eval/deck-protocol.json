@@ -1,0 +1,95 @@
+{
+  "source_commit": "bc994de9d73d07d1da525dd8600d5b45dd6931f8",
+  "corpus_sha256": "658acee5abda955b8f9eb01d642279b8dda1775c4155c12ec1f9226649ec0288",
+  "training_papers_checked": 305,
+  "cases": {
+    "mobilenet": {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "pdf_sha256": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "prompt": "请根据 paper.pdf 制作一份 5–6 页英文学术组会汇报 PPT，交付可编辑的 deck.pptx：包含第 1 页封面（完整题名、全序作者、全部机构与核心图或会议标识）、研究背景与问题、核心方法与关键原图、主要实验结果（可裁原文图表或结构化数据呈现）、总结与启示。要求全套配色、字体层级与版式风格统一，逐页用 slide_index 构建并通过单页预览与整套总览图做视觉审稿修补后再交付。",
+      "title_matches": [],
+      "sha256_matches": [],
+      "kind": "figure",
+      "venue": "CVPR",
+      "year": 2018,
+      "anchor": true,
+      "path": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-stage2/papers/mobilenet.pdf",
+      "normalized": "mobilenetv2invertedresidualsandlinearbottlenecks",
+      "bytes": 1091942,
+      "pages": 11,
+      "inspect_passed": true
+    },
+    "fpn": {
+      "title": "Feature Pyramid Networks for Object Detection",
+      "pdf_sha256": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "prompt": "请根据 paper.pdf 制作一份 5–6 页英文学术组会汇报 PPT，交付可编辑的 deck.pptx：包含第 1 页封面（完整题名、全序作者、全部机构与核心图或会议标识）、研究背景与问题、核心方法与关键原图、主要实验结果（可裁原文图表或结构化数据呈现）、总结与启示。要求全套配色、字体层级与版式风格统一，逐页用 slide_index 构建并通过单页预览与整套总览图做视觉审稿修补后再交付。",
+      "title_matches": [],
+      "sha256_matches": [],
+      "kind": "figure",
+      "venue": "CVPR",
+      "year": 2017,
+      "anchor": true,
+      "path": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-stage2/papers/fpn.pdf",
+      "normalized": "featurepyramidnetworksforobjectdetection",
+      "bytes": 528997,
+      "pages": 9,
+      "inspect_passed": true
+    },
+    "paper370": {
+      "id": "370",
+      "title": "TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model",
+      "normalized": "topocellgengeneratinghistopathologycelltopologywithadiffusionmodel",
+      "pdf_sha256": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "path": "/private/tmp/trace362/papers/370.pdf",
+      "source_index": "/Users/ldsmbp/AI/新增300份会议论文演示封面_193-492/编号与来源.csv",
+      "venue": "CVPR",
+      "year": 2025,
+      "oral_source": null,
+      "figures": 5,
+      "pages": 11,
+      "authors": [
+        "Meilong Xu",
+        "Saumya Gupta",
+        "Xiaoling Hu",
+        "Chen Li",
+        "Shahira Abousamra",
+        "Dimitris Samaras",
+        "Prateek Prasanna",
+        "Chao Chen"
+      ],
+      "bytes": 3297760,
+      "kind": "logo",
+      "prompt": "请根据 paper.pdf 制作一份 5–6 页英文学术组会汇报 PPT，交付可编辑的 deck.pptx：包含第 1 页封面（完整题名、全序作者、全部机构与核心图或会议标识）、研究背景与问题、核心方法与关键原图、主要实验结果（可裁原文图表或结构化数据呈现）、总结与启示。要求全套配色、字体层级与版式风格统一，逐页用 slide_index 构建并通过单页预览与整套总览图做视觉审稿修补后再交付。",
+      "anchor": false,
+      "title_matches": [],
+      "sha256_matches": [],
+      "inspect_passed": true
+    }
+  },
+  "seed": 42,
+  "temperature": 0.2,
+  "presence_penalty": 0.2,
+  "max_turns": 42,
+  "max_calls": 84,
+  "max_tokens_per_turn": 8192,
+  "max_completion_tokens": 65536,
+  "arms": {
+    "v2-dsh38": "v2-dsh38"
+  },
+  "modes": [
+    "normal"
+  ],
+  "warning_filter": "ignore::FutureWarning",
+  "reference_run": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-bench20-logo-tool",
+  "reasoning_budget": "shared per-turn and per-trial completion budgets",
+  "enable_thinking": true,
+  "history_assistant_fields": [
+    "role",
+    "content",
+    "tool_calls",
+    "reasoning_content"
+  ],
+  "benchmark_sha256": "080b1900bdfb53d1afac63d71057fbe4c54de3e1a7b8effa1567260d6775d2a7",
+  "length_retry_limit": 1,
+  "crop_hint_threshold": 3
+}

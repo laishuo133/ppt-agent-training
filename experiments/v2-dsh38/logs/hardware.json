@@ -1,0 +1,16 @@
+{
+  "gpu_names": [
+    "NVIDIA A40",
+    "NVIDIA A40",
+    "NVIDIA A40",
+    "NVIDIA A40"
+  ],
+  "gpu_memory_bytes": [
+    47696969728,
+    47696969728,
+    47696969728,
+    47696969728
+  ],
+  "ms_swift": "4.6.1",
+  "torch": "2.11.0+cu130"
+}

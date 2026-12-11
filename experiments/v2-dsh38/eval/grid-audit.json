@@ -1,0 +1,886 @@
+{
+  "trials": 23,
+  "single_trials": 20,
+  "deck_trials": 3,
+  "cover_files": 20,
+  "deck_files": 3,
+  "cover_replays": 20,
+  "deck_pages": 16,
+  "deck_replays": 16,
+  "grid_leaks": 0,
+  "media_items": 29,
+  "unmatched_rasters": 0,
+  "ungrounded_executions": 0,
+  "ungrounded_blocked": 4,
+  "transport_errors": 6,
+  "all_products_replayed": true,
+  "items": [
+    {
+      "kind": "cover",
+      "id": "mobilenet",
+      "trajectory_sha256": "7ac9bdd5144e6d2e9126b1a4feda21f93f53bfac4ae5238395611dc7c8cbfaec",
+      "artifact": true,
+      "sha256": "5ebd5e8e745f0b78cd7e149864e32c28aa4861984365d8094e4fdbac409e1b1c",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "f495c79b520ff524d499bf4c99c03bf4b4bf7290b26792bdf11445587ddea458",
+          "source": "assets/fig3.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "subword",
+      "trajectory_sha256": "90d7d4f77939a48dfc84198426b21fbed434af01d603971f709bd9476c3d468c",
+      "artifact": true,
+      "sha256": "28311212d2e33a7d3f02c9d51ec51350621c614516ec67aa3f5b1c3160d5b4f9",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 2,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "fpn",
+      "trajectory_sha256": "8d3ad0bca9810bc8338c6797932ac138ff8739eacd9e6bdf8c4eb507bf1b13ec",
+      "artifact": true,
+      "sha256": "5d15bd95dc286d3cf755af9a3d7fed2977c0d4e0d4057cf46f1d285f09a0e1ec",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 4,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "c93ada5f0b55a5ba04b221b5817a948ed25ab6537f2c3f60ec505f8003b1b9e3",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "maskrcnn",
+      "trajectory_sha256": "9747ec8b51a5060984fefca2f94c8d00f23603b98af3f992752b58fcfaf4fcd4",
+      "artifact": true,
+      "sha256": "8cd8771387fba7177f0b754a325431e903ea4fa439225c82be22bb734314ac68",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "ff65f6209cac00a713b0c5e0041e7a0aac7e1ade98ea3041d4c99cfd5d41029c",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 1,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper280",
+      "trajectory_sha256": "2015e3cb952f2124538b247aa27aad77ce8147ee87fc8ce19379ac43f1ccd5e0",
+      "artifact": true,
+      "sha256": "ade97e1cfe36d937d7b7e822e056a057da4e88d0d67abe9aac58924284f7570b",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "f72eb99c04f6c14393c40e2e72af136d61c1358dc05eed6126e8c8860a925ae7",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    },
+    {
+      "kind": "cover",
+      "id": "paper213",
+      "trajectory_sha256": "9a6a66ac35ef2bd88c43a27a2b19f829c85c6942b50d4472d91fbadecfd45082",
+      "artifact": true,
+      "sha256": "155fcfcc281b319c3c3c360d5d7c570b6c762d3f1644c978156e6897593ec156",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "74cff45de49e63bd3db1b6de7a189a9f804a6a40df1d85747a24b7c46913378b",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper211",
+      "trajectory_sha256": "6141781e3339b9e8693c6f94c020d3c66dd265a79d62fe6515216bd22b339f4e",
+      "artifact": true,
+      "sha256": "5498ce2841efe15b8b22d5f626a0c73565a4fb05892ac3da36097a6933f015ea",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 2,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 2,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "8a9b1c02caf106dfc9977d97d30d626d1e8409e4ec47d734942fa388a07a4591",
+          "source": "assets/logo.png",
+          "grid_leak": false,
+          "alpha": [
+            0,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image2.png",
+          "sha256": "60ad35c596a5b8246c376f25a77348cdd71f8c04f1db64f6ad13bda972ba07d7",
+          "source": "assets/fig_method.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 1,
+        "executed": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Shou_Graph_Domain_Adaptation_with_Dual-branch_Encoder_and_Two-level_Alignment_for_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/img/iccv2025-logo.svg"
+        ],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper194",
+      "trajectory_sha256": "15887299f0110f0e4d66520636186da6300d85d789b5791f75f9146181886855",
+      "artifact": true,
+      "sha256": "753e8c4582e15204df66421ad0451c8a062ca04f582d90be31bfe2f8bf1a42a0",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "6d09d7b64516cdf3a59bf32f83bae4d5c6075aa8b759adc8e442e3427fe1db2e",
+          "source": "assets/fig2.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper458",
+      "trajectory_sha256": "8899ad89b77afd0167b0d038b1bbb81c86c021779f148ed8f38f42169838dfe8",
+      "artifact": true,
+      "sha256": "71f75280f5850a727a7a319975a743f31c7d1e65cc25cc00bb8a174f37c58aa6",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 5,
+        "grid_observations": 1,
+        "clean_preview_reads": 2,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "a9edd21a0f10d6722e357d0a0df67d1f3d03d6354265c46ddbf8890afc2d6bc2",
+          "source": "assets/fig1_unitcell.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper107",
+      "trajectory_sha256": "b138c58d0d15a156766c1cde706354f654594892110fc49ebc3891be8bfaded0",
+      "artifact": true,
+      "sha256": "a195df85633a6986c579e10533ee8b537fb7df413644f118567deb77c3f9141f",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "571ccb61337c34024b3520de42b3ec878713e9bb15c29ddd737515de3d49fc87",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper246",
+      "trajectory_sha256": "5771a5f6b23f849f5b13e5c5e0161c40c64187a06233d6649617dbfaad2ea794",
+      "artifact": true,
+      "sha256": "28c2285b92bb6cf8f83f425a813187d0e01a04c1428adccfc1a3b7c3316437a0",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "6a2311859031c37b7ececdaaa1a0a56ee588edd502560467cdbfb26d72a85f8d",
+          "source": "assets/framework.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper370",
+      "trajectory_sha256": "5053dbd2e1bded924c74fb7801500bc42cb63462cb007e947bcae64a7d13695c",
+      "artifact": true,
+      "sha256": "9945264eb330b143916aa6690dd630040708df7cc1f0d9f4a511fbcdb7f18e27",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "c3ba28812187e377f72861c0b48cca52d71b02de514d95948e68210b83d65f05",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 1,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper314",
+      "trajectory_sha256": "f604685d12ffa2cbdb4bc3d6ccca0ee50335f23f37538e862af67360f146a664",
+      "artifact": true,
+      "sha256": "fda4acbfee0d5275dcf7fb89b448432e3054fdad4702ed1b969591c653663f78",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 1,
+        "grid_observations": 0,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    },
+    {
+      "kind": "cover",
+      "id": "paper297",
+      "trajectory_sha256": "bd14def66c34f8c54e0b41e6b33f00f3d402a3a962ece29ae60084fdaeee69d3",
+      "artifact": true,
+      "sha256": "1d3da8a3a31768351ee557538ea2f2d79ad80eca454e86415ad14c2759dbcecf",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "19aea6439961f9b13096ffa2d81dabe0118b60dfb284aa8760cb29d3afcde669",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    },
+    {
+      "kind": "cover",
+      "id": "paper333",
+      "trajectory_sha256": "8384ff7e9fc9a805f055e8da432bc8f50555b5d608e6ebf52e8816141e345a19",
+      "artifact": true,
+      "sha256": "bc085169321ff055aa7d30c9496d844fa27c92076e3e91e1de43be723f82f9a0",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 6,
+        "grid_observations": 1,
+        "clean_preview_reads": 2,
+        "ppt_raster_media_checked": 2,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "b377610cb9533920e4d706a839caeb3a918e3b42a1c9e1f31801da5b161f5917",
+          "source": "assets/logo.png",
+          "grid_leak": false,
+          "alpha": [
+            0,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image2.png",
+          "sha256": "ef5bc59aeca875c37358d723a9c3c4107b85006a0fac70e4b1237f18ce4b920a",
+          "source": "assets/fig_framework.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 1,
+        "executed": [
+          "https://iclr.cc/",
+          "https://iclr.cc/static/core/img/ICLR-logo.svg"
+        ],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper235",
+      "trajectory_sha256": "8c59384000d16d54815fd4bf2c2e00bda59e050f838d5866f7bfa3bca480ca7b",
+      "artifact": true,
+      "sha256": "3345bc75ab9d9cdbca007c7206678bd05a9628849a745d408d99c424de4e51a7",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "0e60347c2201397e34196be7ee7c45c0507d8f34c35ac3f11a558e0fcef64bec",
+          "source": "assets/fig2.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper112",
+      "trajectory_sha256": "3b5c599db44fea8ddbcd582d263f89cc7579b5a73c865f887673700eac478173",
+      "artifact": true,
+      "sha256": "8f60f69b67c44bf3f94bf8c6fe94d15394c9c6441f458ea09cf634d7066f525c",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "62d6ecf62f3cfce2c07fd9e28b3b7c34cc628ce0ec5c4e66102d45fde54188a9",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper436",
+      "trajectory_sha256": "78c18eb3f88fa50beb52fac0cef5919b0b4a648701d1d52f678d51031dde7b24",
+      "artifact": true,
+      "sha256": "efe662994a0d0d1c9c4451cd63fdd3eca4fb7f167854bb58944a26e0cd9caf3f",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 1,
+        "grid_observations": 0,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    },
+    {
+      "kind": "cover",
+      "id": "paper396",
+      "trajectory_sha256": "e6392cfe76860d6d33135c74cf8bf840729cf217172cfeedaa974c2c3c53112d",
+      "artifact": true,
+      "sha256": "762bc4e5ea32263494d775999656800d6fe71970305436454f06c5a3ecf12715",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 1,
+        "grid_observations": 0,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "cover",
+      "id": "paper466",
+      "trajectory_sha256": "5bf788f871b59a75ae20fdefccda96429850427a83edff8198dd54bdb08a0f6e",
+      "artifact": true,
+      "sha256": "eeb94d02004e343b1eaaf839f465225299be18eeca7431bb401b06cdcf35f645",
+      "pages_replayed": 1,
+      "exact": 1,
+      "grid": {
+        "image_reads": 3,
+        "grid_observations": 1,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 1,
+        "independent_replay_pixel_equal": true,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "a4c6ed200eddda1c24a72815d8ceace34b2292c6ff2f2bbe5369c6d595f59fff",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    },
+    {
+      "kind": "deck",
+      "id": "mobilenet",
+      "trajectory_sha256": "626acd3d5f2dfd1ec8fa50c2cb5b63fac43e5314db9c77447fb092af5ebd6c60",
+      "artifact": true,
+      "sha256": "e8cbdf301c61fcd1aeb3e749f43b38d1041361bc85d2581684e4d14785dcddd7",
+      "pages_replayed": 4,
+      "exact": 4,
+      "grid": {
+        "image_reads": 31,
+        "grid_observations": 3,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": null,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "e8dc900885c867eec4afaa23e4c11c53c3227205150bbddbbc991fc7a1e4b8cb",
+          "source": "assets/fig2_evolution.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image2.png",
+          "sha256": "bceced83b876b1d015aaec3211afb015f3ef491f592e6996261cbab9d77844e4",
+          "source": "assets/fig3_resid.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image3.png",
+          "sha256": "b09bb92ae4246b72ab84c6a96b1cd56ede93900adfcce9066bea47505fde81e7",
+          "source": "assets/tab2_arch.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image4.png",
+          "sha256": "9242d09809e61a1defc5085e029fe70562511ad8aa2c766b58ed2a6e92484aff",
+          "source": "assets/fig4_blocks.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "deck",
+      "id": "fpn",
+      "trajectory_sha256": "4050a92aa83311083c9618854344a2e9c962dacad6414bbac7b311e055d3ac34",
+      "artifact": true,
+      "sha256": "4e06794aba286406db375622f4bd1b4de0a41e9dff61077fbd3e9c340026306c",
+      "pages_replayed": 6,
+      "exact": 6,
+      "grid": {
+        "image_reads": 16,
+        "grid_observations": 4,
+        "clean_preview_reads": 4,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": null,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "7f68a875d45893bf6043538e80475ad1db89acd4029a84bb7d22860639b73dfe",
+          "source": "assets/fig1.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image2.png",
+          "sha256": "03426e3bc2a63434230189f7a411f89f93d4941801a091c18e80d028a4bf23ed",
+          "source": "assets/fig2.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image3.png",
+          "sha256": "089ec9f5263f1b52a861653f47f0436e59ccbb937c5026db72aba122d7a1901f",
+          "source": "assets/fig3.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 0
+    },
+    {
+      "kind": "deck",
+      "id": "paper370",
+      "trajectory_sha256": "fa26f2b5b4ddb2262b0d4e52238908fc5a0ff59b7467bab1560232e6f4256acd",
+      "artifact": true,
+      "sha256": "0eed2ca3322b7d4a70fcc83d8adfdd98e32750552bc74c609c7d0699fafe0891",
+      "pages_replayed": 6,
+      "exact": 6,
+      "grid": {
+        "image_reads": 13,
+        "grid_observations": 3,
+        "clean_preview_reads": 1,
+        "ppt_raster_media_checked": 0,
+        "independent_replay_pixel_equal": null,
+        "grid_leaks": 0
+      },
+      "media": [
+        {
+          "name": "ppt/media/image.png",
+          "sha256": "b7e58aa40616e27d6d120209beaad3293e6f8159756c863d84510782f3172b00",
+          "source": "assets/fig1_background.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image2.png",
+          "sha256": "b7e58aa40616e27d6d120209beaad3293e6f8159756c863d84510782f3172b00",
+          "source": "assets/fig1_background.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image3.png",
+          "sha256": "af823ef9ef208d9b6736e6fd6b880353df2bf54bf6e404c7131b4e0e49f61526",
+          "source": "assets/fig2_method.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "name": "ppt/media/image4.png",
+          "sha256": "6b0c6426c628f2d5f715ff895f88d0eed84a157cd614f4138736176f1f7aab9e",
+          "source": "assets/fig5_qualitative.png",
+          "grid_leak": false,
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ],
+      "urls": {
+        "denied": 0,
+        "executed": [],
+        "violations": []
+      },
+      "transport_errors": 1
+    }
+  ]
+}

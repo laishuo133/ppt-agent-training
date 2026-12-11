@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "tools": [
+    "render_slide",
+    "patch_commands"
+  ],
+  "invalid_rejections": {
+    "top_level_name": "Error executing tool render_slide: 30 validation errors for render_slideArguments\ncommands.2.SetCanvas.command\n  Input should be 'set' [type=literal_error, input_value='add', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\ncommands.2.SetCanvas.path\n  Field required [type=missing, input_value={'comm",
+    "missing_path": "Error executing tool render_slide: 27 validation errors for render_slideArguments\ncommands.0.SetCanvas.path\n  Field required [type=missing, input_value={'command': 'set', 'props...'slideHeight': '540pt'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ncommands.0.AddSlide.command\n  Input should be 'add",
+    "text_and_runs": "Error executing tool render_slide: 30 validation errors for render_slideArguments\ncommands.2.SetCanvas.command\n  Input should be 'set' [type=literal_error, input_value='add', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\ncommands.2.SetCanvas.path\n  Field required [type=missing, input_value={'comm",
+    "invalid_unit": "Error executing tool render_slide: 28 validation errors for render_slideArguments\ncommands.2.SetCanvas.command\n  Input should be 'set' [type=literal_error, input_value='add', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\ncommands.2.SetCanvas.path\n  Field required [type=missing, input_value={'comm",
+    "multi_value_margin": "Error executing tool render_slide: 30 validation errors for render_slideArguments\ncommands.2.SetCanvas.command\n  Input should be 'set' [type=literal_error, input_value='add', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\ncommands.2.SetCanvas.path\n  Field required [type=missing, input_value={'comm",
+    "new_deck_no_set": "First slide of a new deck must begin with set at / (slideWidth, slideHeight in pt) followed by add slide at /."
+  },
+  "single_compatible": true,
+  "overflow_detected_and_patched": true,
+  "one_shot_pages": 2,
+  "pages": 5,
+  "replaced_pages": [
+    3
+  ],
+  "patched_pages": [
+    3
+  ],
+  "no_set_updated_pages": [
+    2
+  ],
+  "independent_page_matches": 5,
+  "page_pixel_hashes": [
+    "192c988fce324452ce34b92081e1daddc87fb09a7083b4aab2dba922dd8d05f7",
+    "b5a9cc9553a5a02a0c2dff6f96e7483fc72c8d064ba049923eeb951c405f4fc8",
+    "1ee43e0b9cde7ddc4ec0de569686bf3334154680208eb6a903db9ddade4f6b8f",
+    "e2b5cf395fead968aaabefd3edd0ecfe0beef601773d7d9fa78ad35aa057313e",
+    "519516425e9c3249a09b0ba15d0fbf568346e5fdc8cf1811029829b982ae88c8"
+  ],
+  "overview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v2-dsh38/eval/mcp-smoke-files/deck_overview.png",
+  "renderer": "OfficeCLI screenshot --page k"
+}

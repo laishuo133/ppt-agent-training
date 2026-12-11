@@ -1,0 +1,484 @@
+{
+  "archive": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval",
+  "inference_repeated": 0,
+  "paired_inputs_match": true,
+  "archived_trials": 66,
+  "checked_replays": 80,
+  "artifacts": {
+    "normal/mobilenet/base": {
+      "trajectory": "07210bc53ca7d2c7788e07ca71c17598d2432d7333f8c797ddb16724ee9556e6",
+      "pdf": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "replays": [
+        "015bfca28f7e076ee5818ae0ecd357d88ef9a9e05c1cd505a1966fb92329b8f2"
+      ]
+    },
+    "normal/mobilenet/v2-step78": {
+      "trajectory": "a1ddcf8e8a6e74687b216dfd3441c5841916b9ed42c34413c93429df120b9dd4",
+      "pdf": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "replays": [
+        "cfa4c78377af082d4e23ef3660eeac40b664af0041dd8e5ed47520a0d639b923"
+      ]
+    },
+    "normal/mobilenet/v4-slide1": {
+      "trajectory": "aab7a1e9cab47c870b8bef7f646ea4756dc0100ccd890323ef16a34f60b89fe1",
+      "pdf": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "replays": [
+        "e061afac5d59170b157d9f518d1da15b28e117a132842be8da0c97739539d164"
+      ]
+    },
+    "normal/subword/base": {
+      "trajectory": "25c54110988ac1b9d470d6380a79daeb4203e27205e2086714bc48cd5d30fb97",
+      "pdf": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "replays": [
+        "ca400a3f9caba05764a4351f8cc5a24056d2809f1d26e1d51293804025010008"
+      ]
+    },
+    "normal/subword/v2-step78": {
+      "trajectory": "885c420eae4ecdeb1ce40f8365075d219275c6707d909918c74eab617d10e535",
+      "pdf": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "replays": [
+        "b3344aa6320b97b9e586e53951d084bfa08ec5cb3de749a5416645186944688d"
+      ]
+    },
+    "normal/subword/v4-slide1": {
+      "trajectory": "3a5dc5a7697e510aa062c2334d56d75c483190c43ee790c9f3591d5583ebc191",
+      "pdf": "ebf5b38456ca47ca5e8dc194e9df50ba6dda5fa5a841c8b6de18741774ecd9ce",
+      "replays": [
+        "16e7880c1d52b03927dc83f50662ca054b086d80e336405755688a7045e3581d"
+      ]
+    },
+    "normal/fpn/base": {
+      "trajectory": "19f60e88f271ee7ad60aec7284eb6982d48b9162c6eee6152b5fecb3d0d26c17",
+      "pdf": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "replays": [
+        "b8ae1450a89028d660bbf5d7244b91cd377e3bc7385ba0b6af7296374e1ca836"
+      ]
+    },
+    "normal/fpn/v2-step78": {
+      "trajectory": "82b41e67e4333d6f2c2937cadb3c9afe2cd3bd10796ae69f52982666a28c7bc4",
+      "pdf": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "replays": [
+        "65c460b04047fe74491cd7e97525126c6dbcc99f1b5ecc94f719f42c7c5a32b3"
+      ]
+    },
+    "normal/fpn/v4-slide1": {
+      "trajectory": "003979e54d4d268a1bd14dbfe629dc8c714424f306e5ba07d7757f24bfef5488",
+      "pdf": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "replays": [
+        "8f62879d73b55a2b49e39fe629c3fb1229ae89fa1f3ab57e60fcb817a5847187"
+      ]
+    },
+    "normal/maskrcnn/base": {
+      "trajectory": "d8e4e3e6ce0dbe4cabdbaedf785b8d36136ff71051f88056c15aaf04f500c034",
+      "pdf": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "replays": [
+        "8e58942f76d122cdf098143ac4e49176d467f1bfc4d4a378e1e4a29ecb245a91"
+      ]
+    },
+    "normal/maskrcnn/v2-step78": {
+      "trajectory": "9ecad2fb70cc240f537650bd06f111e473a96099adbb7e71e044e31f9a42869b",
+      "pdf": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "replays": [
+        "3c62b5ac61f604c692c161d19236b141cf6debb5040549c9dd641502324efc85"
+      ]
+    },
+    "normal/maskrcnn/v4-slide1": {
+      "trajectory": "7114e7c24383e44982340b0e9f468e8d8dabaee33db0af35f4922b289cce2e96",
+      "pdf": "bce24de6a1084ca80629e940d86a88187537ef18d6fd90df78dffba7b9dc9cc7",
+      "replays": [
+        "bc3f867e1c763f732026abe1eb4050d9f5c2b509c351acd06c89d4018eaf5fd1"
+      ]
+    },
+    "normal/paper280/base": {
+      "trajectory": "33ec800742880c6a1ea660a5d715f3fac5dd506744281603d51bd37a84cd1ca5",
+      "pdf": "7d43eec25b971e1cd4f89eecdcb354ac20365eac233b7644bebcd971509f6fe8",
+      "replays": [
+        "5c038bdc671c4ef4a0804c0f12b4e95a418b72341297e214ec7103b202188df5"
+      ]
+    },
+    "normal/paper280/v2-step78": {
+      "trajectory": "8e658d76f7b96cb13d30ea6b4b2ad8c27a0bebdf68831efceb3f9d984f909f0a",
+      "pdf": "7d43eec25b971e1cd4f89eecdcb354ac20365eac233b7644bebcd971509f6fe8",
+      "replays": [
+        "beca23fc5c9b831881da7b16fe833c7c973aae616f756ed96883d58239c99824"
+      ]
+    },
+    "normal/paper280/v4-slide1": {
+      "trajectory": "aef5275a8bed86a5a08650e0d1ba938692db07766d6ef2500c756ac31b592c43",
+      "pdf": "7d43eec25b971e1cd4f89eecdcb354ac20365eac233b7644bebcd971509f6fe8",
+      "replays": [
+        "c87adb9cd1b1d74dcd9df224b5d9a51425cb8f387194e3ae8096f742c257b86c"
+      ]
+    },
+    "normal/paper213/base": {
+      "trajectory": "ff253e1b672877cf4298d331f72b2a9cc974c0b4812fdb9dd627c4ea3a911327",
+      "pdf": "bd25703a9e3e846f3b549fb5a390f42aed120fb5f2f11980f47a8ad37c9acea5",
+      "replays": [
+        "40a82eaec7fee25a7c97149f966eb66bb7e01751790d97202f0ba5c19b01a7a9"
+      ]
+    },
+    "normal/paper213/v2-step78": {
+      "trajectory": "d6c6a6fc214e6215faaeb5f9ab1cc5ea977088925f37723ee3a4db4daf7e0c5a",
+      "pdf": "bd25703a9e3e846f3b549fb5a390f42aed120fb5f2f11980f47a8ad37c9acea5",
+      "replays": [
+        "da7b7d3bfd9468305feb323794f1fea7bc204761a9d7bd99e8b0e9844c85c48c"
+      ]
+    },
+    "normal/paper213/v4-slide1": {
+      "trajectory": "661716fd23c3625e49b8a3c969e68c84249338192a9fc4ef959184d513a66850",
+      "pdf": "bd25703a9e3e846f3b549fb5a390f42aed120fb5f2f11980f47a8ad37c9acea5",
+      "replays": [
+        "c22c25c80d76e26f09378a3e161fff0884940444374096b3a4ce3b0bbaa08d12"
+      ]
+    },
+    "normal/paper211/base": {
+      "trajectory": "4d7b5540d8991a95cc74aa93e3b2b58c812652b0237f488bcc30858349551535",
+      "pdf": "df6c23f3ec8d77fe5f0c2fbf8a397eb1b212e8d522840ea072ab8dc2c91419fd",
+      "replays": [
+        "52ec48883dd9b41f881bf8af7a99a8038517a0f500010dcda8d59cc777575b3e"
+      ]
+    },
+    "normal/paper211/v2-step78": {
+      "trajectory": "b4d86ab73e0881ccc1a921652f66ddb916b4009de66727c5d500f6f2625b44cd",
+      "pdf": "df6c23f3ec8d77fe5f0c2fbf8a397eb1b212e8d522840ea072ab8dc2c91419fd",
+      "replays": [
+        "fedc6b476ebe10e04472bd01c685b3c8ac2520cb9504d0051fd3f909c35d901f"
+      ]
+    },
+    "normal/paper211/v4-slide1": {
+      "trajectory": "1b245057414cf8b1991dfa6a3b6bc5d633e16ee3914776963e1163b6721125be",
+      "pdf": "df6c23f3ec8d77fe5f0c2fbf8a397eb1b212e8d522840ea072ab8dc2c91419fd",
+      "replays": [
+        "b46c742b842c052e5cc2339aba3eb9b97d6e973637264a6268403677900ed5d5"
+      ]
+    },
+    "normal/paper194/base": {
+      "trajectory": "64d3fcf1316028cb0324299c7ee7ccd6da30a669c7509415242ec178381d59eb",
+      "pdf": "6a7ab738189610427712dd044010b357de8be2e16d732f8b40373d4cac61e7c0",
+      "replays": [
+        "87587f20884df17feaccb05f6c94bddbc3fc7140c6849580c13ea46a4c32af7a"
+      ]
+    },
+    "normal/paper194/v2-step78": {
+      "trajectory": "429569f7fcc553d45b3d257e74a1244d23f37d07c487ca5562a9429d4e833ae3",
+      "pdf": "6a7ab738189610427712dd044010b357de8be2e16d732f8b40373d4cac61e7c0",
+      "replays": [
+        "626be79bc2e75cc14f1369db03e3694b172bcd8551ed7fe4fe2c412377173215"
+      ]
+    },
+    "normal/paper194/v4-slide1": {
+      "trajectory": "9d897d6135c065756489b9a4be21d6940beb67a5812f5ff7d375fe2b743f0860",
+      "pdf": "6a7ab738189610427712dd044010b357de8be2e16d732f8b40373d4cac61e7c0",
+      "replays": [
+        "3c112d356d3106dfc7dc2abb092141b768d2de16561ed10ae725224a652b9910"
+      ]
+    },
+    "normal/paper458/base": {
+      "trajectory": "881262f34c59933ca85f334343a93dde91316dbe42c68218b6cf359adfe6079b",
+      "pdf": "52843b7293ce275f45a258674ba8de638af204519e04ce16aec4ecd4aef8b523",
+      "replays": [
+        "7358af7db313b511b489c9bc266ed174de6fa14aabb55bc393a941c48fce1dec"
+      ]
+    },
+    "normal/paper458/v2-step78": {
+      "trajectory": "1f6a905d86a35a1cb1a69568d75d47d393e050c030ed64e9743a580f5086b074",
+      "pdf": "52843b7293ce275f45a258674ba8de638af204519e04ce16aec4ecd4aef8b523",
+      "replays": [
+        "cf4da1c2b397bd32ada577a8192c9d30515b8db928d9a00a03812b397f790dfd"
+      ]
+    },
+    "normal/paper458/v4-slide1": {
+      "trajectory": "e5bf693a6e8166a0e19b945595bad09b4c6d6d98f4f4daf5b3249c1382b7eeda",
+      "pdf": "52843b7293ce275f45a258674ba8de638af204519e04ce16aec4ecd4aef8b523",
+      "replays": [
+        "d60f24deae34f272bdf7ca1c65cc23bc2462f0085e5c1d44bea74b6185665518"
+      ]
+    },
+    "normal/paper107/base": {
+      "trajectory": "77573a253c5ec75353ecbe75ecb3b20ed01aedc707948c1ddf284a2d15de997f",
+      "pdf": "96722800d31917705ca6ba1fc35b9695fa980c71ab32b551a181289971aec951",
+      "replays": [
+        "4e379daba5aeaec07723e6f011196b18f086946e50e14b02216b234485a27693"
+      ]
+    },
+    "normal/paper107/v2-step78": {
+      "trajectory": "615823b4894ba3c851ef7008b5f0303d59e9651eb1051c8b7a4e8945337c5546",
+      "pdf": "96722800d31917705ca6ba1fc35b9695fa980c71ab32b551a181289971aec951",
+      "replays": [
+        "35c169012dc834c0434eae4386de1c01fbd3d48ae67da974bd2cd477ee0f8bd2"
+      ]
+    },
+    "normal/paper107/v4-slide1": {
+      "trajectory": "c3afd88aaa76bebc7f9ed44bf0e46b1b7b35e121b69a777f18abb9798a7bf724",
+      "pdf": "96722800d31917705ca6ba1fc35b9695fa980c71ab32b551a181289971aec951",
+      "replays": [
+        "ec004ccd6ab06814477bbf52cd2bb87a983ea28348efa3f42e3d7a8bb20dc4da"
+      ]
+    },
+    "normal/paper246/base": {
+      "trajectory": "2e461e4468dcabb17b44e5c86742031e7c7966bc7c115964613b84a8b7339730",
+      "pdf": "085e0b10460018ee36f1f494e8e8d83e03a6a879f07eef601b3c7e8ddc68956f",
+      "replays": [
+        "e948efe6c58ecd039e5a408173ae7f9b98a338017d9d5915da5703d5c7ab8cee"
+      ]
+    },
+    "normal/paper246/v2-step78": {
+      "trajectory": "b82a43ae8f147406a46d652199c6e7584e3463f07127946ecd7bb9b9a78c013a",
+      "pdf": "085e0b10460018ee36f1f494e8e8d83e03a6a879f07eef601b3c7e8ddc68956f",
+      "replays": [
+        "679371393f6481933fa13d8c9257e4f96e66d24bffea819ce4e1da8a20e08406"
+      ]
+    },
+    "normal/paper246/v4-slide1": {
+      "trajectory": "4ff4b3149a35d3b4a28fe5a38d309249d721088395df106a3e4bcbc73c5e7bed",
+      "pdf": "085e0b10460018ee36f1f494e8e8d83e03a6a879f07eef601b3c7e8ddc68956f",
+      "replays": [
+        "8b461fed0ca7aebbb0693881692213528e6478b056ce3f0c171d6d3823893302"
+      ]
+    },
+    "normal/paper370/base": {
+      "trajectory": "999d3f33d589bd14aa1e4c220f86093f92c66782055f6697773fafcf1f73222a",
+      "pdf": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "replays": [
+        "c8a6766d107523685e9e94eb88616e61fd0ee89d275faa552094a0c2126e93f5"
+      ]
+    },
+    "normal/paper370/v2-step78": {
+      "trajectory": "d7a48672239e6d4f3946fce7270fb35c15970c839a7f2b1fe606f7cefa310b21",
+      "pdf": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "replays": [
+        "23f7affd2cb35c7fdcffca261b1cd9a73e47f1c5333b0603509c108b4f00791b"
+      ]
+    },
+    "normal/paper370/v4-slide1": {
+      "trajectory": "aa45e355d02c8c62a59d38014fc901eb9ef3522ad5cd127e1e8ea6103938fd57",
+      "pdf": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "replays": [
+        "790b54241613cbc58ac402f287bf702e098f46ff888ed985f7e73a272b079b84"
+      ]
+    },
+    "normal/paper314/base": {
+      "trajectory": "6cff335de362a243897be846b4d29963c3e742f15dff9b0250d4679f59836958",
+      "pdf": "0db6678701b4c64dc97e464708f46c4190df5202c2aa0d85b2814d109d2cf039",
+      "replays": [
+        "b5dfee134b8a234da307451eee0b3b6e1921a77bcd82f3b0589338b0ad37af8d"
+      ]
+    },
+    "normal/paper314/v2-step78": {
+      "trajectory": "0aafc4d7e97370981ea07e08dacf233cea7f8c962869ef8d2fedb84aaca87c6f",
+      "pdf": "0db6678701b4c64dc97e464708f46c4190df5202c2aa0d85b2814d109d2cf039",
+      "replays": [
+        "05f4f9a5902e2bc7ad4b345f30321184b953fd53a55a3dc0bbaa66974a5f6bcf"
+      ]
+    },
+    "normal/paper314/v4-slide1": {
+      "trajectory": "eb4b39cd1178939eb5760521935fae8caeacd871bb00e75ed676ce1881a24add",
+      "pdf": "0db6678701b4c64dc97e464708f46c4190df5202c2aa0d85b2814d109d2cf039",
+      "replays": [
+        "7f55f1c2c7625ba3f60a26907f2e95fe3d1484234765e1b122b7a1441fbf5e78"
+      ]
+    },
+    "normal/paper297/base": {
+      "trajectory": "625ff37879f3b2ca59cf0e9e91d924d148a3deae58a13ec20a40ac23a4cb9002",
+      "pdf": "95627ff2fa7d64cd3ab6c09f92aa60fac9e2ba14a02ec927deec266cf0dc039a",
+      "replays": [
+        "c05273d5a08f0257e96af39c9a2ac7db2c425db44f3a7be29b0ec806b1be990d"
+      ]
+    },
+    "normal/paper297/v2-step78": {
+      "trajectory": "cac876d3778362f94f223032a8476a372b006064002d193ab90988c0f316dcf5",
+      "pdf": "95627ff2fa7d64cd3ab6c09f92aa60fac9e2ba14a02ec927deec266cf0dc039a",
+      "replays": [
+        "1ce9f91166efbfc30e4b33060b95a8b990f0062ddb4f9f5a6b7da4091e4d31df"
+      ]
+    },
+    "normal/paper297/v4-slide1": {
+      "trajectory": "bdc078b3a622416e31cf42b145baa3eeb239b70c74b60bf2e1fb1d8f9ed84ea0",
+      "pdf": "95627ff2fa7d64cd3ab6c09f92aa60fac9e2ba14a02ec927deec266cf0dc039a",
+      "replays": [
+        "c6945811ae2a5600ec1083c9fe4277e079495a97ed4fa3c3fd8daa5175236f01"
+      ]
+    },
+    "normal/paper333/base": {
+      "trajectory": "82e06dceabe78a54a3c81581281f28213a5b0746ffc1eb89e0362e49c5b62875",
+      "pdf": "5859bdcc81baf32380cadf073e1a334306616b1b839654a6c3ffd0cfc793b948",
+      "replays": [
+        "54fdd483543c517a3230ebd84fbee4f9b18b9f6fe8bea000d21afc98d73b5443"
+      ]
+    },
+    "normal/paper333/v2-step78": {
+      "trajectory": "d7b4f85cc07b4c4daadf9d973811058b866a786722b324dcc5f55de3996923d9",
+      "pdf": "5859bdcc81baf32380cadf073e1a334306616b1b839654a6c3ffd0cfc793b948",
+      "replays": [
+        "473d95c83137797034f8ec9a7eb1dda139bc5ea36dc82e9ec96181c2dd4fc018"
+      ]
+    },
+    "normal/paper333/v4-slide1": {
+      "trajectory": "340b8b0e8bf5e64963c338fbfbdb037abe6d254998fee193b80054ecd6694632",
+      "pdf": "5859bdcc81baf32380cadf073e1a334306616b1b839654a6c3ffd0cfc793b948",
+      "replays": [
+        "a663cd89fe3327888bd11a0f7ad4b166eb10fb88618b186b2cd5f0922f282534"
+      ]
+    },
+    "normal/paper235/base": {
+      "trajectory": "cffe92685f56b63f77af71bf6c50965be3dfab7a5472c2683cf0dfa45527d23f",
+      "pdf": "df3245ac4279508fa6bfec17dfcb56b2018cd41867a8023a45435a1dde260207",
+      "replays": [
+        "7a9a89ae9b7ab7239153e0a046c5dd9de404085ad4206fea50b7bf37d776d44f"
+      ]
+    },
+    "normal/paper235/v2-step78": {
+      "trajectory": "fed50aa999b5a865bccaf7eafa40736920a6913d56fcd08874e8b11a0686f442",
+      "pdf": "df3245ac4279508fa6bfec17dfcb56b2018cd41867a8023a45435a1dde260207",
+      "replays": [
+        "6e9d942b6edc01814f4d797099026a0a9e9d6e1cfdb487c43fc0ca6861ce7a87"
+      ]
+    },
+    "normal/paper235/v4-slide1": {
+      "trajectory": "96051e59ada17fcb0841347f3f2943b7a2cd232ecf621da06d635871144f5b1a",
+      "pdf": "df3245ac4279508fa6bfec17dfcb56b2018cd41867a8023a45435a1dde260207",
+      "replays": [
+        "e680f83ed43bb2e2bbb6483008b286fb2aea0b6d6505c9a70670b1906d56a963"
+      ]
+    },
+    "normal/paper112/base": {
+      "trajectory": "a2afac05a6b61d19756930b81fe49637ea6cb2bf0ba2325a6230b9a7d3fbe542",
+      "pdf": "a443561bdc050890f40c7a993dd656fec2d8acbd8af2330af258787192f74002",
+      "replays": [
+        "0119cc04d6a6153ba75f466c363aaa0b19b3e150c7ba550cde37a65b2fe536f8"
+      ]
+    },
+    "normal/paper112/v2-step78": {
+      "trajectory": "496039e82ef36fc8a472adbfe29b7606b8cfc7a653260dbb2e480dcd6fbf3ae3",
+      "pdf": "a443561bdc050890f40c7a993dd656fec2d8acbd8af2330af258787192f74002",
+      "replays": [
+        "97a81536945b422ac48f23c72793f45bfd783495ac036247485c550980bf6c04"
+      ]
+    },
+    "normal/paper112/v4-slide1": {
+      "trajectory": "500d4e99f22bae0d58ec39ffb6ddec6d04a5b7ec26ccbf6039ec7845c74746a7",
+      "pdf": "a443561bdc050890f40c7a993dd656fec2d8acbd8af2330af258787192f74002",
+      "replays": [
+        "85a6095c5f296c431ad5f68d4a85dd6b8ed45ac872c6d372b63a1f5117b131b7"
+      ]
+    },
+    "normal/paper436/base": {
+      "trajectory": "906224bff660d4a7780c430b582e5f5024cc45b1d3be75b880f829e08ee67c3d",
+      "pdf": "497691a4d2a2328005a8fcb7290857165e090aba9ba6979447b155d9a650a95b",
+      "replays": [
+        "6dfd280dd93ac133413356066244e5573d41b3d3e4dd5cad471e1ad518c9f5e9"
+      ]
+    },
+    "normal/paper436/v2-step78": {
+      "trajectory": "49c234fffe2157fe241bbee5a63e68c4a9ca7b2e740d0265f394d1e9176cc9df",
+      "pdf": "497691a4d2a2328005a8fcb7290857165e090aba9ba6979447b155d9a650a95b",
+      "replays": [
+        "44d8e6f50c7beb78d133aa2a6262d17e2a34acb14e20b20dddc59462d31f9846"
+      ]
+    },
+    "normal/paper436/v4-slide1": {
+      "trajectory": "b3393271ba1c721c7986eb28b56e856ecffbd4a09f68da8e211ac97e09afda0d",
+      "pdf": "497691a4d2a2328005a8fcb7290857165e090aba9ba6979447b155d9a650a95b",
+      "replays": [
+        "8a43e8a8e9e9917c601cdbdcbc9ee7b5f906fff8182274e7a287b6cc80715b40"
+      ]
+    },
+    "normal/paper396/base": {
+      "trajectory": "08d12b77ab3cab0e745b47bc40b0a3f33036c646d7d6d8311c3ca35879417b50",
+      "pdf": "ed89fdf1bb69f3e1bfa6c2c7ec73d90dc8030995da1ae391b42dd6dfcc5a0931",
+      "replays": [
+        "d03ba22c71b4e1fec2eca47653e6e7aaa63dc3b0b88ac30e6e1ad1f23218613d"
+      ]
+    },
+    "normal/paper396/v2-step78": {
+      "trajectory": "a92b5f4c53c1a3efe9350991a156c5c24ff02df8e32d7e871450ee68dbda721c",
+      "pdf": "ed89fdf1bb69f3e1bfa6c2c7ec73d90dc8030995da1ae391b42dd6dfcc5a0931",
+      "replays": [
+        "7369c01a5e381087495994195b11a80b43f2abaff631c6015e8a8c685cceb126"
+      ]
+    },
+    "normal/paper396/v4-slide1": {
+      "trajectory": "bccf7181283ca93bdaea643e4d300afa945e12b147eac6e3475a4d260ca1c51e",
+      "pdf": "ed89fdf1bb69f3e1bfa6c2c7ec73d90dc8030995da1ae391b42dd6dfcc5a0931",
+      "replays": [
+        "ee9c278cdb21353ac37f10c8adf379b47fe9732381284ada44333449dee6d3cc"
+      ]
+    },
+    "normal/paper466/base": {
+      "trajectory": "466c81d27974998ab8a85364f1de208f7dd0804fba242eae9d9911f28fea236e",
+      "pdf": "db9a45499febe3fa204efe8a065c2fbc7585c5bbe564b91eb6dc7a048c247be0",
+      "replays": [
+        "cd8f187db0dcf5a54064d53d6a8390c30ca9c3009118cc2dc4118c30163300db"
+      ]
+    },
+    "normal/paper466/v2-step78": {
+      "trajectory": "a5f45e562033fcb011c0b360a091be19f875636e543ac7b58024b17499b08c5c",
+      "pdf": "db9a45499febe3fa204efe8a065c2fbc7585c5bbe564b91eb6dc7a048c247be0",
+      "replays": [
+        "64eed82b7f63dc5c346867a5b85144bb69c755d3ce362010aae939a12f4cb558"
+      ]
+    },
+    "normal/paper466/v4-slide1": {
+      "trajectory": "4a27d7919f4170a08f953d460567915531759634b66cc3f47c0e4f2c778e418d",
+      "pdf": "db9a45499febe3fa204efe8a065c2fbc7585c5bbe564b91eb6dc7a048c247be0",
+      "replays": [
+        "11610a9d02c8576232099cee0cdd080d86279c07f136b1c5683775fb1143257c"
+      ]
+    },
+    "decks/mobilenet/v2-step78": {
+      "trajectory": "7c591a7b4020d7528862063a259d7d13a3037b2882e4a713291ba4e22c62b8e0",
+      "pdf": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "replays": [
+        "fa80d1576406959fbae2334ec5ab9628232b915545a20da2d40dc3cb7fa02f45",
+        "24b7626f496f4c5618ea332110ef0a1f2d611e4b425deb4f9cc9b3a6da3f9743",
+        "7a4c0309d989332e5dc016c3566bcc8dd6fc6b86e42b65da476fb2db0433efd4",
+        "775201ba00df7d6b4d5f080207a4fb8dfb9047165f8666aaba7fda330be784c3",
+        "61c4d2e42a1a7013ea844ae34b5df6623b12d88f368de35b568824ba22d593ff"
+      ]
+    },
+    "decks/mobilenet/v4-slide1": {
+      "trajectory": "b803208e0c83e5d7b7784a4c607ee6ffbdf88e5e869615432ddb296e26d86841",
+      "pdf": "ed356077d84c20616465236cf7d0f62e792e95aa3b84c4261a39254ffe8190dc",
+      "replays": [
+        "513d9be72faca151559b0c9800d34e125d095ee522ddba118c4962c6ebb572f3",
+        "9464f0152c7cf0f83321b928ecc0a1e08d34168804ea366d1b3b11db2170b834",
+        "a382b50bd4ae73e99ff849e7507f565d35e7a4f13664deb3db2ed8365b3d70b4",
+        "43cdd25b37e975bdb72c8f64b95666660fc7d5bc1523091fa3dede51ae05ddaf"
+      ]
+    },
+    "decks/fpn/v2-step78": {
+      "trajectory": "9519819369b9c9ef10f45ea668c522352c711fb68e79aeef0cc7d1cd4e2bd61a",
+      "pdf": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "replays": [
+        "d6ffd8abc406e55d7ad4c0ddffdd467d1484ec2c4081dae4376222c15de4f340",
+        "181bba98b88c120177a70b2ecd7e4f99ea9318a83dfaaf3f0410aeaa54295b46",
+        "e72c20ac12acf739dc04f7caaeec78bf2396dc64998aa7582a1d69d29d560134",
+        "ea76db718bcfbb5bbec06f325e5b2cf56df4003e1ddbf06cf33e12a29a932d86",
+        "98504f64a8f152cede272832bbe7e8502c78bb2489b367558bf41e9884ad20a2"
+      ]
+    },
+    "decks/fpn/v4-slide1": {
+      "trajectory": "9071660175ea9c3beca6628014777669fbf73a1bdbeea655c439d45f4998e467",
+      "pdf": "b949040f3839ce0035c367c5538b34c7bad72af952f2e603f30a7201acadbff9",
+      "replays": [
+        "08bd183db67f50d44e944669cc46907e556ca764394ec40b3f45427b83fc6427",
+        "7f45847e05f1d2c8ba82ea6bfa46bedb64847a16abe2b90a0d9b705b931fd0d6",
+        "353fe8c08b58f30c3f9e884de7fca2ea28053a71422e351c0d33939c0550955b",
+        "0e7203d662ccc62e750025af03ae55371259f86cda4d5bfb641a7cc7aaa55dbf"
+      ]
+    },
+    "decks/paper370/v2-step78": {
+      "trajectory": "cd717db772f5e4f9605264d7c4ce647e005e26e04097c3c41919475f31d1a751",
+      "pdf": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "replays": []
+    },
+    "decks/paper370/v4-slide1": {
+      "trajectory": "55eab77c8ef244e82bd98263df21075284f6ad0e65def0a7024391555477e97c",
+      "pdf": "b753cb0cac69330e73171fe4e8ccd8613359226b7afb5a1c834230a218ad531d",
+      "replays": [
+        "6343a16364acde60d1cd56f5a1bf875304216a2a931975ead2a28840b478694d",
+        "d0f388e09e01dcfa660b824c2981c181e147428242ae3b195523a873e26b2e0d"
+      ]
+    }
+  }
+}
