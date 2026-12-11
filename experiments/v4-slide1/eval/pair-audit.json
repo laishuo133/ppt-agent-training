@@ -1,0 +1,136 @@
+{
+  "model": "qwen3.5:35b-a3b-q4_K_M",
+  "inputs_checked": 80,
+  "pairs_checked": 40,
+  "reversed_verified": true,
+  "sides": {
+    "B": 43,
+    "A": 20,
+    "tie": 17
+  },
+  "unique_requests": 80,
+  "totals": {
+    "base": {
+      "v4-slide1": 3,
+      "Tie": 12,
+      "base": 5,
+      "swapped_disagreements": 12,
+      "sign_p": 0.7265625
+    },
+    "v2-step78": {
+      "v4-slide1": 2,
+      "Tie": 13,
+      "v2-step78": 5,
+      "swapped_disagreements": 13,
+      "sign_p": 0.453125
+    }
+  },
+  "logos": {
+    "base": [
+      {
+        "paper": "paper211",
+        "requested": true,
+        "url": "https://openaccess.thecvf.com/img/iccv2025-logo.svg",
+        "embedded_sha256": "8a9b1c02caf106dfc9977d97d30d626d1e8409e4ec47d734942fa388a07a4591"
+      }
+    ],
+    "v2-step78": [
+      {
+        "paper": "maskrcnn",
+        "requested": true,
+        "url": "https://openaccess.thecvf.com/img/ICCVLogo_alpha.png",
+        "embedded_sha256": "ad6cc890c23208d66451d2a6d57e7e87057334cb009fe1e531209c72515cda6d"
+      },
+      {
+        "paper": "paper211",
+        "requested": true,
+        "url": "https://openaccess.thecvf.com/img/iccv2025-logo.svg",
+        "embedded_sha256": "8a9b1c02caf106dfc9977d97d30d626d1e8409e4ec47d734942fa388a07a4591"
+      },
+      {
+        "paper": "paper246",
+        "requested": false,
+        "url": "https://icml.cc/static/core/img/ICML-logo.svg",
+        "embedded_sha256": "a10f9e019d6a2ba9c5a72dc77551d22869098e57b6e55a924a770e48dc16303a"
+      },
+      {
+        "paper": "paper333",
+        "requested": true,
+        "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+        "embedded_sha256": "b377610cb9533920e4d706a839caeb3a918e3b42a1c9e1f31801da5b161f5917"
+      },
+      {
+        "paper": "paper112",
+        "requested": false,
+        "url": "https://iclr.cc/static/core/img/ICLR-logo.svg",
+        "embedded_sha256": "b377610cb9533920e4d706a839caeb3a918e3b42a1c9e1f31801da5b161f5917"
+      }
+    ],
+    "v4-slide1": [
+      {
+        "paper": "paper211",
+        "requested": true,
+        "url": "https://iccv.thecvf.com/static/core/img/iccv-navbar-logo.svg",
+        "embedded_sha256": "68a1224a0e45405dd65aaa0749600b55fd11dcb12488f30bd6efe061d038c04e"
+      }
+    ]
+  },
+  "paired_delivery": {
+    "base": {
+      "all": {
+        "n": 20,
+        "v4": 16,
+        "other": 18,
+        "v4_only": 1,
+        "other_only": 3,
+        "delta": -0.1,
+        "bootstrap_95": [
+          -0.3,
+          0.1
+        ],
+        "p": 0.625
+      },
+      "non_anchor": {
+        "n": 16,
+        "v4": 12,
+        "other": 15,
+        "v4_only": 0,
+        "other_only": 3,
+        "delta": -0.1875,
+        "bootstrap_95": [
+          -0.375,
+          0.0
+        ],
+        "p": 0.25
+      }
+    },
+    "v2-step78": {
+      "all": {
+        "n": 20,
+        "v4": 16,
+        "other": 19,
+        "v4_only": 1,
+        "other_only": 4,
+        "delta": -0.15,
+        "bootstrap_95": [
+          -0.35,
+          0.05
+        ],
+        "p": 0.375
+      },
+      "non_anchor": {
+        "n": 16,
+        "v4": 12,
+        "other": 16,
+        "v4_only": 0,
+        "other_only": 4,
+        "delta": -0.25,
+        "bootstrap_95": [
+          -0.5,
+          -0.0625
+        ],
+        "p": 0.125
+      }
+    }
+  }
+}

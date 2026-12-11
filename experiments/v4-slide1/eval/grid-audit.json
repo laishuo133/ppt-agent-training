@@ -1,0 +1,543 @@
+{
+  "single_trials": 60,
+  "cover_replays": 60,
+  "deck_trials": 6,
+  "deck_pages": 20,
+  "deck_replays": 20,
+  "grid_leaks": 0,
+  "media_items": 79,
+  "unmatched_rasters": 0,
+  "ungrounded_executions": 0,
+  "ungrounded_blocked": 20,
+  "all_products_replayed": true,
+  "items": [
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 6,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 7,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 2,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 6,
+      "grid_observations": 2,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 3,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 3,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 8,
+      "grid_observations": 2,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 0,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 5,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 2,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 0,
+      "clean_preview_reads": 2,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 1,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 0,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 2,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 3,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 1,
+      "independent_replay_pixel_equal": true,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 16,
+      "grid_observations": 5,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 12,
+      "grid_observations": 4,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 15,
+      "grid_observations": 3,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 16,
+      "grid_observations": 1,
+      "clean_preview_reads": 1,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 4,
+      "grid_observations": 3,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    },
+    {
+      "image_reads": 18,
+      "grid_observations": 3,
+      "clean_preview_reads": 0,
+      "ppt_raster_media_checked": 0,
+      "independent_replay_pixel_equal": null,
+      "grid_leaks": 0
+    }
+  ]
+}

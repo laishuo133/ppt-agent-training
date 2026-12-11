@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "001",
+    "sha256": "c48d82016ed86c2d4d83b573695f801a7347aa7f0ad2d8c7dcacd51e6792106b",
+    "title": "SNIP: Bridging Mathematical Symbolic and Numeric Realms with Unified Pre-training",
+    "cohort": "base"
+  },
+  {
+    "id": "002",
+    "sha256": "7dc6ee792ac7e43bf9f8e148baee75f6a2bfc6cc8f952a23f8f18ab5da3fc89d",
+    "title": "YouDream: Generating Anatomically Controllable Consistent Text-to-3D Animals",
+    "cohort": "base"
+  },
+  {
+    "id": "003",
+    "sha256": "4f9bda6d9fe452d11b14f3ea0d8bb019283f20435e41a84fbb36eecb60bbd574",
+    "title": "Enabling Differentially Private Federated Learning for Speech Recognition: Benchmarks, Adaptive Optimizers and Gradient Clipping",
+    "cohort": "base"
+  },
+  {
+    "id": "004",
+    "sha256": "fa54f5632ff430356be7ca638dc11645b31a8a9f387e93fab52ac18a1c52bd44",
+    "title": "Adam Can Converge Without Any Modification On Update Rules",
+    "cohort": "base"
+  },
+  {
+    "id": "005",
+    "sha256": "5b6aba9a303ff727b007b11794913a3ebb51aa9b589608f579e5203774b5077e",
+    "title": "Model Zoos: A Dataset of Diverse Populations of Neural Network Models",
+    "cohort": "base"
+  },
+  {
+    "id": "006",
+    "sha256": "5ecdacc6de1d8f227262ff20747890a15b3ca7bf951f40d34328b6877092d1fd",
+    "title": "Linear Causal Representation Learning from Unknown Multi-node Interventions",
+    "cohort": "base"
+  },
+  {
+    "id": "007",
+    "sha256": "813b9448f4c46c4e2513565f83a24f8b04c0d88f7c741ab6a7a50695b6859445",
+    "title": "A novel notion of barycenter for probability distributions based on optimal weak mass transport",
+    "cohort": "base"
+  },
+  {
+    "id": "008",
+    "sha256": "ae01e55307d1151edff29bae3ca999b2027dd92000e6ff3f4779c4bfb755d3f7",
+    "title": "Soft-Unification in Deep Probabilistic Logic",
+    "cohort": "base"
+  },
+  {
+    "id": "009",
+    "sha256": "c42ad8b272a76753fdd70db2aa53541cec33e79f0d9fe9f8b1f0da91a088e06d",
+    "title": "Scattering Vision Transformer: Spectral Mixing Matters",
+    "cohort": "base"
+  },
+  {
+    "id": "010",
+    "sha256": "4c1a26c300bc5858cbaaab70ec10a9870a9b4e9fbb45e268131c4034162a1461",
+    "title": "Benchmarking Estimators for Natural Experiments: A Novel Dataset and a Doubly Robust Algorithm",
+    "cohort": "base"
+  },
+  {
+    "id": "011",
+    "sha256": "6ca9c84e13a7ce134f380b91ad0e291fea32eb3179365627ec6cf667ce48f156",
+    "title": "Provably Safe Neural Network Controllers via Differential Dynamic Logic",
+    "cohort": "base"
+  },
+  {
+    "id": "012",
+    "sha256": "321655ee1e01b6bedc2de6bc6d6451e31afe34410d255ce7b2326bb1a055df99",
+    "title": "Generating Images with Multimodal Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "013",
+    "sha256": "515decd49bdceff804e4a1d378c397d055bca7207ca27e994691cae7605d0387",
+    "title": "OGC: Unsupervised 3D Object Segmentation from Rigid Dynamics of Point Clouds",
+    "cohort": "base"
+  },
+  {
+    "id": "014",
+    "sha256": "5117497253bb27b011b67108e30846d4a759d945f3997e872ff8ee2554c49e5c",
+    "title": "Unprocessing Seven Years of Algorithmic Fairness",
+    "cohort": "base"
+  },
+  {
+    "id": "015",
+    "sha256": "bfa83c858d511d485c2d94a707eb6232fdd9282c1ed2867761a6a27d34bc0ce2",
+    "title": "Weakly Coupled Deep Q-Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "016",
+    "sha256": "f1eb5908ce0f78bd25c1ae91b93ff15ccc5564377b23785fec2e3e7a654cd03f",
+    "title": "Spontaneous Symmetry Breaking in Generative Diffusion Models",
+    "cohort": "base"
+  },
+  {
+    "id": "017",
+    "sha256": "22456bd2af3b5a142bad55ea5d89deb0f86523e9101265bbad975e7c568072dc",
+    "title": "Core-sets for Fair and Diverse Data Summarization",
+    "cohort": "base"
+  },
+  {
+    "id": "018",
+    "sha256": "5cb1264ad587cc9ac17c1344fecc654e83d4c689902f6d3e6cd5217e7839811d",
+    "title": "Rewiring Neurons in Non-Stationary Environments",
+    "cohort": "base"
+  },
+  {
+    "id": "019",
+    "sha256": "9ba872c19f358c0929200d3cb4b8bff0417d8bed80b07747371cb9b53f02536e",
+    "title": "Barely Random Algorithms and Collective Metrical Task Systems",
+    "cohort": "base"
+  },
+  {
+    "id": "020",
+    "sha256": "6c1cb6ffbc9bbebd13c263c68ad9ed69a8cd6c85fd400ede9eec61abf8e33759",
+    "title": "Explaining the Law of Supply and Demand via Online Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "021",
+    "sha256": "e35c21ec480fecbb4637a3b0894ae7917c00b2d9b73bc64442ac27d06f1e9dfc",
+    "title": "Orthogonal Contrastive Learning for Multi-Representation fMRI Analysis",
+    "cohort": "base"
+  },
+  {
+    "id": "022",
+    "sha256": "51eda90d46938ea724d2649828a7776b82c3eaaf016449e8e5d04c709ca3723f",
+    "title": "Structure-Aware Image Segmentation with Homotopy Warping",
+    "cohort": "base"
+  },
+  {
+    "id": "023",
+    "sha256": "19ce98c0dbbee4c72f5c467bd3085696b3575412ca13a78ddda08d1f9fa37e38",
+    "title": "A Unified Model for Compressed Sensing MRI Across Undersampling Patterns",
+    "cohort": "base"
+  },
+  {
+    "id": "024",
+    "sha256": "680e2a54250dac61ad02969e9f5b459615a4c74228fa942e12ada1392247c4c9",
+    "title": "Blur2Blur: Blur Conversion for Unsupervised Image Deblurring on Unknown Domains",
+    "cohort": "base"
+  },
+  {
+    "id": "025",
+    "sha256": "47ea1ee60482b42a9477bd9996235c88811748ba6f793567349a23e85ccc288e",
+    "title": "Olympus: A Universal Task Router for Computer Vision Tasks",
+    "cohort": "base"
+  },
+  {
+    "id": "026",
+    "sha256": "cace023e6cf47e8a6faf33a4510e10a8432703c3d01aaf443e603897b3ebe829",
+    "title": "Conformal Prediction and MLLM aided Uncertainty Quantification in Scene Graph Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "027",
+    "sha256": "049c8d4c9ee9a31c9b5339fad02f1d46a82954d371cab96d1e6ca5aa1fef3c11",
+    "title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+    "cohort": "base"
+  },
+  {
+    "id": "028",
+    "sha256": "0c290b9edb88d67ddd00c451e25fc8d216518624e08a86fe3f52f04b6026c54b",
+    "title": "CholecTrack20: A Multi-Perspective Tracking Dataset for Surgical Tools",
+    "cohort": "base"
+  },
+  {
+    "id": "029",
+    "sha256": "5e64fcb92183e0b950a7d3c9106c9e79e0f3cb504899f3ae8c4f7f228f2a7870",
+    "title": "DiffAssemble: A Unified Graph-Diffusion Model for 2D and 3D Reassembly",
+    "cohort": "base"
+  },
+  {
+    "id": "030",
+    "sha256": "19aef1448171c920fb6ea519d3e3800ca2ff8877be1f66d48f56bf62b102d045",
+    "title": "FocusMAE: Gallbladder Cancer Detection from Ultrasound Videos with Focused Masked Autoencoders",
+    "cohort": "base"
+  },
+  {
+    "id": "031",
+    "sha256": "7dc99182fe42b5f65f7c61ab8685122335ef7b2325c6f17f62e269dbdb6a1c71",
+    "title": "UniAP: Unifying Inter- and Intra-Layer Automatic Parallelism by Mixed Integer Quadratic Programming",
+    "cohort": "base"
+  },
+  {
+    "id": "032",
+    "sha256": "cb7e50974b89af70cf6dccadd45ec3a57aa1b80d02abe15a9d2012898648059b",
+    "title": "Circumventing shortcuts in audio-visual deepfake detection datasets with unsupervised learning",
+    "cohort": "base"
+  },
+  {
+    "id": "036",
+    "sha256": "2b614c589476375d1d9494639c5885572833e878e6c4e64995d8c6ac39e3a562",
+    "title": "CDDFuse: Correlation-Driven Dual-Branch Feature Decomposition for Multi-Modality Image Fusion",
+    "cohort": "base"
+  },
+  {
+    "id": "037",
+    "sha256": "75e4968e9d0f23e1b3969f6e0d44a332b415d5d944700df7ac5ec8d58e69bb22",
+    "title": "Open Vocabulary Semantic Segmentation with Patch Aligned Contrastive Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "038",
+    "sha256": "7f050cdc4863f7a76a67a17efd878a4a460d750818e35fce509333be4bb1d0da",
+    "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "039",
+    "sha256": "4fb184caf8c1121dc4eb33c8c928ab7944837b4ca327e61bee684753221d09ad",
+    "title": "Gazeformer: Scalable, Effective and Fast Prediction of Goal-Directed Human Attention",
+    "cohort": "base"
+  },
+  {
+    "id": "040",
+    "sha256": "776a5063bc29612042de8d92501602b9eeccac178741d8f5e9e77e6a2a3f5793",
+    "title": "DejaVu: Conditional Regenerative Learning to Enhance Dense Prediction",
+    "cohort": "base"
+  },
+  {
+    "id": "041",
+    "sha256": "b6db4db6d4622949995792c4a1229b2b4f2bbf5421fd09283f6fb4ceb8e17e6d",
+    "title": "Zero-Shot Everything Sketch-Based Image Retrieval, and in Explainable Style",
+    "cohort": "base"
+  },
+  {
+    "id": "042",
+    "sha256": "798fa0caeeba2250fa4324ffb58b65a9f75323856d31e13285f6045a96c48cc3",
+    "title": "Standing Between Past and Future: Spatio-Temporal Modeling for Multi-Camera 3D Multi-Object Tracking",
+    "cohort": "base"
+  },
+  {
+    "id": "043",
+    "sha256": "610dd6efa314675715ab58cb637e56064f7427c1b0abc1f3df5565b958b31ca4",
+    "title": "OpenScene: 3D Scene Understanding with Open Vocabularies",
+    "cohort": "base"
+  },
+  {
+    "id": "044",
+    "sha256": "03e4c64018ef9f4c475c36084029e449c57c077da3d41f18d473dff69893e348",
+    "title": "Few-shot Geometry-Aware Keypoint Localization",
+    "cohort": "base"
+  },
+  {
+    "id": "045",
+    "sha256": "d1a7f8258e84f223c5be4daa4853233bad020f321a3d0b0298437055bde906a3",
+    "title": "Decoupled Semantic Prototypes enable learning from diverse annotation types for semi-weakly segmentation in expert-driven domains",
+    "cohort": "base"
+  },
+  {
+    "id": "046",
+    "sha256": "8ccbe63c4791b488921ad9f734abcb3be8e7133299a87725c70ed9d127738bb5",
+    "title": "DeepMapping2: Self-Supervised Large-Scale LiDAR Map Optimization",
+    "cohort": "base"
+  },
+  {
+    "id": "047",
+    "sha256": "7440719086ecb655117e9d7aa17ed996b6595eaff4a7372f272af6175ad0eebc",
+    "title": "Neural Texture Synthesis with Guided Correspondence",
+    "cohort": "base"
+  },
+  {
+    "id": "048",
+    "sha256": "817620d4498731edf3d692cd498adb8c664e0f64c54374f537504fd3f9130d5c",
+    "title": "MDQE: Mining Discriminative Query Embeddings to Segment Occluded Instances on Challenging Videos",
+    "cohort": "base"
+  },
+  {
+    "id": "049",
+    "sha256": "4748b07f40e24ac1c99c03590d68907fad8f422e5a5aaf5ae9f15d23b3e7d2ad",
+    "title": "Privacy-Preserving Representations are not Enough: Recovering Scene Content from Camera Poses",
+    "cohort": "base"
+  },
+  {
+    "id": "050",
+    "sha256": "3e695131025d2d8d7c21e880f5789786cd523bcae076c646d32f1f4479f53e6b",
+    "title": "Post-Processing Temporal Action Detection",
+    "cohort": "base"
+  },
+  {
+    "id": "051",
+    "sha256": "dd9885f194c41fc4ed3ad00931f462389dfa694316192dde57333feceaff3c7c",
+    "title": "A Strong Baseline for Generalized Few-Shot Semantic Segmentation",
+    "cohort": "base"
+  },
+  {
+    "id": "054",
+    "sha256": "1ccc60f0e7cb4563ae43def4feae0f921ec78f14fbc3d466afc273ef5a907229",
+    "title": "Fake it till you make it: Learning transferable representations from synthetic ImageNet clones",
+    "cohort": "base"
+  },
+  {
+    "id": "056",
+    "sha256": "16bc1058b9ab6427b0d1b4e1c085af4ae947c7d71f11d4bed88c3365acd706ef",
+    "title": "Implicit Neural Head Synthesis via Controllable Local Deformation Fields",
+    "cohort": "base"
+  },
+  {
+    "id": "058",
+    "sha256": "349b33f10530d4d766f1bad54ea7992c3e65a5aeb303daab40442d124b4cfc0b",
+    "title": "Watch or Listen: Robust Audio-Visual Speech Recognition with Visual Corruption Modeling and Reliability Scoring",
+    "cohort": "base"
+  },
+  {
+    "id": "059",
+    "sha256": "1c5ecb45a97374bb66dda794830869d47e9ac1fa0427833dc3e239e9934e1e50",
+    "title": "Shape-Constraint Recurrent Flow for 6D Object Pose Estimation",
+    "cohort": "base"
+  },
+  {
+    "id": "060",
+    "sha256": "cffc0fcecdd99181ae2b28b49819152e5e76a50d9a23ef4077f3134f22c6b447",
+    "title": "Learning 3D Scene Priors with 2D Supervision",
+    "cohort": "base"
+  },
+  {
+    "id": "071",
+    "sha256": "30b0fb03cdc30eb81b4fe64f11d7a1a12df3f97901e90e9a5a70b03894ef00d3",
+    "title": "R²Former: Unified Retrieval and Reranking Transformer for Place Recognition",
+    "cohort": "base"
+  },
+  {
+    "id": "073",
+    "sha256": "a22964ad9242e94b6341082b0cdbfa8174602c76cb457e166e6a5d0602ff1cbf",
+    "title": "vMAP: Vectorised Object Mapping for Neural Field SLAM",
+    "cohort": "base"
+  },
+  {
+    "id": "078",
+    "sha256": "410bc4faa8a0a8ec95010a3d28235407e75e798dd84448d07291c425d538e769",
+    "title": "UDC-VIT: A Real-World Video Dataset for Under-Display Cameras",
+    "cohort": "base"
+  },
+  {
+    "id": "079",
+    "sha256": "8b99940098335a4183ba6ca81e38aeb5cf15789af6581db1a4bd48b4972d8e8b",
+    "title": "AgroBench: Vision-Language Model Benchmark in Agriculture",
+    "cohort": "base"
+  },
+  {
+    "id": "080",
+    "sha256": "6ce2c73f1b02b9ba4f20e9252dd7f64facc1d6e56f1a9c38bbfe8e5b0fb7a047",
+    "title": "Manual-PA: Learning 3D Part Assembly from Instruction Diagrams",
+    "cohort": "base"
+  },
+  {
+    "id": "085",
+    "sha256": "e86be83ee2b36bdbce20621b8e743e5eac63e389d791ee8997eb13073ef56fcd",
+    "title": "Can Language Models Solve Graph Problems in Natural Language?",
+    "cohort": "base"
+  },
+  {
+    "id": "087",
+    "sha256": "6a00c340f4b603081598ee1d798b76e63ffd33dc2042fbdfee383d64c56af04e",
+    "title": "Differentiable Top-k Classification Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "089",
+    "sha256": "067be00ec0d67f0625bdecfdcbf1cfeecf67297e34e2026043ff3a3b6023a0dd",
+    "title": "Flowformer: Linearizing Transformers with Conservation Flows",
+    "cohort": "base"
+  },
+  {
+    "id": "090",
+    "sha256": "8245a04e4d184dfbfc0c7882c7cd80204e491cf967e419bd39d10860db0a0b13",
+    "title": "Staged Training for Transformer Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "094",
+    "sha256": "6e8d6be79fcb513a2567a6c2e04c38229f7fd1cae0ba05766543e6b9815374d9",
+    "title": "ControlFusion: A Controllable Image Fusion Network with Language-Vision Degradation Prompts",
+    "cohort": "base"
+  },
+  {
+    "id": "095",
+    "sha256": "d97efd44d9354162bc4ad9b0d5288952f09a90e99c5da344b2098204b7a8164a",
+    "title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+    "cohort": "base"
+  },
+  {
+    "id": "096",
+    "sha256": "996c016cdc6f09f2c295c844f7635cb7dc24b3b6c134386ea7e0de19db28dc2d",
+    "title": "YOLOE: Real-Time Seeing Anything",
+    "cohort": "base"
+  },
+  {
+    "id": "099",
+    "sha256": "df1ea1a7d74d7a422e80fc0a520de69f6d8fe6d391baa5cc93df5d0f919dd994",
+    "title": "ElasticMM: Efficient Multimodal LLMs Serving with Elastic Multimodal Parallelism",
+    "cohort": "base"
+  },
+  {
+    "id": "100",
+    "sha256": "fe0f31c0c2c7fd9a3a817f672f5c79836a4a6c2faa219fec3abee39b453d9d8f",
+    "title": "GeSubNet: Gene Interaction Inference for Disease Subtype Network Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "101",
+    "sha256": "48e98b614dae0646de30dc28ab4fca9831770ca114e4d37f5cae0dc5cb8e11f8",
+    "title": "Conformal Validity Guarantees Exist for Any Data Distribution (and How to Find Them)",
+    "cohort": "base"
+  },
+  {
+    "id": "102",
+    "sha256": "d47a9198c1f854df1b4017918066245f168e852aaeabdc76191eb29b2684d3cf",
+    "title": "SCOOP: Self-Supervised Correspondence and Optimization-Based Scene Flow",
+    "cohort": "base"
+  },
+  {
+    "id": "103",
+    "sha256": "79750c097bb47a16e9a320c3e48a32c8219da025634627dd5bab03bdbcd643c0",
+    "title": "Miss-ReID: Delivering Robust Multi-Modality Object Re-Identification Despite Missing Modalities",
+    "cohort": "base"
+  },
+  {
+    "id": "104",
+    "sha256": "bdac435f6cd67290f6df6f49aa351c917b57bbf42104f7a29df3ec882bcd9c04",
+    "title": "MAP: Multi-Human-Value Alignment Palette",
+    "cohort": "base"
+  },
+  {
+    "id": "105",
+    "sha256": "780de528f72ff68a553046d974d0bb09b0ab5e1f11ee783e31ff7dfd6b0ed3ad",
+    "title": "Langevin Monte Carlo for Contextual Bandits",
+    "cohort": "base"
+  },
+  {
+    "id": "106",
+    "sha256": "360bc80c783088412cc3daf0153e665c31ae48709c4a1c27e3d3c1f92bc083b2",
+    "title": "Referring Multi-Object Tracking",
+    "cohort": "base"
+  },
+  {
+    "id": "108",
+    "sha256": "fe0314e9017764d4404b291cbee5662908c17753a67896fe2e0f0712d81091d6",
+    "title": "TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis",
+    "cohort": "base"
+  },
+  {
+    "id": "110",
+    "sha256": "714f8db6a5ae772d7d514c3d881c8abbdfac0d2ef8cc1edf8f191f7f30e75fec",
+    "title": "DISC: Learning From Noisy Labels via Dynamic Instance-Specific Selection and Correction",
+    "cohort": "base"
+  },
+  {
+    "id": "113",
+    "sha256": "5291d658bb24ad51bfd8439bed0cf82a9f86df8c30c6c06bcb7769de1c5582a0",
+    "title": "Optimal Clipping and Magnitude-aware Differentiation for Improved Quantization-aware Training",
+    "cohort": "base"
+  },
+  {
+    "id": "116",
+    "sha256": "d7fe7000cacad8fd250e72ee26dc1a33f5fc4ad61cb3dd3482a2759bb0483567",
+    "title": "Improving Probabilistic Diffusion Models With Optimal Diagonal Covariance Matching",
+    "cohort": "base"
+  },
+  {
+    "id": "117",
+    "sha256": "3071cbea250f38ddae4d8a8e80cda79715d48c9323ef27af4580e57ae58669bc",
+    "title": "Does the Data Induce Capacity Control in Deep Learning?",
+    "cohort": "base"
+  },
+  {
+    "id": "118",
+    "sha256": "3803b91f432067844d7ad23d3a2239e2a6bb3a5bb9dc8d248c4e28933fa8a2b8",
+    "title": "Semi-Supervised Learning Made Simple With Self-Supervised Clustering",
+    "cohort": "base"
+  },
+  {
+    "id": "119",
+    "sha256": "0180dd2813094bd01dea037fa8534cafa8514eaf420879a68371ce3a3173cfe4",
+    "title": "LLM Meets Diffusion: A Hybrid Framework for Crystal Material Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "121",
+    "sha256": "9f044af38996ecea8c33ef21ca832393250252ef8e1878faee945f859cef444d",
+    "title": "Efficient Test-Time Model Adaptation without Forgetting",
+    "cohort": "base"
+  },
+  {
+    "id": "122",
+    "sha256": "36e58ec6809b58eec0ab2f78165338eabc8ccc6430210808c55a9bec567d2b22",
+    "title": "HelixSurf: A Robust and Efficient Neural Implicit Surface Learning of Indoor Scenes With Iterative Intertwined Regularization",
+    "cohort": "base"
+  },
+  {
+    "id": "123",
+    "sha256": "8a2e0478b8bc0cec6e3d8395de15c1a9ff40e5361deb51b88c5d50f0665e6aef",
+    "title": "A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "126",
+    "sha256": "b3176906b438710318013f23d76f326c82630b247c5ce935f4084bbf63fc6d43",
+    "title": "Visual-Language Prompt Tuning With Knowledge-Guided Context Optimization",
+    "cohort": "base"
+  },
+  {
+    "id": "127",
+    "sha256": "c0779c3b01ae6844c89779c18456c87260b091c300fcc42fe65fe5d19adca90f",
+    "title": "PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models",
+    "cohort": "base"
+  },
+  {
+    "id": "128",
+    "sha256": "aa0df196a3a90797f5e14e86caf0dab1ac8071aafd2cf8ad66b158bf41d15e5a",
+    "title": "Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues",
+    "cohort": "base"
+  },
+  {
+    "id": "130",
+    "sha256": "9ebef91ade321f4343e00c9c9237d6e197de2d7845c64eff4369c04572e2ab54",
+    "title": "Visual Exemplar Driven Task-Prompting for Unified Perception in Autonomous Driving",
+    "cohort": "base"
+  },
+  {
+    "id": "131",
+    "sha256": "e6ac73e5876f78154e0a42359e37e62044297e5d95f495a3445abbba38868426",
+    "title": "A Simple Image Segmentation Framework via In-Context Examples",
+    "cohort": "base"
+  },
+  {
+    "id": "132",
+    "sha256": "0d372e463e79918be5a8f6fd61cc34bd950a602c1c2169705fa7d16202fd22a9",
+    "title": "Learning to Discover Regulatory Elements for Gene Expression Prediction",
+    "cohort": "base"
+  },
+  {
+    "id": "133",
+    "sha256": "431ea8874dc9c7d04c335609dbd412303f3e6b4bc2225d00188a8e063d22ac84",
+    "title": "Quantifying and Learning Linear Symmetry-Based Disentanglement",
+    "cohort": "base"
+  },
+  {
+    "id": "134",
+    "sha256": "d6bd69389de129e41d051a462bbe688becdd698ebba599c7d22075c9c090a317",
+    "title": "LANIT: Language-Driven Image-to-Image Translation for Unlabeled Data",
+    "cohort": "base"
+  },
+  {
+    "id": "135",
+    "sha256": "613fb73c085af87dedaba0163afe741561f34a6232378c9d237c00d3f8e3fd31",
+    "title": "BertaQA: How Much Do Language Models Know About Local Culture?",
+    "cohort": "base"
+  },
+  {
+    "id": "136",
+    "sha256": "21ad7c6076f36b44386c8b11d2cf16bfbcfa2da6373a43668586ec8082e1ade3",
+    "title": "Latent Bayesian Optimization via Autoregressive Normalizing Flows",
+    "cohort": "base"
+  },
+  {
+    "id": "137",
+    "sha256": "5cfb5b47d71fd3c42e7ea3e5de83a7d5ba948b96b7b278e77b3a6771f0ef3306",
+    "title": "On Collective Robustness of Bagging Against Data Poisoning",
+    "cohort": "base"
+  },
+  {
+    "id": "138",
+    "sha256": "5466f9d9b32247bf1110c686870d84b9c77588c08dd0e13f6fadf5676e364e5f",
+    "title": "Are Data-Driven Explanations Robust Against Out-of-Distribution Data?",
+    "cohort": "base"
+  },
+  {
+    "id": "139",
+    "sha256": "f0614f1e308d3651a4db85f064e100a911ba97f133a6a21a309dc717c4255735",
+    "title": "The Atlas of In-Context Learning: How Attention Heads Shape In-Context Retrieval Augmentation",
+    "cohort": "base"
+  },
+  {
+    "id": "140",
+    "sha256": "635bd649928d3edac56911db8b85367f1586494bed89f2699074e4cfcceda95f",
+    "title": "FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference",
+    "cohort": "base"
+  },
+  {
+    "id": "141",
+    "sha256": "2f20599144652d58617c9893b950ef17a45086796549b8006b322790b47d5d34",
+    "title": "Quantum Theory and Application of Contextual Optimal Transport",
+    "cohort": "base"
+  },
+  {
+    "id": "142",
+    "sha256": "10faec66b562c522729608a50970ad3c470d14e414516e5497fe549bdc945e8d",
+    "title": "Common Pets in 3D: Dynamic New-View Synthesis of Real-Life Deformable Categories",
+    "cohort": "base"
+  },
+  {
+    "id": "143",
+    "sha256": "1259b72a3b6dac8fc9393252fe83f128edacf072e1ac93a53cab47a79f871434",
+    "title": "Adaptive Surrogate Gradients for Sequential Reinforcement Learning in Spiking Neural Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "145",
+    "sha256": "de3986477316e0d885a50a4f48680ad8354c0f46a658c536dd162c3826d11415",
+    "title": "Improving Group Robustness on Spurious Correlation Requires Preciser Group Inference",
+    "cohort": "base"
+  },
+  {
+    "id": "146",
+    "sha256": "d437d6ced3d9562110c6b8f01f0911b70b0f0a8bf20cc3eed8d1537cd771408b",
+    "title": "VILA: Learning Image Aesthetics From User Comments With Vision-Language Pretraining",
+    "cohort": "base"
+  },
+  {
+    "id": "147",
+    "sha256": "30c23fe326eb6ebea2fffbc88d794ff0ea8d5f7b428b960716fbad07f6e02628",
+    "title": "MaxSup: Overcoming Representation Collapse in Label Smoothing",
+    "cohort": "base"
+  },
+  {
+    "id": "148",
+    "sha256": "6eee225846056838881c298ea4a27b5007987968f1fcf5f409272d25d28898c8",
+    "title": "miniCTX: Neural Theorem Proving with (Long-)Contexts",
+    "cohort": "base"
+  },
+  {
+    "id": "149",
+    "sha256": "d20718411a6491ce0a0643beff9a161dea2e285788d889cb665c46d4544cdc5c",
+    "title": "Learning Affinity with Hyperbolic Representation for Spatial Propagation",
+    "cohort": "base"
+  },
+  {
+    "id": "150",
+    "sha256": "62a91f5a7c2bed371cd177c6d26039b157dc02b78ffb865f607c80da0102d0d6",
+    "title": "Unsupervised 3D Point Cloud Representation Learning by Triangle Constrained Contrast for Autonomous Driving",
+    "cohort": "base"
+  },
+  {
+    "id": "151",
+    "sha256": "c99cf25ec246a3343ade1c316557d258efeb815efb5b44f5990c503018ceb29b",
+    "title": "PACE: Marrying generalization in PArameter-efficient fine-tuning with Consistency rEgularization",
+    "cohort": "base"
+  },
+  {
+    "id": "152",
+    "sha256": "47ff62d909ea7ca9ced946f871d71d862b4be59c08079750f75d1143cf5f7d28",
+    "title": "Diffusion in Diffusion: Cyclic One-Way Diffusion for Text-Vision-Conditioned Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "153",
+    "sha256": "1b57e8e7f48f9a369913e6df64648794d2f030d9f8262fa6e4f2e07f89ab239b",
+    "title": "The Unsurprising Effectiveness of Pre-Trained Vision Models for Control",
+    "cohort": "base"
+  },
+  {
+    "id": "154",
+    "sha256": "88fe044fa444482dcf54448086e9383fd3ae6f1477dcfee5946b892a3b4db25d",
+    "title": "Power Bundle Adjustment for Large-Scale 3D Reconstruction",
+    "cohort": "base"
+  },
+  {
+    "id": "155",
+    "sha256": "516cec3dd1f4c0c338fee19aef82a24a4d68a6b65e6207552e9321b2211b61f6",
+    "title": "Masked Gated Linear Unit",
+    "cohort": "base"
+  },
+  {
+    "id": "156",
+    "sha256": "d7da60d19a04bff83a19f87b99df0e48f581cc295f461d21f50afcc1adbe9412",
+    "title": "Channel Vision Transformers: An Image Is Worth 1 x 16 x 16 Words",
+    "cohort": "base"
+  },
+  {
+    "id": "157",
+    "sha256": "d857fed76e0d4ed6f092a058438baa74849f8d3df8570d4a1ccbedcf9a8dcbc0",
+    "title": "Improved StyleGAN-v2 based Inversion for Out-of-Distribution Images",
+    "cohort": "base"
+  },
+  {
+    "id": "158",
+    "sha256": "8ab7fae649b85091795ef31a393fbed462c0b9030ced7fadd41103ccb01158c1",
+    "title": "Implicit 3D Human Mesh Recovery Using Consistency With Pose and Shape From Unseen-View",
+    "cohort": "base"
+  },
+  {
+    "id": "159",
+    "sha256": "161ffa0c3780d5b2c00a1d5612b6ca2740e98ee605a9d8ec0886a7cd832f8937",
+    "title": "Input-to-State Stable Coupled Oscillator Networks for Closed-form Model-based Control in Latent Space",
+    "cohort": "base"
+  },
+  {
+    "id": "160",
+    "sha256": "31190cc2cee65db476c88f48ed8416ec1615b4a92280e00b83cdbbc73ebfa885",
+    "title": "Learning from End User Data with Shuffled Differential Privacy over Kernel Densities",
+    "cohort": "base"
+  },
+  {
+    "id": "161",
+    "sha256": "65ac109d81ae21502f83b58d523fc950e2b9ce7df34a7f72702a63de8fd39fbc",
+    "title": "Modeling Strong and Human-Like Gameplay with KL-Regularized Search",
+    "cohort": "base"
+  },
+  {
+    "id": "162",
+    "sha256": "6f88b8cdadcaf16a7ec6647199509b90468f22de54de2f9e02b5421286de4374",
+    "title": "Few-Shot Class-Incremental Learning via Class-Aware Bilateral Distillation",
+    "cohort": "base"
+  },
+  {
+    "id": "163",
+    "sha256": "07e989bf7e5b6de698ace4075053c77d6cd75897b3e279a111d16ddb564758c1",
+    "title": "Variational Multi-scale Representation for Estimating Uncertainty in 3D Gaussian Splatting",
+    "cohort": "base"
+  },
+  {
+    "id": "164",
+    "sha256": "b136a1abd9f8a32a07120f6872214a6763e6dbe1d097d43b3fcefbe7791326e2",
+    "title": "Progressive Fourier Neural Representation for Sequential Video Compilation",
+    "cohort": "base"
+  },
+  {
+    "id": "165",
+    "sha256": "7a1eaa6855688e0d3e576d636ebacf9e99ebf7dae40d6c4c0899dac348f9827c",
+    "title": "Understanding Robust Generalization in Learning Regular Languages",
+    "cohort": "base"
+  },
+  {
+    "id": "166",
+    "sha256": "035ffb05e927aff864cdae30658605fd5943343af709d62098fdf82227484b2c",
+    "title": "Four-View Geometry With Unknown Radial Distortion",
+    "cohort": "base"
+  },
+  {
+    "id": "167",
+    "sha256": "bbc6b20cbedd88a6a333100609b4967980a8f36e98f73c2c0dd4eeafb9dd9084",
+    "title": "Deep Compositional Phase Diffusion for Long Motion Sequence Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "168",
+    "sha256": "497813590e702417a201fe6cba6226be61bd74d9ec05c83741952a12b5a40624",
+    "title": "On the Role of Attention Heads in Large Language Model Safety",
+    "cohort": "base"
+  },
+  {
+    "id": "169",
+    "sha256": "11bc67965bb0abc741a7c3c8ccc5cd6f3141675304442ca0a1ff7a701dbf675a",
+    "title": "On the Hidden Biases of Policy Mirror Ascent in Continuous Action Spaces",
+    "cohort": "base"
+  },
+  {
+    "id": "170",
+    "sha256": "f58044a54e58b8520e71d0a41019a3bdb5c255d13e41b3dd0a02cae092ac255e",
+    "title": "Where We Are and What We’re Looking At: Query Based Worldwide Image Geo-Localization Using Hierarchies and Scenes",
+    "cohort": "base"
+  },
+  {
+    "id": "171",
+    "sha256": "bbb035f301c92a43330a87a5fbcafb61ecf450803dacc6e22d8dbf367b844983",
+    "title": "Interactive Cross-modal Learning for Text-3D Scene Retrieval",
+    "cohort": "base"
+  },
+  {
+    "id": "172",
+    "sha256": "cafd1648c711f03d2e4b84db8a7fe3ec15daf1eb1b9fd35fa522a56cf3613121",
+    "title": "Quest: Query-centric Data Synthesis Approach for Long-context Scaling of Large Language Model",
+    "cohort": "base"
+  },
+  {
+    "id": "173",
+    "sha256": "a2306914ad0406e43569ede191bc287f51c9b8f4691b8d890e627f7334fd5434",
+    "title": "Cluster-Aware Similarity Diffusion for Instance Retrieval",
+    "cohort": "base"
+  },
+  {
+    "id": "174",
+    "sha256": "4e4105170f543b356fabd983539c7f802f6b7f847269da1d020060162e05009f",
+    "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+    "cohort": "base"
+  },
+  {
+    "id": "175",
+    "sha256": "1cd8950b4c6c35cee595948987d7cc2e6950dcd1d097ab89b2beb0f0a173f1be",
+    "title": "Flat Reward in Policy Parameter Space Implies Robust Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "176",
+    "sha256": "c4591abed28486cae7325d99c4c031c7350e7a2be3a8d0649ce134f7f0a98815",
+    "title": "A State-Distribution Matching Approach to Non-Episodic Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "177",
+    "sha256": "68193f51b5656f9fd400c525983b6a890d5a0abff2c8f610b00ed45f4d78a60b",
+    "title": "ConceptFactory: Facilitate 3D Object Knowledge Annotation with Object Conceptualization",
+    "cohort": "base"
+  },
+  {
+    "id": "178",
+    "sha256": "3ba4f13705fc92c43aefcc0f47a93a231143740961890421f3a1f1476fbc335e",
+    "title": "Reward Design for Justifiable Sequential Decision-Making",
+    "cohort": "base"
+  },
+  {
+    "id": "179",
+    "sha256": "6eb89340219d4df74fdbfa89899ceb6d48bf53f9cce2fffe2519af58497a7a47",
+    "title": "Q-Flow: Generative Modeling for Differential Equations of Open Quantum Dynamics with Normalizing Flows",
+    "cohort": "base"
+  },
+  {
+    "id": "180",
+    "sha256": "080d22d0959d63b62a472747564b2c294fe1de2d04f383062b66999c449f5dfd",
+    "title": "Tighter CMI-Based Generalization Bounds via Stochastic Projection and Quantization",
+    "cohort": "base"
+  },
+  {
+    "id": "181",
+    "sha256": "e5cee7abd745c8ea411f650e4fc729ea5d93e923303cc4c90a6d4792c9e1aa19",
+    "title": "Image Background Serves as Good Proxy for Out-of-distribution Data",
+    "cohort": "base"
+  },
+  {
+    "id": "182",
+    "sha256": "67aae9fe0b8652de1d3ccb36af2b2515b0ddda5139aea4294540e16d0b460a17",
+    "title": "Implicit Bias of Policy Gradient in Linear Quadratic Control: Extrapolation to Unseen Initial States",
+    "cohort": "base"
+  },
+  {
+    "id": "183",
+    "sha256": "30c0fcc97e5c7151bac99b32a07e00c1836c61607ea8c716e4b0c49f3896d8fb",
+    "title": "SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assembly",
+    "cohort": "base"
+  },
+  {
+    "id": "184",
+    "sha256": "f62b1c24e02dcb3cc1d3da00b909e3a4c2d71f9059d947a3e39d34f152d5bb1d",
+    "title": "DeepLTL: Learning to Efficiently Satisfy Complex LTL Specifications for Multi-Task RL",
+    "cohort": "base"
+  },
+  {
+    "id": "185",
+    "sha256": "6ee2a4f9c221aad97fe59e25be7501fe4c5dbf66bfb7aab71daf8a9b3f66b090",
+    "title": "Towards Coherent and Consistent Use of Entities in Narrative Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "186",
+    "sha256": "e529fa7c47f89e6cdf7fc4d1b8307874d2ce7a88627efbc83554e008468edb4f",
+    "title": "ReDi: Rectified Discrete Flow",
+    "cohort": "base"
+  },
+  {
+    "id": "187",
+    "sha256": "bf6adecfa82f3d06b3c893f0e87b3520fde4a627631761c02d8c8d5db398d841",
+    "title": "Inference Scaling for Long-Context Retrieval Augmented Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "188",
+    "sha256": "f743cdc3e1806f9e3a5cf8355e439d6dc1241468a3e0d43539cae6e242c75097",
+    "title": "Optimal Batched Linear Bandits",
+    "cohort": "base"
+  },
+  {
+    "id": "189",
+    "sha256": "1e3594b4b8117789035a6be507eb0212bb35df8c9fc64fd6517d028a20f8b045",
+    "title": "Recurrent Self-Attention Dynamics: An Energy-Agnostic Perspective from Jacobians",
+    "cohort": "base"
+  },
+  {
+    "id": "190",
+    "sha256": "168a59aec1297ee16cdb3e946e051de87d2f5a4c3ace6a5b963316662e7d63c7",
+    "title": "Geometry of Neural Reinforcement Learning in Continuous State and Action Spaces",
+    "cohort": "base"
+  },
+  {
+    "id": "191",
+    "sha256": "44fd8ee33d8fb1d0fe832cb021cf1493f226004e663678505e545cd94b800d3b",
+    "title": "Nonparametric Embeddings of Sparse High-Order Interaction Events",
+    "cohort": "base"
+  },
+  {
+    "id": "192",
+    "sha256": "e34aacee19f984ef1b2b2c3e58051c5da5fac708101b1148826b26ab78e9890c",
+    "title": "Score-based 3D molecule generation with neural fields",
+    "cohort": "base"
+  },
+  {
+    "id": "195",
+    "sha256": "f7f31dbc9e7eb9d583735462cce39263aec8df98b3ce68d296a9ee2cf51610a2",
+    "title": "PEFTDiff: Diffusion-Guided Transferability Estimation for Parameter-Efficient Fine-Tuning",
+    "cohort": "base"
+  },
+  {
+    "id": "197",
+    "sha256": "ee35cfc29fa1609976bf0a7687b6e4e298ba8676f379bc17134be0cdf156e532",
+    "title": "Disentangling Representations through Multi-task Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "198",
+    "sha256": "631b496231faedef13f93a50eb41ef4c94a694f472c415a59a61957add8f080b",
+    "title": "How Private are DP-SGD Implementations?",
+    "cohort": "base"
+  },
+  {
+    "id": "199",
+    "sha256": "594ca31fb530504b546130ae33e9de4eac3a76e7fdcf8ad327c27e8fe9f02e56",
+    "title": "Statistical Insights into HSIC in High Dimensions",
+    "cohort": "base"
+  },
+  {
+    "id": "200",
+    "sha256": "2fcc8305ec3d4e998fbd5a6b6dca55a5fc5ce366d578ec3a958be423abc332b4",
+    "title": "Infusing Self-Consistency into Density Functional Theory Hamiltonian Prediction via Deep Equilibrium Models",
+    "cohort": "base"
+  },
+  {
+    "id": "205",
+    "sha256": "c021e0d22e67356059c843891a3845e863703070751bba5b0f4476466bd14875",
+    "title": "Instructing Goal-Conditioned Reinforcement Learning Agents with Temporal Logic Objectives",
+    "cohort": "base"
+  },
+  {
+    "id": "206",
+    "sha256": "5fe409b0cb8c5b647c4212e4a1eb2c0f00f47659c41bfb8914e7b9dc75c131e9",
+    "title": "Studying K-FAC Heuristics by Viewing Adam through a Second-Order Lens",
+    "cohort": "base"
+  },
+  {
+    "id": "207",
+    "sha256": "d6500529fe230d45690c74b75b831b9cff5d01d9ddaf699a96b9b877080b37d3",
+    "title": "Understanding and Improving Ensemble Adversarial Defense",
+    "cohort": "base"
+  },
+  {
+    "id": "208",
+    "sha256": "e681ce36510aebbca5ddf3f32a2b735f280c34936c0c332cd34fceb55f5ccae9",
+    "title": "M$^3$GPT: An Advanced Multimodal, Multitask Framework  for Motion Comprehension and Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "209",
+    "sha256": "69b91e6404552372b81f610c1dcf2b94b9c8ea523be700eaeee9ba2b4bb109d4",
+    "title": "Learning Structure-from-Motion with Graph Attention Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "210",
+    "sha256": "5adb2621b9d0be39b43c84acabf7797462585b2887936a4535c0c148157a4dd6",
+    "title": "ShiftwiseConv: Small Convolutional Kernel with Large Kernel Effect",
+    "cohort": "base"
+  },
+  {
+    "id": "212",
+    "sha256": "a5b080b31142910c3fe8b96b5fd7b5d6ceaab93875af15523e882020906c27bd",
+    "title": "GraphCare: Enhancing Healthcare Predictions with Personalized Knowledge Graphs",
+    "cohort": "base"
+  },
+  {
+    "id": "216",
+    "sha256": "7ba40a0dc930ed8f5905c43535262e7ac13a41640a0ae0294bf6d69172bae4e6",
+    "title": "Mixture of neural fields for heterogeneous reconstruction in cryo-EM",
+    "cohort": "base"
+  },
+  {
+    "id": "218",
+    "sha256": "b681ecbd5df99de218785a04a1b1e74fb0088bb17cb27f97fb482aeea8d714b1",
+    "title": "Blood Flow Speed Estimation with Optical Coherence Tomography Angiography Images",
+    "cohort": "base"
+  },
+  {
+    "id": "220",
+    "sha256": "5e5a214e24053915cc481b062c947b9c6996bdc771501c2a9fc6fa57a6b1fadd",
+    "title": "TACTiS-2: Better, Faster, Simpler Attentional Copulas for Multivariate Time Series",
+    "cohort": "base"
+  },
+  {
+    "id": "225",
+    "sha256": "ada2b72ce684219a2831baacecba12d93760d8429141ba11de54fdb987719418",
+    "title": "Simple Semantic-Aided Few-Shot Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "226",
+    "sha256": "0f448a9af1374387322a61cd34fa2048c8e52f31543defe2dc212c34e0c24b6b",
+    "title": "GenVDM: Generating Vector Displacement Maps From a Single Image",
+    "cohort": "base"
+  },
+  {
+    "id": "233",
+    "sha256": "fdd342db36db5f7c1a7cd5daf7291c3ad6eea7a7918ea355971cfff995a79389",
+    "title": "A2XP: Towards Private Domain Generalization",
+    "cohort": "base"
+  },
+  {
+    "id": "243",
+    "sha256": "2bc7a37568c4c2e98fa6ab1d232499bd44c3c07e356e23a83576d00596cd4688",
+    "title": "Enhancing Numerical Prediction of MLLMs with Soft Labeling",
+    "cohort": "base"
+  },
+  {
+    "id": "245",
+    "sha256": "eb860c0c319f8efc87a1ed52443e99aba98de33f36a567632992aae7aa06f797",
+    "title": "A Benchmark for Semantic Sensitive Information in LLMs Outputs",
+    "cohort": "base"
+  },
+  {
+    "id": "250",
+    "sha256": "5e528ef3b80d939a5a3ee8ec89cd386c403c228e1da32d983b4e2141a224972c",
+    "title": "Seeing is Not Believing: Adversarial Natural Object Optimization for Hard-Label 3D Scene Attacks",
+    "cohort": "base"
+  },
+  {
+    "id": "253",
+    "sha256": "3e3dbe62510f768da4e2ef0b15a9b52e1337459e8a682382ca8c78f94136f013",
+    "title": "Generating Less Certain Adversarial Examples Improves Robust Generalization",
+    "cohort": "base"
+  },
+  {
+    "id": "258",
+    "sha256": "037087025097c309639ec7b21106ceafda6b18e25ddbd8b194a86a9a25167cce",
+    "title": "Rethinking Decoder Design: Improving Biomarker Segmentation Using Depth-to-Space Restoration and Residual Linear Attention",
+    "cohort": "base"
+  },
+  {
+    "id": "261",
+    "sha256": "004bc69f9a2085b824a2ccce3d24f6d8b02afdee5d0791a9fd2789eafdd22e70",
+    "title": "Fast Feedforward 3D Gaussian Splatting Compression",
+    "cohort": "base"
+  },
+  {
+    "id": "263",
+    "sha256": "74be7db28a74ac9b9fb96de4d840873b7d074f033992621a01f7d21bfa5a0d0f",
+    "title": "Hierarchical Integration Diffusion Model for Realistic Image Deblurring",
+    "cohort": "base"
+  },
+  {
+    "id": "264",
+    "sha256": "dd7118b76920f620682ee9489af36409a4dc9470f42a4a4880134b3bef394178",
+    "title": "Structured Multi-Track Accompaniment Arrangement via Style Prior Modelling",
+    "cohort": "base"
+  },
+  {
+    "id": "268",
+    "sha256": "34dd2a08985606feb6d2f7cadafcb301ddb4a1382620c17e28705b0061084345",
+    "title": "Augmenting Transformers with Recursively Composed Multi-grained Representations",
+    "cohort": "base"
+  },
+  {
+    "id": "271",
+    "sha256": "1d0fca59038c6c16c7263fc1779cce0f8007883ea5e7c86391261b31d7aa84f5",
+    "title": "Noether Embedding: Efficient Learning of Temporal Regularities",
+    "cohort": "base"
+  },
+  {
+    "id": "274",
+    "sha256": "a372d21205be78dac85cce1a64e428e9bfe7d5a4c8518348e8485149961dbce3",
+    "title": "Cross-modal Information Flow in Multimodal Large Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "278",
+    "sha256": "460046fa29ff6c63a20802a40615b095493143aed7f265d7297bffd4fd07971b",
+    "title": "Efficient Online Set-valued Classification with Bandit Feedback",
+    "cohort": "base"
+  },
+  {
+    "id": "279",
+    "sha256": "addf320fa3d04d252cca0740273327b42b1f535a966f614a122d22aa5979f25a",
+    "title": "XAGen: 3D Expressive Human Avatars Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "282",
+    "sha256": "df45c15496fcddfaee7ac833e845e49d04c0ae1e688c4f43bb2f217dc697d122",
+    "title": "CARE Transformer: Mobile-Friendly Linear Visual Transformer via Decoupled Dual Interaction",
+    "cohort": "base"
+  },
+  {
+    "id": "285",
+    "sha256": "a9dc1bcdd8e305ccdee65be2375ebce7dcfd57611d9fe65ba87dd432ea0117a8",
+    "title": "ANaGRAM: A Natural Gradient Relative to Adapted Model for efficient PINNs learning",
+    "cohort": "base"
+  },
+  {
+    "id": "286",
+    "sha256": "de894c1a2b41d0b3b1dcfc5907dc44237c1e5e79d9a4dc4ff14c5d25994cc3ed",
+    "title": "Rethinking Optimization and Architecture for Tiny Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "289",
+    "sha256": "2ff4c5698699c2e9c753107d66f460433af95296e725c50d1f703e34efa36922",
+    "title": "AdaShift: Learning Discriminative Self-Gated Neural Feature Activation With an Adaptive Shift Factor",
+    "cohort": "base"
+  },
+  {
+    "id": "295",
+    "sha256": "12fb297fbfab0b5bb25bb84bce9340c89fef587e65148221964cc2233c42836a",
+    "title": "AdaptSSR: Pre-training User Model with Augmentation-Adaptive Self-Supervised Ranking",
+    "cohort": "base"
+  },
+  {
+    "id": "299",
+    "sha256": "07aaa86599c5f6e93cbb871b3ea6a2b3224f2d6be107635b2574ab2b73249eaa",
+    "title": "Test-Time Retrieval-Augmented Adaptation for Vision-Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "303",
+    "sha256": "910a73ee27334e80af36155ac7195943b8944d3c63f216fdf9ad797b7d40b51b",
+    "title": "Tackling Heavy-Tailed Rewards in Reinforcement Learning with Function Approximation: Minimax Optimal and Instance-Dependent Regret Bounds",
+    "cohort": "base"
+  },
+  {
+    "id": "304",
+    "sha256": "1681824eb75f460dbec0cee3457a7ec7b157553b2f3a11cf259e16cb1c858d7c",
+    "title": "Semi-supervised Multi-label Learning with Balanced Binary Angular Margin Loss",
+    "cohort": "base"
+  },
+  {
+    "id": "308",
+    "sha256": "9d268ed15b1c4b50d4a6c6163b0dd4c470d8df08a6858a139ea7226401f94375",
+    "title": "Frozen Transformers in Language Models Are Effective Visual Encoder Layers",
+    "cohort": "base"
+  },
+  {
+    "id": "309",
+    "sha256": "9480a3b899655f6fe2388ca561f5e73fef1d02904f4c965f0c9319a3cd524cf4",
+    "title": "Strength Estimation and Human-Like Strength Adjustment in Games",
+    "cohort": "base"
+  },
+  {
+    "id": "311",
+    "sha256": "523578391167bc114d26f9f643160ce9fc02e92525bd6ae0978e595f507cdf35",
+    "title": "Efficient Test-Time Adaptation for Super-Resolution with Second-Order Degradation and Reconstruction",
+    "cohort": "base"
+  },
+  {
+    "id": "315",
+    "sha256": "2b80a1bd34881199e42031bdaee2e2b0d048cae549786956b545d3ee1a2743de",
+    "title": "Robust Test-Time Adaptation for Single Image Denoising Using Deep Gaussian Prior",
+    "cohort": "base"
+  },
+  {
+    "id": "317",
+    "sha256": "aee620d578532e7ebe09136e9c85452dac7365c97f6c1fbb046c87250687a451",
+    "title": "GRAIN: Exact Graph Reconstruction from Gradients",
+    "cohort": "base"
+  },
+  {
+    "id": "318",
+    "sha256": "e22b9a852963413a21935924ddd572a325c1de42c814b6baef1eb4f9433662b2",
+    "title": "Is Epistemic Uncertainty Faithfully Represented by Evidential Deep Learning Methods?",
+    "cohort": "base"
+  },
+  {
+    "id": "320",
+    "sha256": "103d4ff5cd756cd94c763233d4dfcfbc47df5a9de538939ba6a00bb9d74e86f0",
+    "title": "The Best of Both Worlds: On the Dilemma of Out-of-distribution Detection",
+    "cohort": "base"
+  },
+  {
+    "id": "321",
+    "sha256": "5606bdfb779ed43bcad5336825dc8a70f5d8f7172920570c98f816eee717b448",
+    "title": "DeCoTR: Enhancing Depth Completion with 2D and 3D Attentions",
+    "cohort": "base"
+  },
+  {
+    "id": "324",
+    "sha256": "31edeb7b226812249fa99c8851fd5051b6904ca95b503663d53fb99f6d77194a",
+    "title": "Compositional Preference Models for Aligning LMs",
+    "cohort": "base"
+  },
+  {
+    "id": "326",
+    "sha256": "413995a4628925618c8ad405db96d981a4efb08a2f8b6db1b526124689b70ef1",
+    "title": "Adversarially Robust Deep Multi-View Clustering: A Novel Attack and Defense Framework",
+    "cohort": "base"
+  },
+  {
+    "id": "332",
+    "sha256": "e65f8ebc1eeb4397397800283f55b28381c778eccee2f11cdbabb182b9d9e967",
+    "title": "Mind Your Augmentation: The Key to Decoupling Dense Self-Supervised Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "334",
+    "sha256": "d539de732ffed5651867e4e1be658676f9ee023eddfc9ecbf35c206de4fbcc93",
+    "title": "A New Computationally Efficient Algorithm to solve Feature Selection for Functional Data Classification in High-dimensional Spaces",
+    "cohort": "base"
+  },
+  {
+    "id": "337",
+    "sha256": "54eaa46f788abc03c2559e251ed753c90fd1e8b7f13f45b28f1a70df1933de86",
+    "title": "Holodeck: Language Guided Generation of 3D Embodied AI Environments",
+    "cohort": "base"
+  },
+  {
+    "id": "338",
+    "sha256": "7112594aaae29a2ed58dd78e9636f133b51f2c4cc7bf685a73855994ead43477",
+    "title": "Language-Guided Image Tokenization for Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "339",
+    "sha256": "f36be1118ac586064425890abd9dc9521e0b510b3c95c3c8b89273b2f3d600f6",
+    "title": "Visual Modality Prompt for Adapting Vision-Language Object Detectors",
+    "cohort": "base"
+  },
+  {
+    "id": "340",
+    "sha256": "49624c1a0fc989dfc2966c4e1fb64ce3467076d86439506fcb8905210a3ec6f9",
+    "title": "Convolution Meets LoRA: Parameter Efficient Finetuning for Segment Anything Model",
+    "cohort": "base"
+  },
+  {
+    "id": "341",
+    "sha256": "5e69c2ec25829978a9437564c41232ef5584531e2d7f38e52ce6f95edf2892af",
+    "title": "Sensor-Invariant Tactile Representation",
+    "cohort": "base"
+  },
+  {
+    "id": "345",
+    "sha256": "9b4adf4ad35b0fd8ab4f13ee360bbb4a19ce7f775a63ff301edcacdfb1267a61",
+    "title": "Neural Redshift: Random Networks are not Random Functions",
+    "cohort": "base"
+  },
+  {
+    "id": "349",
+    "sha256": "d653d4cbb6ccedf299e11809b0c0361a4adf32d67c975f37247af0f43c098278",
+    "title": "ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities",
+    "cohort": "base"
+  },
+  {
+    "id": "351",
+    "sha256": "506e1f8f15ff03f716dd248943b6be7fb432f6bf2d2899a1d596f8779394e627",
+    "title": "GALOPA: Graph Transport Learning with Optimal Plan Alignment",
+    "cohort": "base"
+  },
+  {
+    "id": "352",
+    "sha256": "a729dec371ccdf5705d89915d720271d1bdd35a1cf3998c7db65db8891c51140",
+    "title": "Can Large Language Model Agents Simulate Human Trust Behavior?",
+    "cohort": "base"
+  },
+  {
+    "id": "354",
+    "sha256": "d680aa860d12196d21a30033415179470c8aff0e9e33c2943056e96830091a05",
+    "title": "ATP: Adaptive Threshold Pruning for Efficient Data Encoding in Quantum Neural Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "358",
+    "sha256": "1987b4dfe07ed761a5c579697222439666620100d99953cc2f4abef3f1ec1c25",
+    "title": "Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "359",
+    "sha256": "17f40e3682ccb730e197f012509f8c47ed77a06125a15e10802a14bcbc9eb122",
+    "title": "Dynamic Personalized Federated Learning with Adaptive Differential Privacy",
+    "cohort": "base"
+  },
+  {
+    "id": "360",
+    "sha256": "e722d82b85d5bf128ed5b4fbdecdb841681d1d55f9b1c07f325e2f0db27a74b6",
+    "title": "Optimization Can Learn Johnson Lindenstrauss Embeddings",
+    "cohort": "base"
+  },
+  {
+    "id": "366",
+    "sha256": "8618ccea85d2790ff8c94357020cf900677bde0c538a1ab2f63ed9f32333bb8b",
+    "title": "Efficient Error Certification for Physics-Informed Neural Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "368",
+    "sha256": "f337bbc1fbc1b6c263102bb86b3a76f675f9a0a658b51148b3733367c6f7ee42",
+    "title": "A Hitchhiker's Guide to Fine-Grained Face Forgery Detection Using Common Sense Reasoning",
+    "cohort": "base"
+  },
+  {
+    "id": "376",
+    "sha256": "39626cb2a2f8f26a3fdb134c6f35dae7091b801cea8a8951ecb0e10f13ba29de",
+    "title": "Retrieval-Retro: Retrieval-based Inorganic Retrosynthesis with Expert Knowledge",
+    "cohort": "base"
+  },
+  {
+    "id": "377",
+    "sha256": "51036ff770825d1cb859972a4c65d5eb2f794064547fa3ee3b5cabd6bb184e4f",
+    "title": "Visual Programming for Zero-shot Open-Vocabulary 3D Visual Grounding",
+    "cohort": "base"
+  },
+  {
+    "id": "382",
+    "sha256": "ebdf303d8f708257ca35289700a8e69f2cf7a49b8738092abaa1f3b8159e1b39",
+    "title": "The ToMCAT Dataset",
+    "cohort": "base"
+  },
+  {
+    "id": "384",
+    "sha256": "9840aa29bd99d6cd07477d14bcb14f00573a8f9e3124d02f3aaff5a32eadad18",
+    "title": "Frozen Feature Augmentation for Few-Shot Image Classification",
+    "cohort": "base"
+  },
+  {
+    "id": "385",
+    "sha256": "95178f283f2eca7c3eb35e23a6a4d09827bb53c3d81fea6abe931042af7aba88",
+    "title": "Horizon-Free Regret for Linear Markov Decision Processes",
+    "cohort": "base"
+  },
+  {
+    "id": "386",
+    "sha256": "a3a68e06aaff32913db11d05a439c2587eb5ad239a4350c155d5770406307c00",
+    "title": "PharmacoMatch: Efficient 3D Pharmacophore Screening via Neural Subgraph Matching",
+    "cohort": "base"
+  },
+  {
+    "id": "387",
+    "sha256": "c7db2624294f877f7addb18b45563a535879b0c9185a266f27bfffc755b56501",
+    "title": "Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling",
+    "cohort": "base"
+  },
+  {
+    "id": "389",
+    "sha256": "b0becab261798f24234a51a659b4007cc2205e9af0582c3edf68da5a085ed913",
+    "title": "Parallelizing Model-based Reinforcement Learning Over the Sequence Length",
+    "cohort": "base"
+  },
+  {
+    "id": "390",
+    "sha256": "aadf7c3f32bce9d88c960ed1237a07197b0e5b624793548afd306b8124a7247d",
+    "title": "Learning to Segment Referred Objects from Narrated Egocentric Videos",
+    "cohort": "base"
+  },
+  {
+    "id": "393",
+    "sha256": "a690d14fcc37db82bdc4c1e1758bee2102f91659e1979853c107ff6568a61501",
+    "title": "Self-Correcting Self-Consuming Loops for Generative Model Training",
+    "cohort": "base"
+  },
+  {
+    "id": "399",
+    "sha256": "04448d796dce0db2704e6009feaa37970f9237193561cebe429448c3dec61a20",
+    "title": "Understanding MLP-Mixer as a wide and sparse MLP",
+    "cohort": "base"
+  },
+  {
+    "id": "403",
+    "sha256": "939a38b74691a85726e3ea5305d489882ef8d60cdc951331a8266150f8268bb7",
+    "title": "Vanishing Gradients in Reinforcement Finetuning of Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "406",
+    "sha256": "b0b7e384d0deb853a8775850bf989f2a2272171c9e3030dd9c5f36bfcf150335",
+    "title": "Creating Multi-Level Skill Hierarchies in Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "407",
+    "sha256": "a5725778d174e280a7e88011052678426d68e75cde5fd577bbfe868d5dd0895e",
+    "title": "MAViL: Masked Audio-Video Learners",
+    "cohort": "base"
+  },
+  {
+    "id": "408",
+    "sha256": "0b8089e5b692d3352484b9ae83ad73f3581dbe43a4d593940cd25b366a964d8e",
+    "title": "Unsupervised 3D Structure Inference from Category-Specific Image Collections",
+    "cohort": "base"
+  },
+  {
+    "id": "409",
+    "sha256": "6eff86af10e41e42fb34144c46853087bd9403066c4f6facb3ec133b594f18e7",
+    "title": "Negatively Correlated Ensemble Reinforcement Learning for Online Diverse Game Level Generation",
+    "cohort": "base"
+  },
+  {
+    "id": "412",
+    "sha256": "90b5f9c2ca12725b7062de5fb5edfb419f712198160082037b0734cd989ad0a1",
+    "title": "Context Shift Reduction for Offline Meta-Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "413",
+    "sha256": "dcb81b121dcd46ae36fdcbf4690d409f9257c55fccf4794b0253e49cc31ecf0b",
+    "title": "Resfusion: Denoising Diffusion Probabilistic Models for Image Restoration Based on Prior Residual Noise",
+    "cohort": "base"
+  },
+  {
+    "id": "414",
+    "sha256": "43fb13ff6a17cd1cf3b8ad5d07230241a8fe33b4e5d1c8e4b560a89475a4b436",
+    "title": "Towards Assessing and Benchmarking Risk-Return Tradeoff of Off-Policy Evaluation",
+    "cohort": "base"
+  },
+  {
+    "id": "415",
+    "sha256": "da99a90a2828b09cda76911c6c940a633479cdc497630458b1a78c54fea0ecef",
+    "title": "Privacy-Aware Lifelong Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "418",
+    "sha256": "1d0e28d7ef01c9668bf089d115c48f5ce3f9318e7c5fc87dc5b979443c657b56",
+    "title": "FVEL: Interactive Formal Verification Environment with Large Language Models via Theorem Proving",
+    "cohort": "base"
+  },
+  {
+    "id": "420",
+    "sha256": "d13940cc24afb2d3de532bec8c3b520cfc738e4b2d9c3b4c69e6814c90db5b6e",
+    "title": "Controllable Blur Data Augmentation Using 3D-Aware Motion Estimation",
+    "cohort": "base"
+  },
+  {
+    "id": "421",
+    "sha256": "3c424683365a832f7560e14bda94fcf88bce5d774597892bd3fb5520fc0c2385",
+    "title": "Individualized Privacy Accounting via Subsampling with Applications in Combinatorial Optimization",
+    "cohort": "base"
+  },
+  {
+    "id": "423",
+    "sha256": "afada6bad0edfe72904724e3ac9207e9826fdba7384d3945dd60eb72afab97bb",
+    "title": "Label Alignment Regularization for Distribution Shift",
+    "cohort": "base"
+  },
+  {
+    "id": "425",
+    "sha256": "deecc81ed2b1cd81a8d06bf307866ac00f517a7c39fa0a77fafd98d5ecac3400",
+    "title": "Multi-Dimensional Conformal Prediction",
+    "cohort": "base"
+  },
+  {
+    "id": "430",
+    "sha256": "92c2607366159059aebbdde891c85cd73f0e347e495beba4ae642c021807f33c",
+    "title": "Learning to Search from Demonstration Sequences",
+    "cohort": "base"
+  },
+  {
+    "id": "432",
+    "sha256": "9fa1b264cad800942e64911fc8b0b3fa1cb80391ed9c4abf5719c0e15416a08d",
+    "title": "Benchmarking Robustness of Adaptation Methods on Pre-trained Vision-Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "433",
+    "sha256": "4717e254352df8e3c59b39aa8afa33dbf46c96fc8e3ccfcffab5f9fd56191c91",
+    "title": "SPRINQL: Sub-optimal Demonstrations driven Offline Imitation Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "434",
+    "sha256": "3ac8fc712abc7a9474cbc288ff1b45b221706dacef526712547a4c05c6120221",
+    "title": "Xformer: Hybrid X-Shaped Transformer for Image Denoising",
+    "cohort": "base"
+  },
+  {
+    "id": "435",
+    "sha256": "9f1e991395f05ea3ec09d9f554eac6ea3082896546c4796a1fd6a3a632e6a244",
+    "title": "ChartMoE: Mixture of Diversely Aligned Expert Connector for Chart Understanding",
+    "cohort": "base"
+  },
+  {
+    "id": "439",
+    "sha256": "1e1051224265047c84b64a6734795afe5a816bf59688ab76f5232a18ef61a42a",
+    "title": "Soft Mixture Denoising: Beyond the Expressive Bottleneck of Diffusion Models",
+    "cohort": "base"
+  },
+  {
+    "id": "441",
+    "sha256": "4460a785d7e1dda848597132c1a73d3b859fd2f03f40eccc1f2ace54c7144844",
+    "title": "Convergence Analysis of Sequential Federated Learning on Heterogeneous Data",
+    "cohort": "base"
+  },
+  {
+    "id": "446",
+    "sha256": "bb9eb79d66a701c420aaea97b9bba64ee05ece80769fbb1b049dc27dcec6c956",
+    "title": "Tandem Transformers for Inference Efficient LLMs",
+    "cohort": "base"
+  },
+  {
+    "id": "448",
+    "sha256": "eb4ae14e26a699bba422c169c2f17763a32db01c0742ca2964513c3f57d78888",
+    "title": "Intruding with Words: Towards Understanding Graph Injection Attacks at the Text Level",
+    "cohort": "base"
+  },
+  {
+    "id": "454",
+    "sha256": "e1883ffdc4a53922df5fa8c1ce78fd0407f9b9222b7c33e93f7c55ca1d906d67",
+    "title": "Learning vector fields of differential equations on manifolds with geometrically constrained operator-valued kernels",
+    "cohort": "base"
+  },
+  {
+    "id": "457",
+    "sha256": "cf7eb79e0fd80ebf5ded24368539f51452a52b4785ff90fd1e6a8c509640a1dc",
+    "title": "On Error Propagation of Diffusion Models",
+    "cohort": "base"
+  },
+  {
+    "id": "460",
+    "sha256": "cf856b9e083785628fb52e7ddc94e8db86dc02c6318628befe497e4c63f345da",
+    "title": "The Power of Hard Attention Transformers on Data Sequences: A formal language theoretic perspective",
+    "cohort": "base"
+  },
+  {
+    "id": "461",
+    "sha256": "41b23c2552e58782ed240c574275335e1907bb57ef92f11370a438ebebc4165f",
+    "title": "Does CLIP’s generalization performance mainly stem from high train-test similarity?",
+    "cohort": "base"
+  },
+  {
+    "id": "463",
+    "sha256": "201664ab261eee4fdcf9056745b2491529efead92a892fe6f649659b3f6294b8",
+    "title": "xMIL: Insightful Explanations for Multiple Instance Learning in Histopathology",
+    "cohort": "base"
+  },
+  {
+    "id": "472",
+    "sha256": "c461a15295451891771cdc1fc553f731701de1199b639f1b0e59d859c464f320",
+    "title": "Conformal Alignment: Knowing When to Trust Foundation Models with Guarantees",
+    "cohort": "base"
+  },
+  {
+    "id": "473",
+    "sha256": "87201285a9610e05ac903c771cafa8f11d3b8df3a66327b1366b3fef6e29a215",
+    "title": "Chameleon: Increasing Label-Only Membership Leakage with Adaptive Poisoning",
+    "cohort": "base"
+  },
+  {
+    "id": "475",
+    "sha256": "4cdf4aaafbe1b84f1ecf593b59083d3bef442c12adfca198920a4b2766d3597a",
+    "title": "Your Diffusion Model is Secretly a Noise Classifier and Benefits from Contrastive Training",
+    "cohort": "base"
+  },
+  {
+    "id": "477",
+    "sha256": "766ae2507dc541c397ab37ca78bcf6c3741282439a4f1cf9e5ff6b67b8cff853",
+    "title": "Mutual Reasoning Makes Smaller LLMs Stronger Problem-Solver",
+    "cohort": "base"
+  },
+  {
+    "id": "478",
+    "sha256": "2238cc1c749bd0f2c2c191f4fcaa584fa75df2c6e8a3e93008d04aee5c81f92a",
+    "title": "Learning Better Representations From Less Data For Propositional Satisfiability",
+    "cohort": "base"
+  },
+  {
+    "id": "479",
+    "sha256": "dea4e476c201c8c426e90fabe0e15a3d5e328b8189b0d47c37c4145381ff0d4a",
+    "title": "Leveraging augmented-Lagrangian techniques for differentiating over infeasible quadratic programs in machine learning",
+    "cohort": "base"
+  },
+  {
+    "id": "481",
+    "sha256": "0fdd9336aad74c9a239b714fcbe0140da7dccca0639e346b6f2f7427b44a5491",
+    "title": "Transferable Boltzmann Generators",
+    "cohort": "base"
+  },
+  {
+    "id": "482",
+    "sha256": "0a9e30ce884cba567fe042bd143b9af7955d1f34fba5f12fa785ab49b1dece0e",
+    "title": "PhyloGFN: Phylogenetic inference with generative flow networks",
+    "cohort": "base"
+  },
+  {
+    "id": "483",
+    "sha256": "c3d372e316d0ae8568ce0cac0f7f620ce618c166e8a8ff19993a404ac0bc83a5",
+    "title": "You Only Cache Once: Decoder-Decoder Architectures for Language Models",
+    "cohort": "base"
+  },
+  {
+    "id": "486",
+    "sha256": "2fb38508514209c0e708eece9725644f92e5ced452fbf2e1e6a400ad0d88ff38",
+    "title": "On the Effects of Data Scale on UI Control Agents",
+    "cohort": "base"
+  },
+  {
+    "id": "487",
+    "sha256": "234880f677eadf254c1d4d64bc476a57c830986b6648af1930f7ea13569ed8b2",
+    "title": "Pin-Tuning: Parameter-Efficient In-Context Tuning for Few-Shot Molecular Property Prediction",
+    "cohort": "base"
+  },
+  {
+    "id": "488",
+    "sha256": "374bbd87435d49d8b9cc99545cac11c369c898bd2b7f609eaab9d604606417b7",
+    "title": "Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies",
+    "cohort": "base"
+  },
+  {
+    "id": "076",
+    "sha256": "ea58db8ff352db1b2efcf93cb50d5ff93ea5bb9da377ef388ece07a5b7e11b76",
+    "title": "Towards Building Self-Aware Object Detectors via Reliable Uncertainty Quantification and Calibration",
+    "cohort": "base"
+  },
+  {
+    "id": "077",
+    "sha256": "65ef7d5775b651bea63e76a01c786c2913d83d6ceff94826c9538c55acaf9658",
+    "title": "A New Dataset Based on Images Taken by Blind People for Testing the Robustness of Image Classification Models Trained for ImageNet Categories",
+    "cohort": "base"
+  },
+  {
+    "id": "081",
+    "sha256": "caba23c8dd03944f5c8bd607e6163691de16ff98d852d7bec97fc2e240d7c4a1",
+    "title": "VITAL: More Understandable Feature Visualization through Distribution Alignment and Relevant Information Flow",
+    "cohort": "base"
+  },
+  {
+    "id": "082",
+    "sha256": "d7bc91c45958944b451142ba7dc25fc82d03163fd6e254023984b3515473514e",
+    "title": "LaRender: Training-Free Occlusion Control in Image Generation via Latent Rendering",
+    "cohort": "base"
+  },
+  {
+    "id": "083",
+    "sha256": "e288239609380289bb69049950577f9f03c83496174c4a1f66c3696fdcc2e39e",
+    "title": "Bridging the Skeleton-Text Modality Gap: Diffusion-Powered Modality Alignment for Zero-shot Skeleton-based Action Recognition",
+    "cohort": "base"
+  },
+  {
+    "id": "084",
+    "sha256": "784c85e96fbed23b3930d55819c367ee88fd7a0e09ea7ffee8dea2a244de9872",
+    "title": "Robust Unfolding Network for HDR Imaging with Modulo Cameras",
+    "cohort": "base"
+  },
+  {
+    "id": "086",
+    "sha256": "b790fd7608227cc1c0de58187023ae9c7a8098bc8965afe3d799d41abda2462e",
+    "title": "Use Perturbations when Learning from Explanations",
+    "cohort": "base"
+  },
+  {
+    "id": "088",
+    "sha256": "b3aea7190250dd9fa4f7978465a747899e7dfd60f6396d59ea43e2ae4356d3a3",
+    "title": "Meaningfully Debugging Model Mistakes using Conceptual Counterfactual Explanations",
+    "cohort": "base"
+  },
+  {
+    "id": "091",
+    "sha256": "439aadbed22be3f57457a113751709a938f3a5d6b28932ec58d6a217f221fde8",
+    "title": "End-to-End Balancing for Causal Continuous Treatment-Effect Estimation",
+    "cohort": "base"
+  },
+  {
+    "id": "092",
+    "sha256": "087e1c05425bf9682351a27097ce25cb2ecc94a912b715bbebc97589506bac12",
+    "title": "Robust Training under Label Noise by Over-parameterization",
+    "cohort": "base"
+  },
+  {
+    "id": "093",
+    "sha256": "f57f7a6c1578af6925e5a4ec65dc19d79a76c0b8b7212b48a9698fae1b23d29f",
+    "title": "StarCraftImage: A Dataset for Prototyping Spatial Reasoning Methods for Multi-Agent Environments",
+    "cohort": "base"
+  },
+  {
+    "id": "097",
+    "sha256": "0cc165354877bba9231d1d4f94ea54ba7793d675fcf774684121f0c4dfba67c6",
+    "title": "Near-Exact Recovery for Tomographic Inverse Problems via Deep Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "098",
+    "sha256": "7af18bd98ac54457f286a08e382189fc2a7c64442c037abd1895f4c765efe580",
+    "title": "Skinned Motion Retargeting With Residual Perception of Motion Semantics & Geometry",
+    "cohort": "base"
+  },
+  {
+    "id": "109",
+    "sha256": "16e52a28b92cf15169ff56de28bdc505d67d091168e32d207d2c94202d3382a1",
+    "title": "Generative Modeling for Multi-task Visual Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "111",
+    "sha256": "89959087221f96d74692cdc18c64adb0525126589b3b93f955af8b34a6e7e6f2",
+    "title": "Polyhedral Complex Derivation from Piecewise Trilinear Networks",
+    "cohort": "base"
+  },
+  {
+    "id": "114",
+    "sha256": "674dbc5ae95db9898157398de7eeaa52e905a6a7912c6dbc771f45dfdd29b42e",
+    "title": "SCADE: NeRFs from Space Carving With Ambiguity-Aware Depth Estimates",
+    "cohort": "base"
+  },
+  {
+    "id": "115",
+    "sha256": "371522daf80571f2eef76967c1411d570ae689781843aa04a397101c7fb66dce",
+    "title": "OPEL: Optimal Transport Guided ProcedurE Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "120",
+    "sha256": "f1e781177715c2007be518211b3c0845a2e0e8aa56b9c03801d55ccae89df364",
+    "title": "ChroKnowledge: Unveiling Chronological Knowledge of Language Models in Multiple Domains",
+    "cohort": "base"
+  },
+  {
+    "id": "124",
+    "sha256": "11aae9d338c7e5b6a6aa15b7ba321bfc668ebe278410db4d0c496fa94d174c92",
+    "title": "Open-World Reinforcement Learning over Long Short-Term Imagination",
+    "cohort": "base"
+  },
+  {
+    "id": "144",
+    "sha256": "13fd9e934749881fa6672e997beefdf5e911c0be9f5c05dbe9a56bf6a856c3e4",
+    "title": "Interpreting Emergent Planning in Model-Free Reinforcement Learning",
+    "cohort": "base"
+  },
+  {
+    "id": "033",
+    "sha256": "aa06d74aba84186dc9e948a9d413b11af21e4991bbacf17f0ac2a4238696f2dc",
+    "title": "Unsupervised Deep Unrolling Networks for Phase Unwrapping",
+    "cohort": "base"
+  },
+  {
+    "id": "034",
+    "sha256": "41bc7f83908ac14c380953233372da9594c68702beb86692e4d838490fb0844e",
+    "title": "Fair-VPT: Fair Visual Prompt Tuning for Image Classification",
+    "cohort": "base"
+  },
+  {
+    "id": "035",
+    "sha256": "5992620ab106c8d1aaeeadbcce4d9c8de4cad3de243e67eab1cb9795a4291a06",
+    "title": "Classifier-guided CLIP Distillation for Unsupervised Multi-label Classification",
+    "cohort": "base"
+  },
+  {
+    "id": "052",
+    "sha256": "c961602bf331062a5a32d4edc75741326810035d8b07412033d62ca659385e87",
+    "title": "Visual DNA: Representing and Comparing Images using Distributions of Neuron Activations",
+    "cohort": "base"
+  },
+  {
+    "id": "053",
+    "sha256": "60106952be6430d997eee010694721d9dc50d8b16ecd9c2b74d2c70a50b0f8ea",
+    "title": "Continual Detection Transformer for Incremental Object Detection",
+    "cohort": "base"
+  },
+  {
+    "id": "055",
+    "sha256": "867a042ba9cc4c55e38177e01a627ffc3a1000acb5cb6de09fa0bf66e4c10b01",
+    "title": "Behind the Scenes: Density Fields for Single View Reconstruction",
+    "cohort": "base"
+  },
+  {
+    "id": "057",
+    "sha256": "fe50c9647eeeb1611594ad5039e713dfbb4a485bc8079faaa6ad8184b31eaaec",
+    "title": "Learning to Predict Scene-Level Implicit 3D from Posed RGBD Data",
+    "cohort": "base"
+  },
+  {
+    "id": "061",
+    "sha256": "f852ecbcc6a9550de860c5253bc9467235d91f942f3e78cd403555152c44eb36",
+    "title": "Unifying Short and Long-Term Tracking with Graph Hierarchies",
+    "cohort": "base"
+  },
+  {
+    "id": "062",
+    "sha256": "1bff90af53dfafaf716fe3016e5df270d9eb784134fd828491a3dd08b3218afa",
+    "title": "Actionlet-Dependent Contrastive Learning for Unsupervised Skeleton-Based Action Recognition",
+    "cohort": "base"
+  },
+  {
+    "id": "063",
+    "sha256": "4d2096dcb92454241a9ae5d8da6a6a920f17a712d35dbc4edfc628ffbea5b256",
+    "title": "Rethinking Optical Flow from Geometric Matching Consistent Perspective",
+    "cohort": "base"
+  },
+  {
+    "id": "064",
+    "sha256": "142380b00be1cb383ad15ae3932112e862010565a8c34cd2d18f314c627a2172",
+    "title": "Re-IQA: Unsupervised Learning for Image Quality Assessment in the Wild",
+    "cohort": "base"
+  },
+  {
+    "id": "065",
+    "sha256": "ad1b522c1a5e5330f6ed1e61c4f5c8fbf095866b30e0d8383fe99a3111b5166c",
+    "title": "Behavioral Analysis of Vision-and-Language Navigation Agents",
+    "cohort": "base"
+  },
+  {
+    "id": "066",
+    "sha256": "b03f5dc59a3b5b7979d395d3cbfc2a0e66f0ad482f81fb8d55ba3ff59027d381",
+    "title": "Alias-Free Convnets: Fractional Shift Invariance via Polynomial Activations",
+    "cohort": "base"
+  },
+  {
+    "id": "067",
+    "sha256": "1ae738f3b2fcacc4fbbf4d20f780cafb4edef0537195185c6e231e3a0071c553",
+    "title": "FLEX: Full-Body Grasping Without Full-Body Grasps",
+    "cohort": "base"
+  },
+  {
+    "id": "068",
+    "sha256": "8d1973a13764bca304af01ec48ac2c41ad6431bb1338611f2773efb7bca55a5a",
+    "title": "NaQ: Leveraging Narrations as Queries to Supervise Episodic Memory",
+    "cohort": "base"
+  },
+  {
+    "id": "069",
+    "sha256": "1c1e573ac2a8487ef0c95c0b0c807d9a75dac07952d49a94c53160a2732ec59a",
+    "title": "High-Fidelity Guided Image Synthesis with Latent Diffusion Models",
+    "cohort": "base"
+  },
+  {
+    "id": "070",
+    "sha256": "3780ae522a05130cefd28ae9dd2db642def934584a5b93f782c7ac02f594b46f",
+    "title": "The Wisdom of Crowds: Temporal Progressive Attention for Early Action Prediction",
+    "cohort": "base"
+  },
+  {
+    "id": "072",
+    "sha256": "c5133f2b77a933d47cb6b449074c468d8ef902795aef88ae64bcd3832eb9845c",
+    "title": "Non-Contrastive Unsupervised Learning of Physiological Signals from Video",
+    "cohort": "base"
+  },
+  {
+    "id": "074",
+    "sha256": "3d73950e352e65fe08141a147a706617b287599d36fc33c29dc01150e66ef00a",
+    "title": "SFD2: Semantic-guided Feature Detection and Description",
+    "cohort": "base"
+  },
+  {
+    "id": "075",
+    "sha256": "e332aaa8fbfe7ec20e223cf4e47cdceb9293aedd72c45c7d9b3295c61d38be82",
+    "title": "Correlational Image Modeling for Self-Supervised Visual Pre-Training",
+    "cohort": "base"
+  },
+  {
+    "id": "217",
+    "sha256": "ed7be2dc40e1ed13ac95808ff630e301d692c502dd07512dc8c47bc79c024bb4",
+    "title": "Towards Realistic Scene Generation with LiDAR Diffusion Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "228",
+    "sha256": "d352fd78eb1a2b94f5993ffd9243781f793ba01d5fdf7d50be948884a5d30607",
+    "title": "Pose Modulated Avatars from Video",
+    "cohort": "slide1"
+  },
+  {
+    "id": "230",
+    "sha256": "6a72701448939fa3b6a7f481d1c6a31d84cf45a4a465ecde39f3ff17dbab8a2e",
+    "title": "OSN: Infinite Representations of Dynamic 3D Scenes from Monocular Videos",
+    "cohort": "slide1"
+  },
+  {
+    "id": "232",
+    "sha256": "f3df9b93719eca783504cec614b21a6786f654ba32226ca2c3ef0b6303f100fb",
+    "title": "Towards Croppable Implicit Neural Representations",
+    "cohort": "slide1"
+  },
+  {
+    "id": "283",
+    "sha256": "d93482ca26b5ca252b7c3d31b477b3740b819b33a4b1afe3238da4d1a94f0d0d",
+    "title": "G2D: Boosting Multimodal Learning with Gradient-Guided Distillation",
+    "cohort": "slide1"
+  },
+  {
+    "id": "273",
+    "sha256": "8d52766788105fbe49af0533c97e0192439922aeafa98ef5ca9b71566ece3b6c",
+    "title": "LEAP-VO: Long-term Effective Any Point Tracking for Visual Odometry",
+    "cohort": "slide1"
+  },
+  {
+    "id": "237",
+    "sha256": "fac5ef06e36d5a09f9bb102053dc32742b0d49c639e46f2bfaa6c2509ce6d4df",
+    "title": "Diffusion Models are Evolutionary Algorithms",
+    "cohort": "slide1"
+  },
+  {
+    "id": "294",
+    "sha256": "ee4d6d6843a4fac3381a6ace63a32e9166b2e51007bd0dde15a27b3300e13a1f",
+    "title": "FiT: Flexible Vision Transformer for Diffusion Model",
+    "cohort": "slide1"
+  },
+  {
+    "id": "455",
+    "sha256": "2c9d858cb271d221394cbd4b9b8b93b97cece3bab8c2285ee8c81bb536c3812c",
+    "title": "Contrastive Lift: 3D Object Instance Segmentation by Slow-Fast Contrastive Fusion",
+    "cohort": "slide1"
+  },
+  {
+    "id": "203",
+    "sha256": "43684cd414708e43443911d24871905f2fc9ed4408641564d3e01c838e58f927",
+    "title": "OV3D-CG: Open-vocabulary 3D Instance Segmentation with Contextual Guidance",
+    "cohort": "slide1"
+  },
+  {
+    "id": "234",
+    "sha256": "3530f3c7579d23b539c06845552b901cd17ddb17f73874a9113a737f327703cc",
+    "title": "Noise-Consistent Siamese-Diffusion for Medical Image Synthesis and Segmentation",
+    "cohort": "slide1"
+  },
+  {
+    "id": "259",
+    "sha256": "ef3ca7bda1bf7db1792424a5df3930d2915a934ae3e1af9417720d77482f8457",
+    "title": "Lightweight and Fast Real-time Image Enhancement via Decomposition of the Spatial-aware Lookup Tables",
+    "cohort": "slide1"
+  },
+  {
+    "id": "214",
+    "sha256": "7f7e8319266e27ca9450888ae204ef0f06306bd13bb0cc73764c7eb49839ca50",
+    "title": "Bayesian Power Steering: An Effective Approach for Domain Adaptation of Diffusion Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "196",
+    "sha256": "eb1b48a2e5c30de23e13b252e9fcd94f8de4aead40d8621f0541bd31b20a5b05",
+    "title": "Pre-Training Goal-based Models for Sample-Efficient Reinforcement Learning",
+    "cohort": "slide1"
+  },
+  {
+    "id": "202",
+    "sha256": "6044a657b06da381d8434fc8720049b458c705e07333b4b3cec9ea6984ae4f1a",
+    "title": "Hierarchical Multi-Agent Skill Discovery",
+    "cohort": "slide1"
+  },
+  {
+    "id": "241",
+    "sha256": "3996e21db4c846251047a2a06674a2c87c195bceb4bff2d1d9e2fc931d46fc6e",
+    "title": "Depth-Aware Concealed Crop Detection in Dense Agricultural Scenes",
+    "cohort": "slide1"
+  },
+  {
+    "id": "275",
+    "sha256": "40879f73af8f35a3a074d2a0c95a05365a10f8114f42f73fe521480da992a9fc",
+    "title": "OuroMamba: A Data-Free Quantization Framework for Vision Mamba",
+    "cohort": "slide1"
+  },
+  {
+    "id": "222",
+    "sha256": "878997b5d5733e029455aad67a9969b031c6863de04af1cd1f71333b568a20b6",
+    "title": "Preference Optimization for Molecule Synthesis with Conditional Residual Energy-based Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "236",
+    "sha256": "ee8bcbc3d48281f15ca6df917d936c9e171c23ce23ca41cbaf65d9fd8dcf88f6",
+    "title": "Towards Aligned Layout Generation via Diffusion Model with Aesthetic Constraints",
+    "cohort": "slide1"
+  },
+  {
+    "id": "215",
+    "sha256": "0945929c9a035366b5877b4d441a63d7b0b6b212f62f1cce90e71a9352422a9b",
+    "title": "Graph Denoising Diffusion for Inverse Protein Folding",
+    "cohort": "slide1"
+  },
+  {
+    "id": "265",
+    "sha256": "e301518e8523e5daaf50acc3d3027476c64a2305ba0f06a6f1e68a1a858b14d9",
+    "title": "Masked and Shuffled Blind Spot Denoising for Real-World Images",
+    "cohort": "slide1"
+  },
+  {
+    "id": "291",
+    "sha256": "9f3095405e980350e9dbcc504d55119f1bfecdea6c3bd612f04415865f20cec3",
+    "title": "FixTalk: Taming Identity Leakage for High-Quality Talking Head Generation in Extreme Cases",
+    "cohort": "slide1"
+  },
+  {
+    "id": "238",
+    "sha256": "2ed82188ab30cf354cd7325b3d474bbda0ad08ea1393ae8d8ce18a6d6e353487",
+    "title": "InfoNet: Neural Estimation of Mutual Information without Test-Time Optimization",
+    "cohort": "slide1"
+  },
+  {
+    "id": "269",
+    "sha256": "09236a25c93ade3f1d25b7476d099d2247826ea381b16be768a5776a1fd5c7a0",
+    "title": "Fast and Accurate Blind Flexible Docking",
+    "cohort": "slide1"
+  },
+  {
+    "id": "223",
+    "sha256": "003bbe83f5842d48d9f45da3bb45c8169cd063f641b285498ea20f5e456e7d3a",
+    "title": "Pairwise GUI Dataset Construction Between Android Phones and Tablets",
+    "cohort": "slide1"
+  },
+  {
+    "id": "281",
+    "sha256": "55408fb558e757f7c41043dbff634cc7c8128a5c5a74041f60a48c4ab38e529a",
+    "title": "Rethinking Interactive Image Segmentation with Low Latency, High Quality, and Diverse Prompts",
+    "cohort": "slide1"
+  },
+  {
+    "id": "307",
+    "sha256": "3a93055a011df26cc3b5c93a435baab368958aff62fd1e5645b9e49a6b8b02c2",
+    "title": "ForgeLens: Data-Efficient Forgery Focus for Generalizable Forgery Image Detection",
+    "cohort": "slide1"
+  },
+  {
+    "id": "270",
+    "sha256": "9f6b2587f0ed6329f5e8e569993714e78246edde48462d8599ec1716d4f63d33",
+    "title": "SparseTSF: Modeling Long-term Time Series Forecasting with 1k Parameters",
+    "cohort": "slide1"
+  },
+  {
+    "id": "292",
+    "sha256": "0f057b10ea7d322b4225ba0988da4f657a951330bd9f763b5f8f52190a15b4ce",
+    "title": "Towards Generative Abstract Reasoning: Completing Raven’s Progressive Matrix via Rule Abstraction and Selection",
+    "cohort": "slide1"
+  },
+  {
+    "id": "247",
+    "sha256": "39b8ba3e0a24badb6b05c632c29ff4073ba705f9c0ff469c42db22a760ec1dc2",
+    "title": "HEDNet: A Hierarchical Encoder-Decoder Network for 3D Object Detection in Point Clouds",
+    "cohort": "slide1"
+  },
+  {
+    "id": "306",
+    "sha256": "9fb3ab4698bf5c1bed5567f8e5f6a7e1306319cb5ec1842e62d03158a61ddbc5",
+    "title": "LoRACLR: Contrastive Adaptation for Customization of Diffusion Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "331",
+    "sha256": "c3e2dac86fe91f8366fc6fd9cb3fd535cfcfec269793f269633dda7bd3804975",
+    "title": "Robust Machine Unlearning for Quantized Neural Networks via Adaptive Gradient Reweighting with Similar Labels",
+    "cohort": "slide1"
+  },
+  {
+    "id": "302",
+    "sha256": "f04420ca4e65104b8c64fe50d7c17700290a22216f30cb0ffc016917b99f22a6",
+    "title": "An Image is Worth Multiple Words: Discovering Object Level Concepts using Multi-Concept Prompt Learning",
+    "cohort": "slide1"
+  },
+  {
+    "id": "300",
+    "sha256": "3b52d68db729001dbb7a08484655f7278a8ba1c9f53ed4b77ae999aa74df70f5",
+    "title": "Learning to Act without Actions",
+    "cohort": "slide1"
+  },
+  {
+    "id": "356",
+    "sha256": "664bbea04387842ce161f593dfa6e04cdfad916f0e06b6733bc453eda7fa7f62",
+    "title": "Focus Your Attention when Few-Shot Classification",
+    "cohort": "slide1"
+  },
+  {
+    "id": "313",
+    "sha256": "da10a7a6ac1806694179ca9acb7dd25c9d14ad19391cb07af462cac9b3c04611",
+    "title": "Bring Event into RGB and LiDAR: Hierarchical Visual-Motion Fusion for Scene Flow",
+    "cohort": "slide1"
+  },
+  {
+    "id": "347",
+    "sha256": "8c9c4ed23dd7d769d69371b1b50fcd2dae095b9bd37f1bdc8e028c69fcc056a6",
+    "title": "MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration",
+    "cohort": "slide1"
+  },
+  {
+    "id": "381",
+    "sha256": "404b09796f5bab1a419f15293487b57da8591b4b7a88d5365e2abd63ac41138e",
+    "title": "Rethinking the Flat Minima Searching in Federated Learning",
+    "cohort": "slide1"
+  },
+  {
+    "id": "364",
+    "sha256": "17ed6ee31e9bc54f929b0c5b7484e199e50169ed076d14a5a392326eff8029a3",
+    "title": "LLM Blueprint: Enabling Text-to-Image Generation with Complex and Detailed Prompts",
+    "cohort": "slide1"
+  },
+  {
+    "id": "388",
+    "sha256": "c8c7c25a99d5451ce6c408893c266859470b4fc963c0584d370f62b23499e7b1",
+    "title": "BIOT: Biosignal Transformer for Cross-data Learning in the Wild",
+    "cohort": "slide1"
+  },
+  {
+    "id": "322",
+    "sha256": "efcbd7b493c0b76513a264c0be5bf56764fc7201a2c84b91fdb85d344a42d028",
+    "title": "High Temporal Consistency through Semantic Similarity Propagation in Semi-Supervised Video Semantic Segmentation for Autonomous Flight",
+    "cohort": "slide1"
+  },
+  {
+    "id": "355",
+    "sha256": "fd798b4318a1218bab8433d90a01ad77c542c5f28d58386f404e70e436f3fc23",
+    "title": "Versatile Transition Generation with Image-to-Video Diffusion",
+    "cohort": "slide1"
+  },
+  {
+    "id": "411",
+    "sha256": "07e9e6ca315063e345142d301c4f20f051b714e09b2e5c957f2c36f30df8198a",
+    "title": "Beyond Sole Strength: Customized Ensembles for Generalized Vision-Language Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "404",
+    "sha256": "6a1ac90d6454fcf3fa2b38acced827a04c7b2a5c442be2fece2b86387da148cc",
+    "title": "Matryoshka Multimodal Models",
+    "cohort": "slide1"
+  },
+  {
+    "id": "402",
+    "sha256": "961d699537b1af3fc4178e32d5a62fe45ecd4745f24bd86c95c16a81bedbe03a",
+    "title": "GraspGF: Learning Score-based Grasping Primitive for Human-assisting Dexterous Grasping",
+    "cohort": "slide1"
+  },
+  {
+    "id": "346",
+    "sha256": "7e8dcb45bc11ecc5754c9bc689259e7b80976ee39a36d3a5cffe324848c4b053",
+    "title": "RestorGS: Depth-aware Gaussian Splatting for Efficient 3D Scene Restoration",
+    "cohort": "slide1"
+  },
+  {
+    "id": "378",
+    "sha256": "e5462ccd0f1a67ed5763a9a8eab124a16bf2143bd86bf023fac9fb2fee8e2c2c",
+    "title": "NegRefine: Refining Negative Label-Based Zero-Shot OOD Detection",
+    "cohort": "slide1"
+  },
+  {
+    "id": "416",
+    "sha256": "ab3dda89be61f8fc1b7750bd075691cad03b8a60ee9fad229f93a8e3a9adb8fd",
+    "title": "Stochastic Conditional Diffusion Models for Robust Semantic Image Synthesis",
+    "cohort": "slide1"
+  },
+  {
+    "id": "470",
+    "sha256": "84615f7fbdcdd54dfc5a5476ec01765e92cfd964629a650b8b68b45aff9cec7f",
+    "title": "RTFS-Net: Recurrent Time-Frequency Modelling for Efficient Audio-Visual Speech Separation",
+    "cohort": "slide1"
+  },
+  {
+    "id": "491",
+    "sha256": "fd26a3432ab96951780d601883efa1d31cb728b6ce2c85f0f55d1927eaccee7b",
+    "title": "Generalizable and Animatable Gaussian Head Avatar",
+    "cohort": "slide1"
+  }
+]

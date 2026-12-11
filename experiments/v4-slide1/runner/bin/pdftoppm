@@ -1,0 +1,20 @@
+#!/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/runner/.task-python/bin/python3
+import json,os,sys,subprocess,re
+from pathlib import Path
+def emit(**fields):
+    print('@@OBS@@'+json.dumps(dict(cwd=os.getcwd(),**fields)),file=sys.stderr,flush=True)
+argv=sys.argv[1:]
+emit(kind='pdftoppm',argv=argv)
+base_before=Path(argv[-1]) if argv else Path('-')
+previous={f:f.stat().st_mtime_ns for f in base_before.parent.glob(base_before.name+'*') if f.is_file()} if base_before.name else {}
+r=subprocess.run(['/opt/homebrew/bin/pdftoppm',*argv])
+if not r.returncode and len(argv)>=2 and not {'-x','-y','-W','-H','-sz','-cropbox'}.intersection(argv):
+    source,prefix=argv[-2:]
+    if Path(source).is_file() and prefix!='-':
+        base=Path(prefix)
+        first=int(argv[argv.index('-f')+1]) if '-f' in argv else 1
+        for f in base.parent.glob(base.name+'*'):
+            match=re.fullmatch(re.escape(base.name)+r'(?:-(\d+))?\.(?:png|jpe?g|ppm|pgm|tif)',f.name,re.I)
+            if match and previous.get(f)!=f.stat().st_mtime_ns:
+                emit(kind='poppler.save',pdf=source,page=int(match[1] or first),file=str(f),clip=None)
+sys.exit(r.returncode)

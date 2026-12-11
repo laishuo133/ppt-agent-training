@@ -1,0 +1,13 @@
+{
+  "single_trials": 60,
+  "cover_replays": 60,
+  "deck_trials": 6,
+  "deck_pages": 20,
+  "deck_replays": 20,
+  "grid_leaks": 0,
+  "media_items": 79,
+  "unmatched_rasters": 0,
+  "ungrounded_executions": 0,
+  "ungrounded_blocked": 20,
+  "all_products_replayed": true
+}

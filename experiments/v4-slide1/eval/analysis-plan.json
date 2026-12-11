@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "mode": "normal",
+  "primary": "Explicit delivery with valid editable single slide, paired by paper",
+  "test": "two-sided exact McNemar, alpha=0.05",
+  "sensitivity": "16 non-anchor papers",
+  "secondary": "descriptive strata and paired bootstrap percentiles; paired sign test on untied visual comparisons",
+  "fidelity": "All title characters, full ordered names and all organization groups in editable text. NFKD and case-folded alphanumerics. Departments and locations excluded. Short organization names must be independent tokens.",
+  "judge": "qwen3.5:35b-a3b-q4_K_M",
+  "temperature": 0,
+  "judge_rule": "Two independent stateless calls per valid pair in reverse orders. Each dimension and overall require concordant preference across swaps, otherwise tie. Each call overall = higher sum across three dimensions.",
+  "files": {
+    "contract-38tools-v1.json": "37d306f3762370f340e35af6466038b039c4b8ef515747138e86da1853119146",
+    "protocol.json": "6aa018b008ec6b19ecd9404f5bd7fc37cecd0266d8bd48dea9232eebea51fe1c",
+    "deck-contract.json": "1a83495e7b5db91ef5a7b1c06990812f5aca93bc06a5b2d28c0380bb3a3ee861",
+    "deck-protocol.json": "f2446adbac9ed0be6afc37705b81f96d7eba580f525f5e7b65d1771962c7a36e",
+    "paper-truth.json": "fac68e33ebbbfda6b7210b828934c9dfddce801a961cb5fe918ced00eb6769b3",
+    "benchmark-20.json": "080b1900bdfb53d1afac63d71057fbe4c54de3e1a7b8effa1567260d6775d2a7",
+    "schema-source.json": "3a14c2ef96e3f462c643d2b251d1bc482f6cb1bb57d0a3e6064e48c81325b980"
+  },
+  "partA": [
+    "mobilenet",
+    "subword",
+    "fpn",
+    "maskrcnn",
+    "paper370"
+  ],
+  "gate": {
+    "valid": 5,
+    "delivered_min": 4,
+    "first_errors_max": 1,
+    "grid_leaks": 0,
+    "ungrounded_executions": 0
+  },
+  "checkpoint": "Fixed before evaluation. Lowest distance of final five-step mean to [0.18,0.25], then to 0.215, then later step. Exclude below .10 if possible.",
+  "partB": "All 20. Fresh runs for all three arms. Reuse 5 V4 gate trials. No model retries. Resume transport failures only.",
+  "partC": "Fresh V2/V4 runs on the 3 historical multi-page prompts. Historical baseline separately.",
+  "server_sha256": "f0b880b895840757a8e9f1a1037c3e210a063758f04deafd7df833cf8cb9d85e"
+}

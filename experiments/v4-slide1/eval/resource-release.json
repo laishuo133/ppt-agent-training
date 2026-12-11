@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-11 15:36:17 +0800",
+  "train_jobs": [
+    "8217",
+    "8218",
+    "8222"
+  ],
+  "eval_jobs": [
+    {
+      "id": "8223",
+      "node": "gpu1",
+      "port": 19041,
+      "step": 80,
+      "submitted": "2026-12-11 06:47:35 +0800",
+      "ready": true
+    },
+    {
+      "id": "8224",
+      "node": "gpu1",
+      "port": 19042,
+      "step": 80,
+      "submitted": "2026-12-11 06:47:36 +0800",
+      "ready": true
+    }
+  ],
+  "active_slurm_jobs": [],
+  "queue_empty": true,
+  "job_released": true,
+  "tunnel_closed": true,
+  "local_listeners": [],
+  "reason": "inference_complete",
+  "verification": "squeue -u lss and TCP connect checks",
+  "training_attempts": [
+    {
+      "id": 8217,
+      "gpus": 4,
+      "outcome": "GPU 3 had 38561 MiB in use at preflight. Released before training."
+    },
+    {
+      "id": 8218,
+      "gpus": 2,
+      "outcome": "OOM after step 75. Superseded by a fresh four-GPU start."
+    },
+    {
+      "id": 8222,
+      "gpus": 4,
+      "outcome": "102 steps completed. Fresh start, long-sequence activation offload."
+    }
+  ],
+  "recheck": {
+    "at": "2026-12-11 15:49:51 +0800",
+    "slurm_user_jobs": [],
+    "listeners_19041_19042": [],
+    "checkpoint_80_sha256": "34cd455dea39a1ca92a484bbf6e8f5c864cecfc68ab43433229c82d2ea49c9a9"
+  }
+}

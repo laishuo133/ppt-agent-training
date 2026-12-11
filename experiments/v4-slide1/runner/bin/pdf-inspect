@@ -1,0 +1,46 @@
+#!/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/runner/.task-python/bin/python3
+import argparse
+import json,sys
+import re
+import warnings
+from pathlib import Path
+
+warnings.filterwarnings("ignore", category=FutureWarning)
+import pymupdf
+
+parser = argparse.ArgumentParser(description="Read the title page and locate figure captions, or render one full PDF page.")
+parser.add_argument("pdf")
+parser.add_argument("--render", type=int, metavar="PAGE")
+parser.add_argument("--dpi", type=int, default=144)
+parser.add_argument("--out", type=Path)
+args = parser.parse_args()
+caption = re.compile(r"^\s*(?:Figure|Fig\.?)\s*(?:[A-Z][.\-]?)?\d+[A-Za-z]?(?:\s*[:.\-–—]|\s+(?=[A-Z(]))", re.I)
+print('@@OBS@@'+json.dumps(dict(kind="pdf.inspect",pdf=args.pdf,render=args.render)),file=sys.stderr) if __import__("os").environ.get("TASK_WEB_BROKER") else None
+with pymupdf.open(args.pdf) as doc:
+    print(f"Pages: {len(doc)}")
+    if args.render is not None:
+        if not (1 <= args.render <= len(doc)) or args.dpi <= 0:
+            parser.error("Specify an existing 1-based page and a positive dpi")
+        dest = args.out or Path(f"pages/page{args.render}.png")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        pix = doc[args.render-1].get_pixmap(dpi=args.dpi, alpha=False)
+        pix.save(str(dest))
+        print(f"Page {args.render}: {dest} ({pix.width}, {pix.height}) px at {args.dpi} dpi")
+    else:
+        print("Page 1 — complete text")
+        print(doc[0].get_text("text", sort=True))
+        print("Figure captions by page")
+        found = 0
+        for page in doc:
+            for block in page.get_text("dict", flags=pymupdf.TEXTFLAGS_DICT & ~pymupdf.TEXT_PRESERVE_IMAGES)["blocks"]:
+                lines = ["".join(span["text"] for span in line["spans"]).strip() for line in block.get("lines", [])]
+                active = []
+                for line in lines + [""]:
+                    if active and (not line or caption.match(line)):
+                        print(f"p.{page.number+1}  " + " ".join(active))
+                        found += 1
+                        active = []
+                    if caption.match(line) or (active and line):
+                        active.append(line)
+        if not found:
+            print("No matching text captions.")

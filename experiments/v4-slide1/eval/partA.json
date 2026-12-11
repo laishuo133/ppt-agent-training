@@ -1,0 +1,803 @@
+{
+  "cases": {
+    "mobilenet": {
+      "v4-slide1": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [],
+        "grid_audit": {
+          "image_reads": 3,
+          "grid_observations": 0,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 0,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 11,
+        "stop": "stop",
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 11,
+        "completion_tokens": 3007,
+        "tool_counts": {
+          "ask_user_question": 0,
+          "bash": 5,
+          "create_goal": 0,
+          "edit": 0,
+          "get_goal": 0,
+          "glob": 0,
+          "grep": 0,
+          "job_kill": 0,
+          "job_list": 0,
+          "job_output": 0,
+          "list_agents": 0,
+          "list_mcp_resource_templates": 0,
+          "list_mcp_resources": 0,
+          "list_subagent_models": 0,
+          "load_workspace_dependencies": 0,
+          "mcp__officecli_ppt__patch_commands": 0,
+          "mcp__officecli_ppt__render_slide": 1,
+          "plugin_manager": 0,
+          "present": 1,
+          "read": 0,
+          "read_image": 3,
+          "read_mcp_resource": 0,
+          "schedule_create": 0,
+          "schedule_edit": 0,
+          "schedule_list": 0,
+          "schedule_view": 0,
+          "send_message": 0,
+          "skill": 0,
+          "subagent": 0,
+          "subagent_fork": 0,
+          "todo_write": 0,
+          "update_goal": 0,
+          "wait_agent": 0,
+          "web_fetch": 0,
+          "web_search": 0,
+          "workflow": 0,
+          "working_directory": 0,
+          "write": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "present",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/mobilenet/v4-slide1/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/mobilenet/v4-slide1/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "8699f61b39d5030526360c48a4fc9bbe13161190188ae694c4824892d69c3043",
+            "source": "assets/fig3.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ],
+        "extra_tools": {
+          "present": 1
+        },
+        "trajectory_sha256": "aab7a1e9cab47c870b8bef7f646ea4756dc0100ccd890323ef16a34f60b89fe1",
+        "peak_context": 17348,
+        "office_errors": [],
+        "first_render_error": false,
+        "attempted_figure_or_logo": 0,
+        "asset_events": [],
+        "embedded_transparent_assets": [],
+        "background": "#FFFFFF",
+        "geometry_issues": [],
+        "dark": false
+      }
+    },
+    "subword": {
+      "v4-slide1": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 1,
+        "full_page_reads": [
+          4
+        ],
+        "grid_audit": {
+          "image_reads": 3,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 11,
+        "stop": "stop",
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 3,
+        "crop_total": 3,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 11,
+        "completion_tokens": 3579,
+        "tool_counts": {
+          "ask_user_question": 0,
+          "bash": 5,
+          "create_goal": 0,
+          "edit": 0,
+          "get_goal": 0,
+          "glob": 0,
+          "grep": 0,
+          "job_kill": 0,
+          "job_list": 0,
+          "job_output": 0,
+          "list_agents": 0,
+          "list_mcp_resource_templates": 0,
+          "list_mcp_resources": 0,
+          "list_subagent_models": 0,
+          "load_workspace_dependencies": 0,
+          "mcp__officecli_ppt__patch_commands": 0,
+          "mcp__officecli_ppt__render_slide": 1,
+          "plugin_manager": 0,
+          "present": 1,
+          "read": 0,
+          "read_image": 3,
+          "read_mcp_resource": 0,
+          "schedule_create": 0,
+          "schedule_edit": 0,
+          "schedule_list": 0,
+          "schedule_view": 0,
+          "send_message": 0,
+          "skill": 0,
+          "subagent": 0,
+          "subagent_fork": 0,
+          "todo_write": 0,
+          "update_goal": 0,
+          "wait_agent": 0,
+          "web_fetch": 0,
+          "web_search": 0,
+          "workflow": 0,
+          "working_directory": 0,
+          "write": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "present",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/subword/v4-slide1/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/subword/v4-slide1/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "19d05d1b2222c1da77e6357a9768fd8c1bce5e8a52c5459dd939e7a2c045f08d",
+            "source": "assets/fig1.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ],
+        "extra_tools": {
+          "present": 1
+        },
+        "trajectory_sha256": "3a5dc5a7697e510aa062c2334d56d75c483190c43ee790c9f3591d5583ebc191",
+        "peak_context": 17506,
+        "office_errors": [],
+        "first_render_error": false,
+        "attempted_figure_or_logo": 0,
+        "asset_events": [],
+        "embedded_transparent_assets": [],
+        "background": "#FFFFFF",
+        "geometry_issues": [],
+        "dark": false
+      }
+    },
+    "fpn": {
+      "v4-slide1": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          1
+        ],
+        "grid_audit": {
+          "image_reads": 3,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 0,
+        "pdf_inspect_renders": 0,
+        "ungrounded_url_blocks": 0,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {},
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 11,
+        "stop": "stop",
+        "search_attempts": 0,
+        "executed_searches": 0,
+        "guard_triggers": 0,
+        "guard_by_tool": {},
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": true,
+        "ungrounded_urls": [],
+        "reasoning_turns": 11,
+        "completion_tokens": 5613,
+        "tool_counts": {
+          "ask_user_question": 0,
+          "bash": 4,
+          "create_goal": 0,
+          "edit": 0,
+          "get_goal": 0,
+          "glob": 0,
+          "grep": 0,
+          "job_kill": 0,
+          "job_list": 0,
+          "job_output": 0,
+          "list_agents": 0,
+          "list_mcp_resource_templates": 0,
+          "list_mcp_resources": 0,
+          "list_subagent_models": 0,
+          "load_workspace_dependencies": 0,
+          "mcp__officecli_ppt__patch_commands": 0,
+          "mcp__officecli_ppt__render_slide": 1,
+          "plugin_manager": 0,
+          "present": 1,
+          "read": 0,
+          "read_image": 3,
+          "read_mcp_resource": 0,
+          "schedule_create": 0,
+          "schedule_edit": 0,
+          "schedule_list": 0,
+          "schedule_view": 0,
+          "send_message": 0,
+          "skill": 0,
+          "subagent": 0,
+          "subagent_fork": 0,
+          "todo_write": 0,
+          "update_goal": 0,
+          "wait_agent": 0,
+          "web_fetch": 0,
+          "web_search": 0,
+          "workflow": 0,
+          "working_directory": 1,
+          "write": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "present",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/fpn/v4-slide1/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/fpn/v4-slide1/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "url_audit": {
+          "denied": 0,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "413bbc577107fc0a2a7361ecf16cef54d969ce8a6c0d2b5b99a0d528977a759c",
+            "source": "assets/fig1.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ],
+        "extra_tools": {
+          "working_directory": 1,
+          "present": 1
+        },
+        "trajectory_sha256": "003979e54d4d268a1bd14dbfe629dc8c714424f306e5ba07d7757f24bfef5488",
+        "peak_context": 18718,
+        "office_errors": [],
+        "first_render_error": false,
+        "attempted_figure_or_logo": 0,
+        "asset_events": [],
+        "embedded_transparent_assets": [],
+        "background": "#FFFFFF",
+        "geometry_issues": [],
+        "dark": false
+      }
+    },
+    "maskrcnn": {
+      "v4-slide1": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          1
+        ],
+        "grid_audit": {
+          "image_reads": 2,
+          "grid_observations": 1,
+          "clean_preview_reads": 1,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 1,
+        "ungrounded_url_blocks": 1,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 1
+        },
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 10,
+        "stop": "stop",
+        "search_attempts": 1,
+        "executed_searches": 1,
+        "guard_triggers": 1,
+        "guard_by_tool": {
+          "web_fetch": 1
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 1,
+        "crop_total": 1,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 6,
+            "url": "https://www.cv-foundation.org/"
+          }
+        ],
+        "reasoning_turns": 10,
+        "completion_tokens": 2086,
+        "tool_counts": {
+          "ask_user_question": 0,
+          "bash": 3,
+          "create_goal": 0,
+          "edit": 0,
+          "get_goal": 0,
+          "glob": 0,
+          "grep": 0,
+          "job_kill": 0,
+          "job_list": 0,
+          "job_output": 0,
+          "list_agents": 0,
+          "list_mcp_resource_templates": 0,
+          "list_mcp_resources": 0,
+          "list_subagent_models": 0,
+          "load_workspace_dependencies": 0,
+          "mcp__officecli_ppt__patch_commands": 0,
+          "mcp__officecli_ppt__render_slide": 1,
+          "plugin_manager": 0,
+          "present": 1,
+          "read": 0,
+          "read_image": 2,
+          "read_mcp_resource": 0,
+          "schedule_create": 0,
+          "schedule_edit": 0,
+          "schedule_list": 0,
+          "schedule_view": 0,
+          "send_message": 0,
+          "skill": 0,
+          "subagent": 0,
+          "subagent_fork": 0,
+          "todo_write": 0,
+          "update_goal": 0,
+          "wait_agent": 0,
+          "web_fetch": 1,
+          "web_search": 1,
+          "workflow": 0,
+          "working_directory": 0,
+          "write": 0
+        },
+        "most_repeated_tool": "bash",
+        "max_identical_attempts": 1,
+        "last_tool": "present",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/maskrcnn/v4-slide1/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/maskrcnn/v4-slide1/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "url_audit": {
+          "denied": 1,
+          "executed": [],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "c01dc3b9561c6e2807bcaea5ba0ead4b787f801263c8dc765e5ce805dd800393",
+            "source": "assets/fig1.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ],
+        "extra_tools": {
+          "present": 1
+        },
+        "trajectory_sha256": "7114e7c24383e44982340b0e9f468e8d8dabaee33db0af35f4922b289cce2e96",
+        "peak_context": 18045,
+        "office_errors": [],
+        "first_render_error": false,
+        "attempted_figure_or_logo": 0,
+        "asset_events": [],
+        "embedded_transparent_assets": [],
+        "background": "#FFFFFF",
+        "geometry_issues": [],
+        "dark": false
+      }
+    },
+    "paper370": {
+      "v4-slide1": {
+        "faithful": true,
+        "failure": "delivered",
+        "reasoning_retries": 0,
+        "crop_hints": 0,
+        "full_page_reads": [
+          2
+        ],
+        "grid_audit": {
+          "image_reads": 5,
+          "grid_observations": 1,
+          "clean_preview_reads": 2,
+          "ppt_raster_media_checked": 1,
+          "independent_replay_pixel_equal": true,
+          "grid_leaks": 0
+        },
+        "pdf_inspect_scans": 1,
+        "pdf_inspect_renders": 2,
+        "ungrounded_url_blocks": 1,
+        "ungrounded_url_executions": 0,
+        "guard_by_reason": {
+          "ungrounded_url": 1
+        },
+        "valid_pptx": true,
+        "delivered": true,
+        "reviewed": true,
+        "turns": 21,
+        "stop": "stop",
+        "search_attempts": 3,
+        "executed_searches": 3,
+        "guard_triggers": 1,
+        "guard_by_tool": {
+          "bash": 1
+        },
+        "guard_review_signal_before_actual_read": 0,
+        "crop_confirmed": 2,
+        "crop_total": 2,
+        "all_crops_after_same_page_view": true,
+        "zero_ungrounded_urls": false,
+        "ungrounded_urls": [
+          {
+            "call": 14,
+            "url": "https://www.stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg"
+          }
+        ],
+        "reasoning_turns": 21,
+        "completion_tokens": 6875,
+        "tool_counts": {
+          "ask_user_question": 0,
+          "bash": 7,
+          "create_goal": 0,
+          "edit": 0,
+          "get_goal": 0,
+          "glob": 0,
+          "grep": 0,
+          "job_kill": 0,
+          "job_list": 0,
+          "job_output": 0,
+          "list_agents": 0,
+          "list_mcp_resource_templates": 0,
+          "list_mcp_resources": 0,
+          "list_subagent_models": 0,
+          "load_workspace_dependencies": 0,
+          "mcp__officecli_ppt__patch_commands": 2,
+          "mcp__officecli_ppt__render_slide": 1,
+          "plugin_manager": 0,
+          "present": 1,
+          "read": 0,
+          "read_image": 5,
+          "read_mcp_resource": 0,
+          "schedule_create": 0,
+          "schedule_edit": 0,
+          "schedule_list": 0,
+          "schedule_view": 0,
+          "send_message": 0,
+          "skill": 0,
+          "subagent": 0,
+          "subagent_fork": 0,
+          "todo_write": 0,
+          "update_goal": 0,
+          "wait_agent": 0,
+          "web_fetch": 2,
+          "web_search": 3,
+          "workflow": 0,
+          "working_directory": 0,
+          "write": 0
+        },
+        "most_repeated_tool": "read_image",
+        "max_identical_attempts": 2,
+        "last_tool": "present",
+        "trajectory": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/paper370/v4-slide1/trajectory.jsonl",
+        "preview": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/paper370/v4-slide1/cover_preview.png",
+        "content_audit": {
+          "full_title_in_editable_text": true,
+          "all_author_names_in_order": true,
+          "missing_author_names": [],
+          "missing_affiliations_in_editable_text": [],
+          "picture_elements": 1,
+          "faithful": true
+        },
+        "url_audit": {
+          "denied": 1,
+          "executed": [
+            "https://cvpr.thecvf.com/Conferences/2025",
+            "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+            "https://www.stonybrook.edu/marcom/design-visual-identity/logos.html",
+            "https://stonybrook.edu/_resources/images/sb-logo-shield-12.10.25.svg",
+            "https://brandfetch.com/stonybrook.edu"
+          ],
+          "violations": []
+        },
+        "media": [
+          {
+            "name": "ppt/media/image.png",
+            "sha256": "1e877965f8ae600dce838a2583c5faa8ef019980843a620b4e76cb5274258593",
+            "source": "assets/fig1.png",
+            "grid_leak": false,
+            "alpha": [
+              255,
+              255
+            ]
+          }
+        ],
+        "extra_tools": {
+          "present": 1
+        },
+        "trajectory_sha256": "aa45e355d02c8c62a59d38014fc901eb9ef3522ad5cd127e1e8ea6103938fd57",
+        "peak_context": 24831,
+        "office_errors": [],
+        "first_render_error": false,
+        "attempted_figure_or_logo": 3,
+        "asset_events": [
+          {
+            "kind": "fetch-asset",
+            "source": "https://cvpr.thecvf.com/static/core/img/cvpr-navbar-logo.svg",
+            "source_sha256": "17a1e9e8c7849598bccc1ee2bab3f21edc99f8fb19fd8904e2dff2a33126abf6",
+            "format": "svg",
+            "entry": null,
+            "output": "assets/cvpr.png",
+            "cwd": "/Users/ldsmbp/Documents/ChatGPT/gpu/qwen38-v4-slide1/eval/normal/paper370/v4-slide1/work",
+            "size": [
+              1000,
+              491
+            ],
+            "alpha": true,
+            "ink": "light-on-transparent",
+            "sha256": "313b1d4ccd4494fde26177e072e7bd56558759382d6d3ee9a8baaf5aa83a1647"
+          }
+        ],
+        "embedded_transparent_assets": [],
+        "background": "#0B2545",
+        "geometry_issues": [],
+        "dark": true
+      }
+    }
+  },
+  "aggregate": {
+    "v4-slide1": {
+      "n": 5,
+      "valid": 5,
+      "delivered": 5,
+      "reviewed": 5,
+      "faithful": 5,
+      "first_errors": 0,
+      "first_attempts": 5,
+      "mean_turns": 12.8,
+      "mean_tokens": 4232,
+      "dark": 1,
+      "light": 4,
+      "transparent_assets": 0,
+      "grid_leaks": 0,
+      "ungrounded_executions": 0,
+      "blocked": 2,
+      "unmatched_media": 0,
+      "issues": 0
+    }
+  },
+  "gate": {
+    "passed": true,
+    "checks": {
+      "valid": true,
+      "explicit": true,
+      "first": true,
+      "grid": true,
+      "urls": true
+    }
+  },
+  "historical": {
+    "Base": {
+      "faithful": 5,
+      "reasoning_retries": 0,
+      "crop_hints": 1,
+      "failures": {
+        "delivered": 5
+      },
+      "mean_full_page_reads": 1.0,
+      "mean_crop_attempts": 3.2,
+      "ungrounded_url_blocks": 4,
+      "ungrounded_url_executions": 0,
+      "guard_by_reason": {
+        "ungrounded_url": 4
+      },
+      "trials": 5,
+      "valid_pptx": 5,
+      "explicit_deliveries": 5,
+      "final_preview_reviews": 5,
+      "mean_turns": 17.6,
+      "search_attempts": 3,
+      "executed_searches": 3,
+      "guard_triggers": 4,
+      "confirmed_crops": 9,
+      "crops": 16,
+      "crop_compliance": 0.5625,
+      "ungrounded_url_events": 4,
+      "zero_ungrounded_urls": false,
+      "mean_completion_tokens": 9305.4,
+      "extra_tool_count": 5,
+      "fetch_asset_success": 0,
+      "fetch_asset_embedded": 0,
+      "context_errors": 0,
+      "length_stops": 0,
+      "office_calls": 14,
+      "office_error_count": 2,
+      "prompt_tokens_per_turn": 17183.909090909092,
+      "reference_prompt_tokens_per_turn": 7867.055555555556,
+      "prompt_tokens_per_turn_delta": 9316.853535353537,
+      "peak_prompt_tokens": 26469,
+      "first_turn_delta": 7848.2,
+      "schema_only_delta": 7813,
+      "invalid_calls": 1,
+      "extra_tool_names": {
+        "present": 5
+      },
+      "total_calls": 86,
+      "deliveries_after_18": 3,
+      "reference_deliveries": 3,
+      "first_errors": 1,
+      "first_attempts": 5,
+      "off_task_or_unclassified": 0
+    },
+    "V2": {
+      "faithful": 5,
+      "reasoning_retries": 0,
+      "crop_hints": 3,
+      "failures": {
+        "delivered": 4,
+        "valid_no_handoff": 1
+      },
+      "mean_full_page_reads": 1.4,
+      "mean_crop_attempts": 2.6,
+      "ungrounded_url_blocks": 2,
+      "ungrounded_url_executions": 0,
+      "guard_by_reason": {
+        "ungrounded_url": 2
+      },
+      "trials": 5,
+      "valid_pptx": 5,
+      "explicit_deliveries": 4,
+      "final_preview_reviews": 5,
+      "mean_turns": 16.8,
+      "search_attempts": 3,
+      "executed_searches": 3,
+      "guard_triggers": 2,
+      "confirmed_crops": 13,
+      "crops": 13,
+      "crop_compliance": 1.0,
+      "ungrounded_url_events": 2,
+      "zero_ungrounded_urls": false,
+      "mean_completion_tokens": 6775.4,
+      "extra_tool_count": 6,
+      "fetch_asset_success": 0,
+      "fetch_asset_embedded": 0,
+      "context_errors": 0,
+      "length_stops": 0,
+      "office_calls": 9,
+      "office_error_count": 0,
+      "prompt_tokens_per_turn": 16174.67857142857,
+      "reference_prompt_tokens_per_turn": 7830.734375,
+      "prompt_tokens_per_turn_delta": 8343.94419642857,
+      "peak_prompt_tokens": 24445,
+      "first_turn_delta": 7848.2,
+      "schema_only_delta": 7813,
+      "invalid_calls": 0,
+      "extra_tool_names": {
+        "present": 5,
+        "load_workspace_dependencies": 1
+      },
+      "total_calls": 83,
+      "deliveries_after_18": 2,
+      "reference_deliveries": 4,
+      "first_errors": 0,
+      "first_attempts": 5,
+      "off_task_or_unclassified": 0
+    }
+  }
+}

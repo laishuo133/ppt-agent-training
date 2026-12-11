@@ -1,0 +1,53 @@
+{
+  "strict_render_valid": true,
+  "replicas": {
+    "19041": {
+      "passed": true,
+      "by_model": {
+        "v4-slide1": {
+          "tools": 38,
+          "parsed_calls": [
+            {
+              "id": "chatcmpl-tool-b798d531a686f8c8",
+              "type": "function",
+              "function": {
+                "name": "mcp__officecli_ppt__render_slide",
+                "arguments": "{\"output_path\": \"smoke.pptx\", \"slide_index\": 1, \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}]}"
+              }
+            }
+          ],
+          "strict_render_valid": true,
+          "prompt_tokens_6": 3225,
+          "prompt_tokens_38": 11166,
+          "delta": 7941,
+          "finish": "tool_calls",
+          "request_id": "chatcmpl-af01acbc2aedb382"
+        }
+      }
+    },
+    "19042": {
+      "passed": true,
+      "by_model": {
+        "v4-slide1": {
+          "tools": 38,
+          "parsed_calls": [
+            {
+              "id": "chatcmpl-tool-924a3a8f09d7b154",
+              "type": "function",
+              "function": {
+                "name": "mcp__officecli_ppt__render_slide",
+                "arguments": "{\"output_path\": \"smoke.pptx\", \"slide_index\": 1, \"commands\": [{\"command\": \"set\", \"path\": \"/\", \"props\": {\"slideWidth\": \"960pt\", \"slideHeight\": \"540pt\"}}, {\"command\": \"add\", \"parent\": \"/\", \"type\": \"slide\", \"props\": {\"background\": \"#ffffff\"}}, {\"command\": \"add\", \"parent\": \"/slide[1]\", \"type\": \"shape\", \"props\": {\"name\": \"title\", \"x\": \"30pt\", \"y\": \"40pt\", \"width\": \"400pt\", \"height\": \"80pt\", \"text\": \"Smoke test\"}}]}"
+              }
+            }
+          ],
+          "strict_render_valid": true,
+          "prompt_tokens_6": 3225,
+          "prompt_tokens_38": 11166,
+          "delta": 7941,
+          "finish": "tool_calls",
+          "request_id": "chatcmpl-b7dd1915df5b8e1d"
+        }
+      }
+    }
+  }
+}
